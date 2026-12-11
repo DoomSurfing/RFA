@@ -8,7 +8,7 @@ wandb/
 *.safetensors
 *.tmp
 # live-appended by the running job; snapshot later into results/
-logs/train/
+# logs/train/
 # --- python / jupyter ---
 __pycache__/
 *.pyc
@@ -19,4 +19,4 @@ __pycache__/
 *.key
 *token*
 *secret*
-logs/overnight/
+# logs/overnight/

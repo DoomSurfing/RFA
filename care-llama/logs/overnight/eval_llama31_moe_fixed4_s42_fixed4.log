@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 12873.02it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate fixed4 | trained seed 42
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 75.20 | mean_k 4.00 | acc_gen 75.02 | gen_unparsed 0 | agree_ll_gen 99.27 | sec 53.09
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 88.41 | mean_k 4.00 | acc_gen 88.57 | gen_unparsed 0 | agree_ll_gen 99.18 | sec 128.30
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 81.17 | mean_k 4.00 | acc_gen 81.01 | gen_unparsed 0 | agree_ll_gen 99.49 | sec 85.13
+[hellaswag] n 10042 | max_prompt_tok 393 | acc_ll 95.45 | mean_k 4.00 | acc_gen 95.43 | gen_unparsed 0 | agree_ll_gen 99.78 | sec 1162.19
+[winogrande] n 1267 | max_prompt_tok 77 | acc_ll 86.19 | mean_k 4.00 | acc_gen 86.42 | gen_unparsed 0 | agree_ll_gen 99.29 | sec 27.92
+[arc_easy] n 2376 | max_prompt_tok 222 | acc_ll 91.54 | mean_k 4.00 | acc_gen 91.54 | gen_unparsed 0 | agree_ll_gen 99.28 | sec 91.65
+[arc_challenge] n 1172 | max_prompt_tok 220 | acc_ll 80.38 | mean_k 4.00 | acc_gen 80.55 | gen_unparsed 0 | agree_ll_gen 99.15 | sec 45.78
+[openbookqa] n 500 | max_prompt_tok 135 | acc_ll 87.60 | mean_k 4.00 | acc_gen 87.40 | gen_unparsed 0 | agree_ll_gen 99.40 | sec 17.82
+AVERAGE (macro over tasks): {'acc_ll': 85.74, 'acc_gen': 85.74}

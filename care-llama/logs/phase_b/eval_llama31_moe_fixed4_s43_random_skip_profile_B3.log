@@ -3,3 +3,4 @@
 [ckpt] mean|B| over modules: min 3.86e-03 max 1.60e-02 | gate random_skip_profile_B3 | trained seed 43
 [boolq] n 3270 | max_prompt_tok 45 | acc_ll 69.17 | mean_k 3.00 | sec 339.90
 [piqa] n 1838 | max_prompt_tok 504 | acc_ll 86.94 | mean_k 3.00 | sec 557.30
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 78.86 | mean_k 3.00 | sec 673.41
