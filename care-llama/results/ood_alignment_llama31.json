@@ -1,0 +1,13 @@
+{
+ "qwen25": {
+  "auroc_prompt_len": 0.5734670591908649,
+  "ood_avg": 134.331,
+  "id_avg": 137.76965966367814
+ },
+ "llama31": {
+  "auroc_prompt_len": 0.5702147508809492,
+  "ood_avg": 133.665,
+  "id_avg": 138.4623756634997
+ },
+ "decision": "keep the same 1000 examples; no regeneration"
+}

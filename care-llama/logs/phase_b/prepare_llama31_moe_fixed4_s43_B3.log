@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:  65%|██████▍   | 189/291 [00:00<00:00, 1839.53it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 967.11it/s] 
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[llama31_moe_fixed4_s43] modules 96 | mean k0 0.232 | modules with k0>50%: 22
+[llama31_moe_fixed4_s43] fixed_bypass B=3: eps_b=0.1933 k_bar=2.991 k0=0.252 [ok]

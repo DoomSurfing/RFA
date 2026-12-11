@@ -1,0 +1,36 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 7607.04it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+== 1. frequency of exact ties at the selection boundary (fixed top-k, 2000 holdout examples)
+  gate_proj  tokens 6932320 | tie at k=2 boundary 8.95% | k=3 10.81% | k=4 11.85%
+  up_proj    tokens 6932320 | tie at k=2 boundary 6.99% | k=3 8.61% | k=4 9.85%
+  down_proj  tokens 6932320 | tie at k=2 boundary 7.11% | k=3 8.20% | k=4 9.76%
+
+== 2. tie-break sensitivity on the holdout (reference = torch.topk gate; any flip is pure tie-break)
+
+-- k=4
+arm              param   kbar   k0% tokflip% seqflip%         95%CI  harm%  help%    net       KL
+-------------------------------------------------------------------------------------------------
+ref_repeat              4.000   0.0    0.000    0.000  [ 0.00, 0.19]  0.000  0.000 +0.000  0.00000
+stable_low4             4.000   0.0    0.000    0.000  [ 0.00, 0.19]  0.000  0.000 +0.000  0.00001
+stable_high4            4.000   0.0    0.283    0.550  [ 0.31, 0.98]  0.250  0.200 -0.050  0.00087
+random_pt4              4.000   0.0    0.231    0.450  [ 0.24, 0.85]  0.250  0.150 -0.100  0.00085
+
+-- k=3
+arm              param   kbar   k0% tokflip% seqflip%         95%CI  harm%  help%    net       KL
+-------------------------------------------------------------------------------------------------
+ref_repeat              3.000   0.0    0.000    0.000  [ 0.00, 0.19]  0.000  0.000 +0.000  0.00000
+stable_low3             3.000   0.0    0.000    0.000  [ 0.00, 0.19]  0.000  0.000 +0.000  0.00000
+stable_high3            3.000   0.0    0.154    0.300  [ 0.14, 0.65]  0.100  0.200 +0.100  0.00113
+random_pt3              3.000   0.0    0.257    0.500  [ 0.27, 0.92]  0.050  0.300 +0.250  0.00075
+
+-- k=2
+arm              param   kbar   k0% tokflip% seqflip%         95%CI  harm%  help%    net       KL
+-------------------------------------------------------------------------------------------------
+ref_repeat              2.000   0.0    0.000    0.000  [ 0.00, 0.19]  0.000  0.000 +0.000  0.00000
+stable_low2             2.000   0.0    0.000    0.000  [ 0.00, 0.19]  0.000  0.000 +0.000  0.00000
+stable_high2            2.000   0.0    0.540    1.050  [ 0.69, 1.60]  0.500  0.450 -0.050  0.00647
+random_pt2              2.000   0.0    0.669    1.300  [ 0.89, 1.90]  0.650  0.550 -0.100  0.00622
+
+== 3. shortest row: alone vs alone+extra right pad vs 4 identical copies (fixed4 expert-support mismatches, w>1e-4)
+  alone+64 pad: expert-support mismatches vs alone 559/4032 (13.86%)
+  4 identical copies: expert-support mismatches vs alone 617/4032 (15.30%)

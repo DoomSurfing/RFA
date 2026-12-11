@@ -1,0 +1,26 @@
+generated 20261024_130054 | seeds with any result: [42]
+
+== fixed4 / LL scoring / seeds [42] (mean +- sample std) ==
+boolq           75.20 +-  nan   [75.2]
+piqa            88.41 +-  nan   [88.41]
+social_iqa      81.17 +-  nan   [81.17]
+hellaswag       95.45 +-  nan   [95.45]
+winogrande      86.19 +-  nan   [86.19]
+arc_easy        91.54 +-  nan   [91.54]
+arc_challenge   80.38 +-  nan   [80.38]
+openbookqa      87.60 +-  nan   [87.6]
+AVERAGE         85.74 +-  nan   [85.74]
+
+== fixed4 / GEN scoring / seeds [42] (mean +- sample std) ==
+boolq           75.02 +-  nan   [75.02]
+piqa            88.57 +-  nan   [88.57]
+social_iqa      81.01 +-  nan   [81.01]
+hellaswag       95.43 +-  nan   [95.43]
+winogrande      86.42 +-  nan   [86.42]
+arc_easy        91.54 +-  nan   [91.54]
+arc_challenge   80.55 +-  nan   [80.55]
+openbookqa      87.40 +-  nan   [87.4]
+AVERAGE         85.74 +-  nan   [85.74]
+
+== fixed-k frontier, LL average ==
+fixed4   n=1   85.74 +-  nan   by seed {42: 85.74}

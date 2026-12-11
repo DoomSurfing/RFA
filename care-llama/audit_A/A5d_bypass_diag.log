@@ -1,0 +1,20 @@
+[audit] meta-llama/Llama-3.1-8B | run llama31_moe_fixed4_s42 | bos_ids [128000] pad 128004 eos 128001 | USE_BOS True
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 12427.12it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[bypass B=3] eps=0.5039 eps_b=0.1260 (0.25*eps=0.1260) ref_k=8
+  L5.gate_proj: hook ||Wx|| rel err 0.00e+00
+     ratio scale*||D_ref||/||Wx|| p10/50/90 rest [0.0562 0.0819 0.143 ] pos0 [0.1321 0.1321 0.1321] | k0 == (ratio<=eps_b): True | k0 rest 0.855 pos0 0.000
+  L20.down_proj: hook ||Wx|| rel err 0.00e+00
+     ratio scale*||D_ref||/||Wx|| p10/50/90 rest [0.1374 0.3901 2.6024] pos0 [2.6315 2.6315 2.6315] | k0 == (ratio<=eps_b): True | k0 rest 0.050 pos0 0.000
+  L31.up_proj: hook ||Wx|| rel err 0.00e+00
+     ratio scale*||D_ref||/||Wx|| p10/50/90 rest [0.0342 0.2056 1.4579] pos0 [0.1921 0.1921 0.1921] | k0 == (ratio<=eps_b): True | k0 rest 0.443 pos0 0.000
+  weights: rows violating (sum==1 if k>0, ==0 if k==0): 0/704832 | support != k (zero-prob experts): 0/704832
+  padding invariance rfa_k8_bypass_B3: row len 182/283 k mismatches solo-vs-batch 1240/17472
+  padding invariance care_B3: row len 182/283 k mismatches solo-vs-batch 1242/17472
+  padding invariance rfa_k8_B3: row len 182/283 k mismatches solo-vs-batch 2101/17472
+  top k=0 tokens (gate_proj):  [('Ġthe', 13380, 0.37), (':', 10362, 0.31), ('Ġto', 10061, 0.42), ('.', 6876, 0.39), (',', 5702, 0.46), ('Ġa', 5321, 0.41), ('2', 4483, 0.31), ('1', 4464, 0.3), ('###', 4009, 0.31), ('Ġand', 3465, 0.38)] | share of all k0: 0.24
+  top k=0 tokens (up_proj):  [('Ġthe', 6001, 0.17), ('Ġto', 5277, 0.22), (':', 3149, 0.1), ('.', 2997, 0.17), (',', 2830, 0.23), ('###', 2466, 0.19), ('Ġa', 2352, 0.18), ('Ġand', 1978, 0.21), ('<|end_of_text|>', 1923, 0.3), (':Ċ', 1750, 0.14)] | share of all k0: 0.213
+  top k=0 tokens (down_proj):  [('Ġthe', 3708, 0.1), ('Ġto', 2322, 0.1), ('Ġa', 1878, 0.14), ('<|end_of_text|>', 1595, 0.25), (':', 1537, 0.05), ('.', 1472, 0.08), (',', 1414, 0.11), ('Ġof', 1296, 0.2), ('Ġyou', 1145, 0.16), ('Ġyour', 995, 0.17)] | share of all k0: 0.186
+  k0% by layer gate_proj: [51, 54, 53, 60, 68, 74, 69, 70, 55, 76, 65, 52, 37, 57, 23, 2, 1, 0, 1, 18, 13, 13, 35, 38, 40, 43, 8, 21, 20, 1, 2, 62]
+  k0% by layer up_proj: [32, 30, 27, 26, 22, 34, 34, 39, 34, 36, 44, 22, 34, 13, 2, 0, 0, 0, 0, 1, 0, 0, 40, 28, 18, 1, 0, 18, 18, 0, 0, 47]
+  k0% by layer down_proj: [31, 22, 26, 21, 15, 12, 13, 13, 10, 6, 13, 9, 9, 16, 1, 2, 1, 0, 14, 20, 4, 2, 18, 14, 3, 3, 33, 15, 1, 3, 1, 36]

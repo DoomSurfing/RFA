@@ -1,0 +1,60 @@
+{
+ "run": "llama31_moe_fixed4_s45",
+ "tag": "fixed2",
+ "gate": "fixed",
+ "k": 2,
+ "tau": null,
+ "limit": null,
+ "seed": 45,
+ "tasks": {
+  "boolq": {
+   "n": 3270,
+   "max_prompt_tok": 45,
+   "acc_ll": 71.92660550458716,
+   "sec": 29.27716827392578
+  },
+  "piqa": {
+   "n": 1838,
+   "max_prompt_tok": 504,
+   "acc_ll": 85.3645266594124,
+   "sec": 44.691192865371704
+  },
+  "social_iqa": {
+   "n": 1954,
+   "max_prompt_tok": 120,
+   "acc_ll": 77.89150460593655,
+   "sec": 54.36590933799744
+  },
+  "hellaswag": {
+   "n": 10042,
+   "max_prompt_tok": 393,
+   "acc_ll": 93.71639115714001,
+   "sec": 861.2443795204163
+  },
+  "winogrande": {
+   "n": 1267,
+   "max_prompt_tok": 77,
+   "acc_ll": 84.92501973164957,
+   "sec": 14.73786187171936
+  },
+  "arc_easy": {
+   "n": 2376,
+   "max_prompt_tok": 222,
+   "acc_ll": 87.62626262626263,
+   "sec": 72.64561319351196
+  },
+  "arc_challenge": {
+   "n": 1172,
+   "max_prompt_tok": 220,
+   "acc_ll": 75.25597269624573,
+   "sec": 39.99180603027344
+  },
+  "openbookqa": {
+   "n": 500,
+   "max_prompt_tok": 135,
+   "acc_ll": 83.6,
+   "sec": 14.460657119750977
+  }
+ },
+ "avg_ll": 82.53828537265426
+}

@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 8734.01it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[id_boolq] n=3270 acc=74.53 msp=0.965 H=0.711 D=0.528 mean-vs-sum agree 1.000 (28s)
+[id_piqa] n=1838 acc=88.14 msp=0.984 H=0.715 D=0.538 mean-vs-sum agree 1.000 (44s)
+[id_social_iqa] n=1954 acc=79.94 msp=0.952 H=0.709 D=0.533 mean-vs-sum agree 1.000 (53s)
+[id_hellaswag] n=10042 acc=95.65 msp=0.992 H=0.758 D=0.570 mean-vs-sum agree 1.000 (859s)
+[id_winogrande] n=1267 acc=87.45 msp=0.990 H=0.713 D=0.535 mean-vs-sum agree 1.000 (17s)
+[id_arc_easy] n=2376 acc=91.20 msp=0.979 H=0.701 D=0.528 mean-vs-sum agree 1.000 (73s)
+[id_arc_challenge] n=1172 acc=80.46 msp=0.959 H=0.704 D=0.530 mean-vs-sum agree 1.000 (39s)
+[id_openbookqa] n=500 acc=87.00 msp=0.969 H=0.690 D=0.520 mean-vs-sum agree 1.000 (14s)
+[ood_val_ood] n=1000 acc=42.90 msp=0.849 H=0.730 D=0.545 mean-vs-sum agree 1.000 (49s)
+[mem] peak allocated 17.6 GiB | peak_mem_gib=17.589 minutes=19.804 id_acc=88.661 ece_msp=0.094 ood_val_ood/auroc_1-msp=0.841 ood_val_ood/auroc_choice_entropy=0.829 ood_val_ood/auroc_prompt_len(confound)=0.570 ood_val_ood/auroc_router_H=0.526 ood_val_ood/auroc_disagreement_D=0.490 ood_val_ood/auroc_u(w=0)=0.526 ood_val_ood/auroc_u(w=0.25)=0.520 ood_val_ood/auroc_u(w=0.5)=0.512 ood_val_ood/auroc_u(w=0.75)=0.502 ood_val_ood/auroc_u(w=1)=0.490

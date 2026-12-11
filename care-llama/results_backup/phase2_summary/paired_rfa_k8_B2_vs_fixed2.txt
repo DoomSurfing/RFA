@@ -1,0 +1,6 @@
+seed 42: rfa_k8_B2 - fixed2 = -6.166  95% CI [-6.874, -5.472]
+seed 43: rfa_k8_B2 - fixed2 = -3.886  95% CI [-4.513, -3.268]
+seed 44: rfa_k8_B2 - fixed2 = -4.694  95% CI [-5.354, -4.036]
+seed 45: rfa_k8_B2 - fixed2 = -3.845  95% CI [-4.499, -3.164]
+seed 46: rfa_k8_B2 - fixed2 = -3.161  95% CI [-3.784, -2.483]
+across seeds: -4.350 +- 1.151 (sample std) | seeds with delta>0: 0/5

@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 5822.11it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 5.45e-03 max 1.59e-02 | gate fixed1 | trained seed 42
+[boolq] n 3270 | max_prompt_tok 44 | acc_ll 69.39 | sec 26.98
+[piqa] n 1838 | max_prompt_tok 503 | acc_ll 81.94 | sec 45.81
+[social_iqa] n 1954 | max_prompt_tok 119 | acc_ll 74.21 | sec 51.18
+[hellaswag] n 10042 | max_prompt_tok 405 | acc_ll 88.46 | sec 775.59
+[winogrande] n 1267 | max_prompt_tok 76 | acc_ll 80.90 | sec 17.41
+[arc_easy] n 2376 | max_prompt_tok 221 | acc_ll 88.72 | sec 64.45
+[arc_challenge] n 1172 | max_prompt_tok 223 | acc_ll 77.90 | sec 29.82
+[openbookqa] n 500 | max_prompt_tok 134 | acc_ll 80.00 | sec 13.28
+AVERAGE (macro over tasks): {'acc_ll': 80.19}

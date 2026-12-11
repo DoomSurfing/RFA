@@ -1,0 +1,22 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10590.65it/s]
+module        max|x|   frac_seqs_max_at_pos0   median_token_max   median(seq_max/median)
+L0.gate_proj      10.1     0.00                     8.12               1.2
+L0.down_proj      19.0     0.75                     4.28               4.2
+L1.gate_proj     151.0     0.00                    88.00               1.5
+L1.down_proj      37.5     0.00                     1.66              13.8
+L2.gate_proj     119.5     0.00                    66.50               1.4
+L2.down_proj      34.0     0.00                     3.12               8.4
+L3.gate_proj     100.5     1.00                    43.50               1.7
+L3.down_proj     254.0     1.00                     3.58              58.1
+L4.gate_proj      84.0     1.00                    33.75               2.5
+L4.down_proj     472.0     1.00                     5.19              88.7
+L8.gate_proj      33.0     1.00                     5.62               5.9
+L8.down_proj      27.4     0.94                     4.75               5.1
+L14.gate_proj     17.9     1.00                     5.44               3.3
+L14.down_proj     17.8     0.00                     3.72               4.0
+L26.gate_proj    110.5     1.00                    25.12               4.4
+L26.down_proj   5920.0     1.00                    28.75             191.4
+L27.gate_proj     98.0     1.00                    40.75               1.7
+L27.down_proj   1056.0     1.00                   171.00               6.2
+first token of batch[0]: '### Instruction:\n'

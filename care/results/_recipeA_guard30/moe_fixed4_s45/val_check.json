@@ -1,0 +1,14 @@
+{
+ "tripped_22583": {
+  "step": 22583,
+  "val_loss": 0.916167226741481,
+  "val_token_acc": 96.92595108695652,
+  "val_exact_match": 90.95
+ },
+ "snap_22000": {
+  "step": 22000,
+  "val_loss": 0.6817279693760842,
+  "val_token_acc": 97.11277173913044,
+  "val_exact_match": 91.5
+ }
+}

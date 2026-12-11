@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 2/291 [00:00<00:14, 19.99it/s]Loading weights:   1%|▏         | 4/291 [00:00<00:14, 19.51it/s]Loading weights:  22%|██▏       | 63/291 [00:00<00:01, 195.73it/s]Loading weights:  58%|█████▊    | 170/291 [00:00<00:00, 468.87it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 579.71it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate fixed_bypass_B3 | trained seed 42
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 76.06 | mean_k 3.10 | sec 428.30
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 89.61 | mean_k 2.98 | sec 758.10
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 81.63 | mean_k 3.15 | sec 874.91

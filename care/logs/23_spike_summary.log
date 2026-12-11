@@ -1,0 +1,19 @@
+files:
+  results/failed_v2_warmup100/moe_fixed4_s42.spikes.seg0.jsonl
+  results/failed_v3_warmup3pct_no_guard/moe_fixed4_s42.spikes.jsonl
+  results/failed_v3_warmup3pct_step3540/moe_fixed4_s42.spikes.jsonl
+unique spike records: 1181
+
+[all spikes (pre-clip gn > 5)] n=1181
+  top-1 parameter kind : {'B': 348, 'router': 596, 'A': 237}
+  top-1 layer band     : {'L0-4': 784, 'L23-27': 234, 'L5-22': 163}
+  top-1 projection     : {'up_proj': 392, 'down_proj': 415, 'gate_proj': 374}
+  a router is in the top-6 for 88% of records
+
+[large spikes (gn > 50)] n=203
+  top-1 parameter kind : {'B': 64, 'router': 104, 'A': 35}
+  top-1 layer band     : {'L0-4': 149, 'L23-27': 29, 'L5-22': 25}
+  top-1 projection     : {'up_proj': 77, 'gate_proj': 65, 'down_proj': 61}
+  a router is in the top-6 for 90% of records
+
+training-example indices appearing in >= 3 distinct spike batches: none

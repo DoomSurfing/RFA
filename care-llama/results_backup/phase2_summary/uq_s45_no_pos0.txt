@@ -1,0 +1,104 @@
+
+=== fixed4 | pooled ID n=22419 ===
+acc 88.66 | ECE(msp,12 bins) 0.094 | AURC 0.0297 | sel.acc@80% msp 94.99 | sel.acc@80% u 86.08
+   OOD-AUROC vs ood_val_ood  1-msp           0.841  [0.829,0.851]
+   OOD-AUROC vs ood_val_ood  choice_entropy  0.829  [0.817,0.840]
+   OOD-AUROC vs ood_val_ood  prompt_len(confound) 0.570  [0.560,0.580]
+   OOD-AUROC vs ood_val_ood  router_H        0.524  [0.511,0.537]
+   OOD-AUROC vs ood_val_ood  disagreement_D  0.483  [0.472,0.496]
+   OOD-AUROC vs ood_val_ood  u(w=0)          0.524  [0.511,0.537]
+   OOD-AUROC vs ood_val_ood  u(w=0.25)       0.516  [0.503,0.530]
+   OOD-AUROC vs ood_val_ood  u(w=0.5)        0.507  [0.495,0.521]
+   OOD-AUROC vs ood_val_ood  u(w=0.75)       0.497  [0.485,0.510]
+   OOD-AUROC vs ood_val_ood  u(w=1)          0.483  [0.472,0.496]
+
+=== care_B4 | pooled ID n=22419 ===
+acc 87.85 | ECE(msp,12 bins) 0.086 | AURC 0.0391 | sel.acc@80% msp 93.95 | sel.acc@80% u 85.06
+   OOD-AUROC vs ood_val_ood  1-msp           0.820  [0.808,0.832]
+   OOD-AUROC vs ood_val_ood  choice_entropy  0.808  [0.796,0.819]
+   OOD-AUROC vs ood_val_ood  prompt_len(confound) 0.570  [0.560,0.580]
+   OOD-AUROC vs ood_val_ood  router_H        0.562  [0.549,0.574]
+   OOD-AUROC vs ood_val_ood  disagreement_D  0.497  [0.486,0.509]
+   OOD-AUROC vs ood_val_ood  u(w=0)          0.562  [0.549,0.574]
+   OOD-AUROC vs ood_val_ood  u(w=0.25)       0.545  [0.533,0.558]
+   OOD-AUROC vs ood_val_ood  u(w=0.5)        0.529  [0.518,0.541]
+   OOD-AUROC vs ood_val_ood  u(w=0.75)       0.513  [0.502,0.525]
+   OOD-AUROC vs ood_val_ood  u(w=1)          0.497  [0.486,0.509]
+
+=== rfa_k8_B4 | pooled ID n=22419 ===
+acc 88.16 | ECE(msp,12 bins) 0.103 | AURC 0.0361 | sel.acc@80% msp 94.58 | sel.acc@80% u 85.54
+   OOD-AUROC vs ood_val_ood  1-msp           0.832  [0.818,0.844]
+   OOD-AUROC vs ood_val_ood  choice_entropy  0.822  [0.809,0.835]
+   OOD-AUROC vs ood_val_ood  prompt_len(confound) 0.570  [0.560,0.580]
+   OOD-AUROC vs ood_val_ood  router_H        0.552  [0.539,0.567]
+   OOD-AUROC vs ood_val_ood  disagreement_D  0.477  [0.464,0.491]
+   OOD-AUROC vs ood_val_ood  u(w=0)          0.552  [0.539,0.567]
+   OOD-AUROC vs ood_val_ood  u(w=0.25)       0.534  [0.521,0.549]
+   OOD-AUROC vs ood_val_ood  u(w=0.5)        0.516  [0.503,0.530]
+   OOD-AUROC vs ood_val_ood  u(w=0.75)       0.497  [0.484,0.511]
+   OOD-AUROC vs ood_val_ood  u(w=1)          0.477  [0.464,0.491]
+
+=== fixed3 | pooled ID n=22419 ===
+acc 88.01 | ECE(msp,12 bins) 0.091 | AURC 0.0303 | sel.acc@80% msp 94.69 | sel.acc@80% u 85.33
+   OOD-AUROC vs ood_val_ood  1-msp           0.854  [0.842,0.865]
+   OOD-AUROC vs ood_val_ood  choice_entropy  0.840  [0.828,0.851]
+   OOD-AUROC vs ood_val_ood  prompt_len(confound) 0.570  [0.560,0.580]
+   OOD-AUROC vs ood_val_ood  router_H        0.521  [0.507,0.535]
+   OOD-AUROC vs ood_val_ood  disagreement_D  0.467  [0.453,0.480]
+   OOD-AUROC vs ood_val_ood  u(w=0)          0.521  [0.507,0.535]
+   OOD-AUROC vs ood_val_ood  u(w=0.25)       0.512  [0.498,0.526]
+   OOD-AUROC vs ood_val_ood  u(w=0.5)        0.501  [0.487,0.514]
+   OOD-AUROC vs ood_val_ood  u(w=0.75)       0.486  [0.472,0.499]
+   OOD-AUROC vs ood_val_ood  u(w=1)          0.467  [0.453,0.480]
+
+=== rfa_k8_B3 | pooled ID n=22419 ===
+acc 86.77 | ECE(msp,12 bins) 0.113 | AURC 0.0447 | sel.acc@80% msp 93.14 | sel.acc@80% u 83.87
+   OOD-AUROC vs ood_val_ood  1-msp           0.821  [0.807,0.835]
+   OOD-AUROC vs ood_val_ood  choice_entropy  0.811  [0.796,0.825]
+   OOD-AUROC vs ood_val_ood  prompt_len(confound) 0.570  [0.560,0.580]
+   OOD-AUROC vs ood_val_ood  router_H        0.590  [0.577,0.604]
+   OOD-AUROC vs ood_val_ood  disagreement_D  0.484  [0.473,0.498]
+   OOD-AUROC vs ood_val_ood  u(w=0)          0.590  [0.577,0.604]
+   OOD-AUROC vs ood_val_ood  u(w=0.25)       0.564  [0.552,0.577]
+   OOD-AUROC vs ood_val_ood  u(w=0.5)        0.538  [0.526,0.550]
+   OOD-AUROC vs ood_val_ood  u(w=0.75)       0.512  [0.500,0.524]
+   OOD-AUROC vs ood_val_ood  u(w=1)          0.484  [0.473,0.498]
+
+=== rfa_k8_bypass_B3 | pooled ID n=22419 ===
+acc 88.88 | ECE(msp,12 bins) 0.095 | AURC 0.0302 | sel.acc@80% msp 95.33 | sel.acc@80% u 86.86
+   OOD-AUROC vs ood_val_ood  1-msp           0.852  [0.840,0.864]
+   OOD-AUROC vs ood_val_ood  choice_entropy  0.844  [0.832,0.856]
+   OOD-AUROC vs ood_val_ood  prompt_len(confound) 0.570  [0.560,0.580]
+   OOD-AUROC vs ood_val_ood  router_H        0.559  [0.545,0.573]
+   OOD-AUROC vs ood_val_ood  disagreement_D  0.047  [0.042,0.052]
+   OOD-AUROC vs ood_val_ood  u(w=0)          0.559  [0.545,0.573]
+   OOD-AUROC vs ood_val_ood  u(w=0.25)       0.404  [0.388,0.418]
+   OOD-AUROC vs ood_val_ood  u(w=0.5)        0.215  [0.202,0.228]
+   OOD-AUROC vs ood_val_ood  u(w=0.75)       0.083  [0.075,0.091]
+   OOD-AUROC vs ood_val_ood  u(w=1)          0.047  [0.042,0.052]
+
+=== fixed2 | pooled ID n=22419 ===
+acc 86.14 | ECE(msp,12 bins) 0.099 | AURC 0.0371 | sel.acc@80% msp 93.53 | sel.acc@80% u 83.29
+   OOD-AUROC vs ood_val_ood  1-msp           0.852  [0.841,0.863]
+   OOD-AUROC vs ood_val_ood  choice_entropy  0.838  [0.827,0.849]
+   OOD-AUROC vs ood_val_ood  prompt_len(confound) 0.570  [0.560,0.580]
+   OOD-AUROC vs ood_val_ood  router_H        0.566  [0.550,0.580]
+   OOD-AUROC vs ood_val_ood  disagreement_D  0.465  [0.450,0.480]
+   OOD-AUROC vs ood_val_ood  u(w=0)          0.566  [0.550,0.580]
+   OOD-AUROC vs ood_val_ood  u(w=0.25)       0.553  [0.538,0.568]
+   OOD-AUROC vs ood_val_ood  u(w=0.5)        0.536  [0.520,0.551]
+   OOD-AUROC vs ood_val_ood  u(w=0.75)       0.510  [0.494,0.525]
+   OOD-AUROC vs ood_val_ood  u(w=1)          0.465  [0.450,0.480]
+
+=== rfa_k8_B2 | pooled ID n=22419 ===
+acc 82.44 | ECE(msp,12 bins) 0.150 | AURC 0.0836 | sel.acc@80% msp 88.58 | sel.acc@80% u 79.06
+   OOD-AUROC vs ood_val_ood  1-msp           0.772  [0.756,0.785]
+   OOD-AUROC vs ood_val_ood  choice_entropy  0.761  [0.744,0.774]
+   OOD-AUROC vs ood_val_ood  prompt_len(confound) 0.570  [0.560,0.580]
+   OOD-AUROC vs ood_val_ood  router_H        0.623  [0.608,0.639]
+   OOD-AUROC vs ood_val_ood  disagreement_D  0.508  [0.498,0.520]
+   OOD-AUROC vs ood_val_ood  u(w=0)          0.623  [0.608,0.639]
+   OOD-AUROC vs ood_val_ood  u(w=0.25)       0.595  [0.581,0.609]
+   OOD-AUROC vs ood_val_ood  u(w=0.5)        0.565  [0.553,0.577]
+   OOD-AUROC vs ood_val_ood  u(w=0.75)       0.536  [0.525,0.547]
+   OOD-AUROC vs ood_val_ood  u(w=1)          0.508  [0.498,0.520]

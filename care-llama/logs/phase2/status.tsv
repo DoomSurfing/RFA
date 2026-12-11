@@ -1,0 +1,392 @@
+2026-11-27 09:25:06	PHASE2_START seeds=[42 43 44 45 46] tiers=[1 2 3] dry=0
+2026-11-27 09:25:06	CALIB_START llama31_moe_fixed4_s42 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-11-27 09:37:12	CALIB_DONE llama31_moe_fixed4_s42
+2026-11-27 09:37:12	EVAL_START llama31_moe_fixed4_s42 rfa_k8_B2 attempt 1
+2026-11-27 09:57:14	EVAL_DONE llama31_moe_fixed4_s42 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 74.75}
+2026-11-27 09:57:15	EVAL_START llama31_moe_fixed4_s42 rfa_k4_B2 attempt 1
+2026-11-27 10:17:17	EVAL_DONE llama31_moe_fixed4_s42 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 77.69}
+2026-11-27 10:17:17	EVAL_START llama31_moe_fixed4_s42 rfa_k8_bypass_B2 attempt 1
+2026-11-27 10:37:04	EVAL_DONE llama31_moe_fixed4_s42 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.94}
+2026-11-27 10:37:04	EVAL_START llama31_moe_fixed4_s42 care_B2 attempt 1
+2026-11-27 10:56:31	EVAL_DONE llama31_moe_fixed4_s42 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 74.28}
+2026-11-27 10:56:31	EVAL_START llama31_moe_fixed4_s42 nucleus_B2 attempt 1
+2026-11-27 11:16:00	EVAL_DONE llama31_moe_fixed4_s42 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 75.44}
+2026-11-27 11:16:00	EVAL_START llama31_moe_fixed4_s42 entropy_B2 attempt 1
+2026-11-27 11:34:43	EVAL_DONE llama31_moe_fixed4_s42 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 79.96}
+2026-11-27 11:34:43	EVAL_START llama31_moe_fixed4_s42 random_matched_rfa_k8_B2 attempt 1
+2026-11-27 11:53:13	EVAL_DONE llama31_moe_fixed4_s42 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 80.02}
+2026-11-27 11:53:13	EVAL_START llama31_moe_fixed4_s42 rfa_k8_B3 attempt 1
+2026-11-27 12:12:53	EVAL_DONE llama31_moe_fixed4_s42 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 82.68}
+2026-11-27 12:12:53	EVAL_START llama31_moe_fixed4_s42 rfa_k4_B3 attempt 1
+2026-11-27 12:32:25	EVAL_DONE llama31_moe_fixed4_s42 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.62}
+2026-11-27 12:32:25	EVAL_START llama31_moe_fixed4_s42 rfa_k8_bypass_B3 attempt 1
+2026-11-27 12:52:07	EVAL_DONE llama31_moe_fixed4_s42 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.65}
+2026-11-27 12:52:07	EVAL_START llama31_moe_fixed4_s42 care_B3 attempt 1
+2026-11-27 13:11:36	EVAL_DONE llama31_moe_fixed4_s42 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 78.53}
+2026-11-27 13:11:36	EVAL_START llama31_moe_fixed4_s42 nucleus_B3 attempt 1
+2026-11-27 13:31:02	EVAL_DONE llama31_moe_fixed4_s42 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 81.38}
+2026-11-27 13:31:02	EVAL_START llama31_moe_fixed4_s42 entropy_B3 attempt 1
+2026-11-27 13:49:23	EVAL_DONE llama31_moe_fixed4_s42 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.66}
+2026-11-27 13:49:23	EVAL_START llama31_moe_fixed4_s42 random_matched_rfa_k8_B3 attempt 1
+2026-11-27 14:07:53	EVAL_DONE llama31_moe_fixed4_s42 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 83.76}
+2026-11-27 14:07:53	FLIP_START llama31_moe_fixed4_s42 kappa=0
+2026-11-27 14:16:55	FLIP_DONE llama31_moe_fixed4_s42 kappa=0
+2026-11-27 14:16:55	FLIP_START llama31_moe_fixed4_s42 kappa=0.25
+2026-11-27 14:25:57	FLIP_DONE llama31_moe_fixed4_s42 kappa=0.25
+2026-11-27 14:25:57	CALIB_START llama31_moe_fixed4_s43 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-11-27 14:36:58	CALIB_DONE llama31_moe_fixed4_s43
+2026-11-27 14:36:58	EVAL_START llama31_moe_fixed4_s43 rfa_k8_B2 attempt 1
+2026-11-27 14:56:40	EVAL_DONE llama31_moe_fixed4_s43 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 78.84}
+2026-11-27 14:56:40	EVAL_START llama31_moe_fixed4_s43 rfa_k4_B2 attempt 1
+2026-11-27 15:16:12	EVAL_DONE llama31_moe_fixed4_s43 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 79.81}
+2026-11-27 15:16:12	EVAL_START llama31_moe_fixed4_s43 rfa_k8_bypass_B2 attempt 1
+2026-11-27 15:35:53	EVAL_DONE llama31_moe_fixed4_s43 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.74}
+2026-11-27 15:35:53	EVAL_START llama31_moe_fixed4_s43 care_B2 attempt 1
+2026-11-27 15:55:21	EVAL_DONE llama31_moe_fixed4_s43 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 79.97}
+2026-11-27 15:55:21	EVAL_START llama31_moe_fixed4_s43 nucleus_B2 attempt 1
+2026-11-27 16:14:50	EVAL_DONE llama31_moe_fixed4_s43 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 80.21}
+2026-11-27 16:14:51	EVAL_START llama31_moe_fixed4_s43 entropy_B2 attempt 1
+2026-11-27 16:33:15	EVAL_DONE llama31_moe_fixed4_s43 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 81.85}
+2026-11-27 16:33:15	EVAL_START llama31_moe_fixed4_s43 random_matched_rfa_k8_B2 attempt 1
+2026-11-27 16:51:45	EVAL_DONE llama31_moe_fixed4_s43 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 79.18}
+2026-11-27 16:51:45	EVAL_START llama31_moe_fixed4_s43 rfa_k8_B3 attempt 1
+2026-11-27 17:11:29	EVAL_DONE llama31_moe_fixed4_s43 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 82.64}
+2026-11-27 17:11:29	EVAL_START llama31_moe_fixed4_s43 rfa_k4_B3 attempt 1
+2026-11-27 17:30:59	EVAL_DONE llama31_moe_fixed4_s43 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.61}
+2026-11-27 17:30:59	EVAL_START llama31_moe_fixed4_s43 rfa_k8_bypass_B3 attempt 1
+2026-11-27 17:50:41	EVAL_DONE llama31_moe_fixed4_s43 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.69}
+2026-11-27 17:50:41	EVAL_START llama31_moe_fixed4_s43 care_B3 attempt 1
+2026-11-27 18:10:10	EVAL_DONE llama31_moe_fixed4_s43 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 82.39}
+2026-11-27 18:10:10	EVAL_START llama31_moe_fixed4_s43 nucleus_B3 attempt 1
+2026-11-27 18:29:36	EVAL_DONE llama31_moe_fixed4_s43 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 82.27}
+2026-11-27 18:29:36	EVAL_START llama31_moe_fixed4_s43 entropy_B3 attempt 1
+2026-11-27 18:47:56	EVAL_DONE llama31_moe_fixed4_s43 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.03}
+2026-11-27 18:47:56	EVAL_START llama31_moe_fixed4_s43 random_matched_rfa_k8_B3 attempt 1
+2026-11-27 19:06:26	EVAL_DONE llama31_moe_fixed4_s43 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 82.79}
+2026-11-27 19:06:26	FLIP_START llama31_moe_fixed4_s43 kappa=0
+2026-11-27 19:15:27	FLIP_DONE llama31_moe_fixed4_s43 kappa=0
+2026-11-27 19:15:27	FLIP_START llama31_moe_fixed4_s43 kappa=0.25
+2026-11-27 19:24:29	FLIP_DONE llama31_moe_fixed4_s43 kappa=0.25
+2026-11-27 19:24:29	CALIB_START llama31_moe_fixed4_s44 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-11-27 19:36:39	CALIB_DONE llama31_moe_fixed4_s44
+2026-11-27 19:36:39	EVAL_START llama31_moe_fixed4_s44 rfa_k8_B2 attempt 1
+2026-11-27 19:56:21	EVAL_DONE llama31_moe_fixed4_s44 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 78.07}
+2026-11-27 19:56:21	EVAL_START llama31_moe_fixed4_s44 rfa_k4_B2 attempt 1
+2026-11-27 20:15:51	EVAL_DONE llama31_moe_fixed4_s44 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 80.93}
+2026-11-27 20:15:51	EVAL_START llama31_moe_fixed4_s44 rfa_k8_bypass_B2 attempt 1
+2026-11-27 20:35:39	EVAL_DONE llama31_moe_fixed4_s44 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.89}
+2026-11-27 20:35:39	EVAL_START llama31_moe_fixed4_s44 care_B2 attempt 1
+2026-11-27 20:55:06	EVAL_DONE llama31_moe_fixed4_s44 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 76.85}
+2026-11-27 20:55:06	EVAL_START llama31_moe_fixed4_s44 nucleus_B2 attempt 1
+2026-11-27 21:14:36	EVAL_DONE llama31_moe_fixed4_s44 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 77.59}
+2026-11-27 21:14:36	EVAL_START llama31_moe_fixed4_s44 entropy_B2 attempt 1
+2026-11-27 21:33:02	EVAL_DONE llama31_moe_fixed4_s44 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.47}
+2026-11-27 21:33:02	EVAL_START llama31_moe_fixed4_s44 random_matched_rfa_k8_B2 attempt 1
+2026-11-27 21:51:42	EVAL_DONE llama31_moe_fixed4_s44 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 79.84}
+2026-11-27 21:51:42	EVAL_START llama31_moe_fixed4_s44 rfa_k8_B3 attempt 1
+2026-11-27 22:11:25	EVAL_DONE llama31_moe_fixed4_s44 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 83.26}
+2026-11-27 22:11:25	EVAL_START llama31_moe_fixed4_s44 rfa_k4_B3 attempt 1
+2026-11-27 22:30:58	EVAL_DONE llama31_moe_fixed4_s44 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.28}
+2026-11-27 22:30:58	EVAL_START llama31_moe_fixed4_s44 rfa_k8_bypass_B3 attempt 1
+2026-11-27 22:50:39	EVAL_DONE llama31_moe_fixed4_s44 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.98}
+2026-11-27 22:50:39	EVAL_START llama31_moe_fixed4_s44 care_B3 attempt 1
+2026-11-27 23:10:06	EVAL_DONE llama31_moe_fixed4_s44 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 80.49}
+2026-11-27 23:10:06	EVAL_START llama31_moe_fixed4_s44 nucleus_B3 attempt 1
+2026-11-27 23:29:31	EVAL_DONE llama31_moe_fixed4_s44 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 81.85}
+2026-11-27 23:29:31	EVAL_START llama31_moe_fixed4_s44 entropy_B3 attempt 1
+2026-11-27 23:47:52	EVAL_DONE llama31_moe_fixed4_s44 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.32}
+2026-11-27 23:47:52	EVAL_START llama31_moe_fixed4_s44 random_matched_rfa_k8_B3 attempt 1
+2026-11-28 00:06:25	EVAL_DONE llama31_moe_fixed4_s44 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 83.41}
+2026-11-28 00:06:25	FLIP_START llama31_moe_fixed4_s44 kappa=0
+2026-11-28 00:15:27	FLIP_DONE llama31_moe_fixed4_s44 kappa=0
+2026-11-28 00:15:27	FLIP_START llama31_moe_fixed4_s44 kappa=0.25
+2026-11-28 00:24:29	FLIP_DONE llama31_moe_fixed4_s44 kappa=0.25
+2026-11-28 00:24:29	CALIB_START llama31_moe_fixed4_s45 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-11-28 00:36:47	CALIB_DONE llama31_moe_fixed4_s45
+2026-11-28 00:36:47	EVAL_START llama31_moe_fixed4_s45 rfa_k8_B2 attempt 1
+2026-11-28 00:56:27	EVAL_DONE llama31_moe_fixed4_s45 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 78.69}
+2026-11-28 00:56:27	EVAL_START llama31_moe_fixed4_s45 rfa_k4_B2 attempt 1
+2026-11-28 01:16:01	EVAL_DONE llama31_moe_fixed4_s45 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 81.42}
+2026-11-28 01:16:01	EVAL_START llama31_moe_fixed4_s45 rfa_k8_bypass_B2 attempt 1
+2026-11-28 01:35:45	EVAL_DONE llama31_moe_fixed4_s45 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.35}
+2026-11-28 01:35:45	EVAL_START llama31_moe_fixed4_s45 care_B2 attempt 1
+2026-11-28 01:55:11	EVAL_DONE llama31_moe_fixed4_s45 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 80.48}
+2026-11-28 01:55:11	EVAL_START llama31_moe_fixed4_s45 nucleus_B2 attempt 1
+2026-11-28 02:14:34	EVAL_DONE llama31_moe_fixed4_s45 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 80.85}
+2026-11-28 02:14:34	EVAL_START llama31_moe_fixed4_s45 entropy_B2 attempt 1
+2026-11-28 02:32:57	EVAL_DONE llama31_moe_fixed4_s45 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.49}
+2026-11-28 02:32:57	EVAL_START llama31_moe_fixed4_s45 random_matched_rfa_k8_B2 attempt 1
+2026-11-28 02:51:27	EVAL_DONE llama31_moe_fixed4_s45 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 79.22}
+2026-11-28 02:51:27	EVAL_START llama31_moe_fixed4_s45 rfa_k8_B3 attempt 1
+2026-11-28 03:11:07	EVAL_DONE llama31_moe_fixed4_s45 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 83.01}
+2026-11-28 03:11:07	EVAL_START llama31_moe_fixed4_s45 rfa_k4_B3 attempt 1
+2026-11-28 03:30:43	EVAL_DONE llama31_moe_fixed4_s45 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.12}
+2026-11-28 03:30:44	EVAL_START llama31_moe_fixed4_s45 rfa_k8_bypass_B3 attempt 1
+2026-11-28 03:50:31	EVAL_DONE llama31_moe_fixed4_s45 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.7}
+2026-11-28 03:50:31	EVAL_START llama31_moe_fixed4_s45 care_B3 attempt 1
+2026-11-28 04:10:00	EVAL_DONE llama31_moe_fixed4_s45 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 82.42}
+2026-11-28 04:10:00	EVAL_START llama31_moe_fixed4_s45 nucleus_B3 attempt 1
+2026-11-28 04:29:31	EVAL_DONE llama31_moe_fixed4_s45 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 83.37}
+2026-11-28 04:29:31	EVAL_START llama31_moe_fixed4_s45 entropy_B3 attempt 1
+2026-11-28 04:47:54	EVAL_DONE llama31_moe_fixed4_s45 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.08}
+2026-11-28 04:47:54	EVAL_START llama31_moe_fixed4_s45 random_matched_rfa_k8_B3 attempt 1
+2026-11-28 05:08:16	EVAL_DONE llama31_moe_fixed4_s45 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 82.75}
+2026-11-28 05:08:16	FLIP_START llama31_moe_fixed4_s45 kappa=0
+2026-11-28 05:19:48	FLIP_DONE llama31_moe_fixed4_s45 kappa=0
+2026-11-28 05:19:48	FLIP_START llama31_moe_fixed4_s45 kappa=0.25
+2026-11-28 05:31:20	FLIP_DONE llama31_moe_fixed4_s45 kappa=0.25
+2026-11-28 05:31:20	CALIB_START llama31_moe_fixed4_s46 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-11-28 05:46:40	CALIB_DONE llama31_moe_fixed4_s46
+2026-11-28 05:46:40	EVAL_START llama31_moe_fixed4_s46 rfa_k8_B2 attempt 1
+2026-11-28 06:10:56	EVAL_DONE llama31_moe_fixed4_s46 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 79.84}
+2026-11-28 06:10:56	EVAL_START llama31_moe_fixed4_s46 rfa_k4_B2 attempt 1
+2026-11-28 06:34:54	EVAL_DONE llama31_moe_fixed4_s46 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.75}
+2026-11-28 06:34:54	EVAL_START llama31_moe_fixed4_s46 rfa_k8_bypass_B2 attempt 1
+2026-11-28 06:59:07	EVAL_DONE llama31_moe_fixed4_s46 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.88}
+2026-11-28 06:59:07	EVAL_START llama31_moe_fixed4_s46 care_B2 attempt 1
+2026-11-28 07:18:43	EVAL_DONE llama31_moe_fixed4_s46 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 80.8}
+2026-11-28 07:18:43	EVAL_START llama31_moe_fixed4_s46 nucleus_B2 attempt 1
+2026-11-28 07:38:16	EVAL_DONE llama31_moe_fixed4_s46 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 81.62}
+2026-11-28 07:38:16	EVAL_START llama31_moe_fixed4_s46 entropy_B2 attempt 1
+2026-11-28 07:56:42	EVAL_DONE llama31_moe_fixed4_s46 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 83.66}
+2026-11-28 07:56:42	EVAL_START llama31_moe_fixed4_s46 random_matched_rfa_k8_B2 attempt 1
+2026-11-28 08:16:24	EVAL_DONE llama31_moe_fixed4_s46 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 79.36}
+2026-11-28 08:16:24	EVAL_START llama31_moe_fixed4_s46 rfa_k8_B3 attempt 1
+2026-11-28 08:36:06	EVAL_DONE llama31_moe_fixed4_s46 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.09}
+2026-11-28 08:36:06	EVAL_START llama31_moe_fixed4_s46 rfa_k4_B3 attempt 1
+2026-11-28 08:55:41	EVAL_DONE llama31_moe_fixed4_s46 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.56}
+2026-11-28 08:55:41	EVAL_START llama31_moe_fixed4_s46 rfa_k8_bypass_B3 attempt 1
+2026-11-28 09:15:29	EVAL_DONE llama31_moe_fixed4_s46 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.26}
+2026-11-28 09:15:29	EVAL_START llama31_moe_fixed4_s46 care_B3 attempt 1
+2026-11-28 09:34:55	EVAL_DONE llama31_moe_fixed4_s46 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.26}
+2026-11-28 09:34:55	EVAL_START llama31_moe_fixed4_s46 nucleus_B3 attempt 1
+2026-11-28 09:54:35	EVAL_DONE llama31_moe_fixed4_s46 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.97}
+2026-11-28 09:54:35	EVAL_START llama31_moe_fixed4_s46 entropy_B3 attempt 1
+2026-11-28 10:13:01	EVAL_DONE llama31_moe_fixed4_s46 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.53}
+2026-11-28 10:13:01	EVAL_START llama31_moe_fixed4_s46 random_matched_rfa_k8_B3 attempt 1
+2026-11-28 10:31:29	EVAL_DONE llama31_moe_fixed4_s46 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 82.22}
+2026-11-28 10:31:29	FLIP_START llama31_moe_fixed4_s46 kappa=0
+2026-11-28 10:40:28	FLIP_DONE llama31_moe_fixed4_s46 kappa=0
+2026-11-28 10:40:28	FLIP_START llama31_moe_fixed4_s46 kappa=0.25
+2026-11-28 10:50:51	FLIP_DONE llama31_moe_fixed4_s46 kappa=0.25
+2026-11-28 10:50:51	FINALIZE (CPU tables)
+2026-11-28 10:51:29	TIER_DONE 1
+2026-11-28 10:51:29	UQ_START llama31_moe_fixed4_s42 fixed4 attempt 1
+2026-11-28 11:16:09	UQ_DONE llama31_moe_fixed4_s42 fixed4
+2026-11-28 11:16:09	UQ_START llama31_moe_fixed4_s42 care_B4 attempt 1
+2026-11-28 11:41:31	UQ_DONE llama31_moe_fixed4_s42 care_B4
+2026-11-28 11:41:31	UQ_START llama31_moe_fixed4_s42 rfa_k8_B4 attempt 1
+2026-11-28 12:07:15	UQ_DONE llama31_moe_fixed4_s42 rfa_k8_B4
+2026-11-28 12:07:15	UQ_START llama31_moe_fixed4_s42 fixed3 attempt 1
+2026-11-28 12:31:27	UQ_DONE llama31_moe_fixed4_s42 fixed3
+2026-11-28 12:31:27	UQ_START llama31_moe_fixed4_s42 rfa_k8_B3 attempt 1
+2026-11-28 12:57:49	UQ_DONE llama31_moe_fixed4_s42 rfa_k8_B3
+2026-11-28 12:57:49	UQ_START llama31_moe_fixed4_s42 fixed2 attempt 1
+2026-11-28 13:22:22	UQ_DONE llama31_moe_fixed4_s42 fixed2
+2026-11-28 13:22:22	UQ_START llama31_moe_fixed4_s42 rfa_k8_B2 attempt 1
+2026-11-28 13:48:43	UQ_DONE llama31_moe_fixed4_s42 rfa_k8_B2
+2026-11-28 13:48:43	UQ_START llama31_moe_fixed4_s42 rfa_k8_bypass_B3 attempt 1
+2026-11-28 14:15:15	UQ_DONE llama31_moe_fixed4_s42 rfa_k8_bypass_B3
+2026-11-28 14:15:15	UQ_START llama31_moe_fixed4_s43 fixed4 attempt 1
+2026-11-28 14:40:05	UQ_DONE llama31_moe_fixed4_s43 fixed4
+2026-11-28 14:40:05	UQ_START llama31_moe_fixed4_s43 care_B4 attempt 1
+2026-11-28 15:06:16	UQ_DONE llama31_moe_fixed4_s43 care_B4
+2026-11-28 15:06:16	UQ_START llama31_moe_fixed4_s43 rfa_k8_B4 attempt 1
+2026-11-28 15:27:36	UQ_DONE llama31_moe_fixed4_s43 rfa_k8_B4
+2026-11-28 15:27:36	UQ_START llama31_moe_fixed4_s43 fixed3 attempt 1
+2026-11-28 15:47:29	UQ_DONE llama31_moe_fixed4_s43 fixed3
+2026-11-28 15:47:29	UQ_START llama31_moe_fixed4_s43 rfa_k8_B3 attempt 1
+2026-11-28 16:08:47	UQ_DONE llama31_moe_fixed4_s43 rfa_k8_B3
+2026-11-28 16:08:47	UQ_START llama31_moe_fixed4_s43 fixed2 attempt 1
+2026-11-28 16:28:42	UQ_DONE llama31_moe_fixed4_s43 fixed2
+2026-11-28 16:28:42	UQ_START llama31_moe_fixed4_s43 rfa_k8_B2 attempt 1
+2026-11-28 16:50:01	UQ_DONE llama31_moe_fixed4_s43 rfa_k8_B2
+2026-11-28 16:50:01	UQ_START llama31_moe_fixed4_s43 rfa_k8_bypass_B3 attempt 1
+2026-11-28 17:11:22	UQ_DONE llama31_moe_fixed4_s43 rfa_k8_bypass_B3
+2026-11-28 17:11:22	UQ_START llama31_moe_fixed4_s44 fixed4 attempt 1
+2026-11-28 17:31:15	UQ_DONE llama31_moe_fixed4_s44 fixed4
+2026-11-28 17:31:15	UQ_START llama31_moe_fixed4_s44 care_B4 attempt 1
+2026-11-28 17:52:14	UQ_DONE llama31_moe_fixed4_s44 care_B4
+2026-11-28 17:52:14	UQ_START llama31_moe_fixed4_s44 rfa_k8_B4 attempt 1
+2026-11-28 18:13:31	UQ_DONE llama31_moe_fixed4_s44 rfa_k8_B4
+2026-11-28 18:13:31	UQ_START llama31_moe_fixed4_s44 fixed3 attempt 1
+2026-11-28 18:33:23	UQ_DONE llama31_moe_fixed4_s44 fixed3
+2026-11-28 18:33:23	UQ_START llama31_moe_fixed4_s44 rfa_k8_B3 attempt 1
+2026-11-28 18:54:40	UQ_DONE llama31_moe_fixed4_s44 rfa_k8_B3
+2026-11-28 18:54:40	UQ_START llama31_moe_fixed4_s44 fixed2 attempt 1
+2026-11-28 19:14:33	UQ_DONE llama31_moe_fixed4_s44 fixed2
+2026-11-28 19:14:33	UQ_START llama31_moe_fixed4_s44 rfa_k8_B2 attempt 1
+2026-11-28 19:35:53	UQ_DONE llama31_moe_fixed4_s44 rfa_k8_B2
+2026-11-28 19:35:53	UQ_START llama31_moe_fixed4_s44 rfa_k8_bypass_B3 attempt 1
+2026-11-28 19:57:15	UQ_DONE llama31_moe_fixed4_s44 rfa_k8_bypass_B3
+2026-11-28 19:57:15	UQ_START llama31_moe_fixed4_s45 fixed4 attempt 1
+2026-11-28 20:17:12	UQ_DONE llama31_moe_fixed4_s45 fixed4
+2026-11-28 20:17:12	UQ_START llama31_moe_fixed4_s45 care_B4 attempt 1
+2026-11-28 20:38:16	UQ_DONE llama31_moe_fixed4_s45 care_B4
+2026-11-28 20:38:16	UQ_START llama31_moe_fixed4_s45 rfa_k8_B4 attempt 1
+2026-11-28 20:59:36	UQ_DONE llama31_moe_fixed4_s45 rfa_k8_B4
+2026-11-28 20:59:36	UQ_START llama31_moe_fixed4_s45 fixed3 attempt 1
+2026-11-28 21:19:29	UQ_DONE llama31_moe_fixed4_s45 fixed3
+2026-11-28 21:19:29	UQ_START llama31_moe_fixed4_s45 rfa_k8_B3 attempt 1
+2026-11-28 21:40:46	UQ_DONE llama31_moe_fixed4_s45 rfa_k8_B3
+2026-11-28 21:40:46	UQ_START llama31_moe_fixed4_s45 fixed2 attempt 1
+2026-11-28 22:00:39	UQ_DONE llama31_moe_fixed4_s45 fixed2
+2026-11-28 22:00:39	UQ_START llama31_moe_fixed4_s45 rfa_k8_B2 attempt 1
+2026-11-28 22:21:59	UQ_DONE llama31_moe_fixed4_s45 rfa_k8_B2
+2026-11-28 22:21:59	UQ_START llama31_moe_fixed4_s45 rfa_k8_bypass_B3 attempt 1
+2026-11-28 22:43:19	UQ_DONE llama31_moe_fixed4_s45 rfa_k8_bypass_B3
+2026-11-28 22:43:19	UQ_START llama31_moe_fixed4_s46 fixed4 attempt 1
+2026-11-28 23:03:17	UQ_DONE llama31_moe_fixed4_s46 fixed4
+2026-11-28 23:03:17	UQ_START llama31_moe_fixed4_s46 care_B4 attempt 1
+2026-11-28 23:24:21	UQ_DONE llama31_moe_fixed4_s46 care_B4
+2026-11-28 23:24:21	UQ_START llama31_moe_fixed4_s46 rfa_k8_B4 attempt 1
+2026-11-28 23:45:42	UQ_DONE llama31_moe_fixed4_s46 rfa_k8_B4
+2026-11-28 23:45:42	UQ_START llama31_moe_fixed4_s46 fixed3 attempt 1
+2026-11-29 00:05:37	UQ_DONE llama31_moe_fixed4_s46 fixed3
+2026-11-29 00:05:37	UQ_START llama31_moe_fixed4_s46 rfa_k8_B3 attempt 1
+2026-11-29 00:26:56	UQ_DONE llama31_moe_fixed4_s46 rfa_k8_B3
+2026-11-29 00:26:56	UQ_START llama31_moe_fixed4_s46 fixed2 attempt 1
+2026-11-29 00:46:49	UQ_DONE llama31_moe_fixed4_s46 fixed2
+2026-11-29 00:46:49	UQ_START llama31_moe_fixed4_s46 rfa_k8_B2 attempt 1
+2026-11-29 01:08:09	UQ_DONE llama31_moe_fixed4_s46 rfa_k8_B2
+2026-11-29 01:08:09	UQ_START llama31_moe_fixed4_s46 rfa_k8_bypass_B3 attempt 1
+2026-11-29 01:29:29	UQ_DONE llama31_moe_fixed4_s46 rfa_k8_bypass_B3
+2026-11-29 01:29:29	FINALIZE (CPU tables)
+2026-11-29 01:32:55	TIER_DONE 2
+2026-11-29 01:32:55	CALIB_SKIP llama31_moe_fixed4_s42
+2026-11-29 01:32:55	EVAL_START llama31_moe_fixed4_s42 rfa_k8_B4 attempt 1
+2026-11-29 01:52:38	EVAL_DONE llama31_moe_fixed4_s42 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.89}
+2026-11-29 01:52:38	EVAL_NOKNOB llama31_moe_fixed4_s42 rfa_k4_B4 (calibration missing/unreachable)
+2026-11-29 01:52:38	EVAL_START llama31_moe_fixed4_s42 rfa_k8_bypass_B4 attempt 1
+2026-11-29 02:12:23	EVAL_DONE llama31_moe_fixed4_s42 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.04}
+2026-11-29 02:12:24	EVAL_START llama31_moe_fixed4_s42 care_B4 attempt 1
+2026-11-29 02:31:51	EVAL_DONE llama31_moe_fixed4_s42 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.1}
+2026-11-29 02:31:51	EVAL_START llama31_moe_fixed4_s42 nucleus_B4 attempt 1
+2026-11-29 02:51:19	EVAL_DONE llama31_moe_fixed4_s42 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.71}
+2026-11-29 02:51:19	EVAL_START llama31_moe_fixed4_s42 entropy_B4 attempt 1
+2026-11-29 03:09:48	EVAL_DONE llama31_moe_fixed4_s42 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.97}
+2026-11-29 03:09:48	EVAL_START llama31_moe_fixed4_s42 random_matched_rfa_k8_B4 attempt 1
+2026-11-29 03:28:20	EVAL_DONE llama31_moe_fixed4_s42 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.54}
+2026-11-29 03:28:20	EVAL_START llama31_moe_fixed4_s42 contrib_B2 attempt 1
+2026-11-29 03:48:24	EVAL_DONE llama31_moe_fixed4_s42 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 66.31}
+2026-11-29 03:48:24	EVAL_START llama31_moe_fixed4_s42 random_two_point_B2 attempt 1
+2026-11-29 04:06:55	EVAL_DONE llama31_moe_fixed4_s42 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 80.91}
+2026-11-29 04:06:55	EVAL_START llama31_moe_fixed4_s42 contrib_B3 attempt 1
+2026-11-29 04:26:58	EVAL_DONE llama31_moe_fixed4_s42 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 79.69}
+2026-11-29 04:26:58	EVAL_START llama31_moe_fixed4_s42 random_two_point_B3 attempt 1
+2026-11-29 04:45:32	EVAL_DONE llama31_moe_fixed4_s42 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.84}
+2026-11-29 04:45:32	EVAL_START llama31_moe_fixed4_s42 contrib_B4 attempt 1
+2026-11-29 05:05:34	EVAL_DONE llama31_moe_fixed4_s42 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.32}
+2026-11-29 05:05:34	EVAL_START llama31_moe_fixed4_s42 random_two_point_B4 attempt 1
+2026-11-29 05:24:03	EVAL_DONE llama31_moe_fixed4_s42 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.55}
+2026-11-29 05:24:03	CALIB_SKIP llama31_moe_fixed4_s43
+2026-11-29 05:24:03	EVAL_START llama31_moe_fixed4_s43 rfa_k8_B4 attempt 1
+2026-11-29 05:43:49	EVAL_DONE llama31_moe_fixed4_s43 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.61}
+2026-11-29 05:43:49	EVAL_START llama31_moe_fixed4_s43 rfa_k4_B4 attempt 1
+2026-11-29 06:03:21	EVAL_DONE llama31_moe_fixed4_s43 rfa_k4_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.58}
+2026-11-29 06:03:21	EVAL_START llama31_moe_fixed4_s43 rfa_k8_bypass_B4 attempt 1
+2026-11-29 06:23:06	EVAL_DONE llama31_moe_fixed4_s43 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.96}
+2026-11-29 06:23:06	EVAL_START llama31_moe_fixed4_s43 care_B4 attempt 1
+2026-11-29 06:42:33	EVAL_DONE llama31_moe_fixed4_s43 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.67}
+2026-11-29 06:42:33	EVAL_START llama31_moe_fixed4_s43 nucleus_B4 attempt 1
+2026-11-29 07:01:59	EVAL_DONE llama31_moe_fixed4_s43 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.32}
+2026-11-29 07:01:59	EVAL_START llama31_moe_fixed4_s43 entropy_B4 attempt 1
+2026-11-29 07:20:24	EVAL_DONE llama31_moe_fixed4_s43 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.79}
+2026-11-29 07:20:24	EVAL_START llama31_moe_fixed4_s43 random_matched_rfa_k8_B4 attempt 1
+2026-11-29 07:38:56	EVAL_DONE llama31_moe_fixed4_s43 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.51}
+2026-11-29 07:38:56	EVAL_START llama31_moe_fixed4_s43 contrib_B2 attempt 1
+2026-11-29 07:58:58	EVAL_DONE llama31_moe_fixed4_s43 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 68.73}
+2026-11-29 07:58:58	EVAL_START llama31_moe_fixed4_s43 random_two_point_B2 attempt 1
+2026-11-29 08:17:31	EVAL_DONE llama31_moe_fixed4_s43 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.71}
+2026-11-29 08:17:31	EVAL_START llama31_moe_fixed4_s43 contrib_B3 attempt 1
+2026-11-29 08:37:35	EVAL_DONE llama31_moe_fixed4_s43 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 79.81}
+2026-11-29 08:37:35	EVAL_START llama31_moe_fixed4_s43 random_two_point_B3 attempt 1
+2026-11-29 08:56:12	EVAL_DONE llama31_moe_fixed4_s43 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.7}
+2026-11-29 08:56:12	EVAL_START llama31_moe_fixed4_s43 contrib_B4 attempt 1
+2026-11-29 09:16:12	EVAL_DONE llama31_moe_fixed4_s43 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 82.95}
+2026-11-29 09:16:12	EVAL_START llama31_moe_fixed4_s43 random_two_point_B4 attempt 1
+2026-11-29 09:34:40	EVAL_DONE llama31_moe_fixed4_s43 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.57}
+2026-11-29 09:34:40	CALIB_SKIP llama31_moe_fixed4_s44
+2026-11-29 09:34:41	EVAL_START llama31_moe_fixed4_s44 rfa_k8_B4 attempt 1
+2026-11-29 09:54:23	EVAL_DONE llama31_moe_fixed4_s44 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.48}
+2026-11-29 09:54:23	EVAL_NOKNOB llama31_moe_fixed4_s44 rfa_k4_B4 (calibration missing/unreachable)
+2026-11-29 09:54:23	EVAL_START llama31_moe_fixed4_s44 rfa_k8_bypass_B4 attempt 1
+2026-11-29 10:14:06	EVAL_DONE llama31_moe_fixed4_s44 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.96}
+2026-11-29 10:14:07	EVAL_START llama31_moe_fixed4_s44 care_B4 attempt 1
+2026-11-29 10:33:37	EVAL_DONE llama31_moe_fixed4_s44 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.4}
+2026-11-29 10:33:37	EVAL_START llama31_moe_fixed4_s44 nucleus_B4 attempt 1
+2026-11-29 10:53:06	EVAL_DONE llama31_moe_fixed4_s44 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.3}
+2026-11-29 10:53:06	EVAL_START llama31_moe_fixed4_s44 entropy_B4 attempt 1
+2026-11-29 11:11:27	EVAL_DONE llama31_moe_fixed4_s44 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.09}
+2026-11-29 11:11:27	EVAL_START llama31_moe_fixed4_s44 random_matched_rfa_k8_B4 attempt 1
+2026-11-29 11:29:57	EVAL_DONE llama31_moe_fixed4_s44 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.73}
+2026-11-29 11:29:57	EVAL_START llama31_moe_fixed4_s44 contrib_B2 attempt 1
+2026-11-29 11:50:00	EVAL_DONE llama31_moe_fixed4_s44 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 65.4}
+2026-11-29 11:50:00	EVAL_START llama31_moe_fixed4_s44 random_two_point_B2 attempt 1
+2026-11-29 12:08:31	EVAL_DONE llama31_moe_fixed4_s44 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.97}
+2026-11-29 12:08:31	EVAL_START llama31_moe_fixed4_s44 contrib_B3 attempt 1
+2026-11-29 12:28:32	EVAL_DONE llama31_moe_fixed4_s44 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 79.53}
+2026-11-29 12:28:32	EVAL_START llama31_moe_fixed4_s44 random_two_point_B3 attempt 1
+2026-11-29 12:47:02	EVAL_DONE llama31_moe_fixed4_s44 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.65}
+2026-11-29 12:47:02	EVAL_START llama31_moe_fixed4_s44 contrib_B4 attempt 1
+2026-11-29 13:07:06	EVAL_DONE llama31_moe_fixed4_s44 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.15}
+2026-11-29 13:07:06	EVAL_START llama31_moe_fixed4_s44 random_two_point_B4 attempt 1
+2026-11-29 13:25:36	EVAL_DONE llama31_moe_fixed4_s44 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.83}
+2026-11-29 13:25:36	CALIB_SKIP llama31_moe_fixed4_s45
+2026-11-29 13:25:36	EVAL_START llama31_moe_fixed4_s45 rfa_k8_B4 attempt 1
+2026-11-29 13:45:17	EVAL_DONE llama31_moe_fixed4_s45 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.83}
+2026-11-29 13:45:17	EVAL_START llama31_moe_fixed4_s45 rfa_k4_B4 attempt 1
+2026-11-29 14:04:47	EVAL_DONE llama31_moe_fixed4_s45 rfa_k4_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.54}
+2026-11-29 14:04:47	EVAL_START llama31_moe_fixed4_s45 rfa_k8_bypass_B4 attempt 1
+2026-11-29 14:24:31	EVAL_DONE llama31_moe_fixed4_s45 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.37}
+2026-11-29 14:24:31	EVAL_START llama31_moe_fixed4_s45 care_B4 attempt 1
+2026-11-29 14:43:56	EVAL_DONE llama31_moe_fixed4_s45 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.46}
+2026-11-29 14:43:56	EVAL_START llama31_moe_fixed4_s45 nucleus_B4 attempt 1
+2026-11-29 15:03:22	EVAL_DONE llama31_moe_fixed4_s45 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.75}
+2026-11-29 15:03:22	EVAL_START llama31_moe_fixed4_s45 entropy_B4 attempt 1
+2026-11-29 15:21:44	EVAL_DONE llama31_moe_fixed4_s45 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.65}
+2026-11-29 15:21:44	EVAL_START llama31_moe_fixed4_s45 random_matched_rfa_k8_B4 attempt 1
+2026-11-29 15:40:13	EVAL_DONE llama31_moe_fixed4_s45 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.89}
+2026-11-29 15:40:13	EVAL_START llama31_moe_fixed4_s45 contrib_B2 attempt 1
+2026-11-29 16:00:14	EVAL_DONE llama31_moe_fixed4_s45 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 67.34}
+2026-11-29 16:00:14	EVAL_START llama31_moe_fixed4_s45 random_two_point_B2 attempt 1
+2026-11-29 16:18:48	EVAL_DONE llama31_moe_fixed4_s45 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.46}
+2026-11-29 16:18:48	EVAL_START llama31_moe_fixed4_s45 contrib_B3 attempt 1
+2026-11-29 16:38:50	EVAL_DONE llama31_moe_fixed4_s45 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 79.96}
+2026-11-29 16:38:50	EVAL_START llama31_moe_fixed4_s45 random_two_point_B3 attempt 1
+2026-11-29 16:57:17	EVAL_DONE llama31_moe_fixed4_s45 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.51}
+2026-11-29 16:57:17	EVAL_START llama31_moe_fixed4_s45 contrib_B4 attempt 1
+2026-11-29 17:17:17	EVAL_DONE llama31_moe_fixed4_s45 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.1}
+2026-11-29 17:17:17	EVAL_START llama31_moe_fixed4_s45 random_two_point_B4 attempt 1
+2026-11-29 17:35:45	EVAL_DONE llama31_moe_fixed4_s45 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.43}
+2026-11-29 17:35:45	CALIB_SKIP llama31_moe_fixed4_s46
+2026-11-29 17:35:45	EVAL_START llama31_moe_fixed4_s46 rfa_k8_B4 attempt 1
+2026-11-29 17:55:26	EVAL_DONE llama31_moe_fixed4_s46 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.94}
+2026-11-29 17:55:26	EVAL_START llama31_moe_fixed4_s46 rfa_k4_B4 attempt 1
+2026-11-29 18:14:58	EVAL_DONE llama31_moe_fixed4_s46 rfa_k4_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.76}
+2026-11-29 18:14:58	EVAL_START llama31_moe_fixed4_s46 rfa_k8_bypass_B4 attempt 1
+2026-11-29 18:34:39	EVAL_DONE llama31_moe_fixed4_s46 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.21}
+2026-11-29 18:34:39	EVAL_START llama31_moe_fixed4_s46 care_B4 attempt 1
+2026-11-29 18:54:05	EVAL_DONE llama31_moe_fixed4_s46 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.43}
+2026-11-29 18:54:05	EVAL_START llama31_moe_fixed4_s46 nucleus_B4 attempt 1
+2026-11-29 19:13:30	EVAL_DONE llama31_moe_fixed4_s46 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.98}
+2026-11-29 19:13:30	EVAL_START llama31_moe_fixed4_s46 entropy_B4 attempt 1
+2026-11-29 19:31:49	EVAL_DONE llama31_moe_fixed4_s46 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.25}
+2026-11-29 19:31:49	EVAL_START llama31_moe_fixed4_s46 random_matched_rfa_k8_B4 attempt 1
+2026-11-29 19:50:18	EVAL_DONE llama31_moe_fixed4_s46 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.74}
+2026-11-29 19:50:18	EVAL_START llama31_moe_fixed4_s46 contrib_B2 attempt 1
+2026-11-29 20:10:19	EVAL_DONE llama31_moe_fixed4_s46 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 68.64}
+2026-11-29 20:10:19	EVAL_START llama31_moe_fixed4_s46 random_two_point_B2 attempt 1
+2026-11-29 20:28:49	EVAL_DONE llama31_moe_fixed4_s46 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.91}
+2026-11-29 20:28:49	EVAL_START llama31_moe_fixed4_s46 contrib_B3 attempt 1
+2026-11-29 20:48:50	EVAL_DONE llama31_moe_fixed4_s46 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 77.95}
+2026-11-29 20:48:50	EVAL_START llama31_moe_fixed4_s46 random_two_point_B3 attempt 1
+2026-11-29 21:07:19	EVAL_DONE llama31_moe_fixed4_s46 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.9}
+2026-11-29 21:07:19	EVAL_START llama31_moe_fixed4_s46 contrib_B4 attempt 1
+2026-11-29 21:27:19	EVAL_DONE llama31_moe_fixed4_s46 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 80.4}
+2026-11-29 21:27:19	EVAL_START llama31_moe_fixed4_s46 random_two_point_B4 attempt 1
+2026-11-29 21:45:47	EVAL_DONE llama31_moe_fixed4_s46 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.89}
+2026-11-29 21:45:47	FINALIZE (CPU tables)
+2026-11-29 21:49:26	TIER_DONE 3
+2026-11-29 21:49:26	FINALIZE (CPU tables)
+2026-11-29 21:53:05	PHASE2_DONE

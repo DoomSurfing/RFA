@@ -1,0 +1,49 @@
+==== rfa_k8_bypass_B2 vs fixed2 ====
+seed 42: rfa_k8_bypass_B2 - fixed2 = +4.032  95% CI [+3.385, +4.685]
+seed 43: rfa_k8_bypass_B2 - fixed2 = +2.018  95% CI [+1.377, +2.669]
+seed 44: rfa_k8_bypass_B2 - fixed2 = +2.121  95% CI [+1.465, +2.744]
+seed 45: rfa_k8_bypass_B2 - fixed2 = +2.810  95% CI [+2.251, +3.359]
+seed 46: rfa_k8_bypass_B2 - fixed2 = +2.873  95% CI [+2.272, +3.439]
+across seeds: +2.771 +- 0.805 (sample std) | seeds with delta>0: 5/5
+==== rfa_k8_bypass_B3 vs fixed3 ====
+seed 42: rfa_k8_bypass_B3 - fixed3 = +0.963  95% CI [+0.476, +1.445]
+seed 43: rfa_k8_bypass_B3 - fixed3 = +0.897  95% CI [+0.388, +1.419]
+seed 44: rfa_k8_bypass_B3 - fixed3 = +1.474  95% CI [+0.924, +2.022]
+seed 45: rfa_k8_bypass_B3 - fixed3 = +1.124  95% CI [+0.643, +1.582]
+seed 46: rfa_k8_bypass_B3 - fixed3 = +1.250  95% CI [+0.770, +1.723]
+across seeds: +1.142 +- 0.232 (sample std) | seeds with delta>0: 5/5
+==== rfa_k8_bypass_B3 vs fixed4 ====
+seed 42: rfa_k8_bypass_B3 - fixed4 = -0.087  95% CI [-0.540, +0.390]
+seed 43: rfa_k8_bypass_B3 - fixed4 = +0.109  95% CI [-0.369, +0.624]
+seed 44: rfa_k8_bypass_B3 - fixed4 = +0.193  95% CI [-0.294, +0.674]
+seed 45: rfa_k8_bypass_B3 - fixed4 = +0.158  95% CI [-0.303, +0.611]
+seed 46: rfa_k8_bypass_B3 - fixed4 = +0.523  95% CI [+0.071, +0.949]
+across seeds: +0.179 +- 0.221 (sample std) | seeds with delta>0: 4/5
+==== rfa_k8_bypass_B2 vs entropy_B2 ====
+seed 42: rfa_k8_bypass_B2 - entropy_B2 = +4.987  95% CI [+4.292, +5.656]
+seed 43: rfa_k8_bypass_B2 - entropy_B2 = +2.895  95% CI [+2.261, +3.544]
+seed 44: rfa_k8_bypass_B2 - entropy_B2 = +2.422  95% CI [+1.862, +3.024]
+seed 45: rfa_k8_bypass_B2 - entropy_B2 = +2.857  95% CI [+2.288, +3.445]
+seed 46: rfa_k8_bypass_B2 - entropy_B2 = +2.221  95% CI [+1.669, +2.802]
+across seeds: +3.076 +- 1.106 (sample std) | seeds with delta>0: 5/5
+==== rfa_k8_bypass_B3 vs entropy_B3 ====
+seed 42: rfa_k8_bypass_B3 - entropy_B3 = +0.995  95% CI [+0.539, +1.464]
+seed 43: rfa_k8_bypass_B3 - entropy_B3 = +0.659  95% CI [+0.165, +1.187]
+seed 44: rfa_k8_bypass_B3 - entropy_B3 = +0.663  95% CI [+0.198, +1.113]
+seed 45: rfa_k8_bypass_B3 - entropy_B3 = +0.625  95% CI [+0.171, +1.061]
+seed 46: rfa_k8_bypass_B3 - entropy_B3 = +0.730  95% CI [+0.249, +1.191]
+across seeds: +0.735 +- 0.151 (sample std) | seeds with delta>0: 5/5
+==== rfa_k4_B3 vs fixed3 ====
+seed 42: rfa_k4_B3 - fixed3 = -0.077  95% CI [-0.479, +0.337]
+seed 43: rfa_k4_B3 - fixed3 = -0.182  95% CI [-0.547, +0.181]
+seed 44: rfa_k4_B3 - fixed3 = +0.775  95% CI [+0.342, +1.188]
+seed 45: rfa_k4_B3 - fixed3 = +0.536  95% CI [+0.174, +0.898]
+seed 46: rfa_k4_B3 - fixed3 = +0.546  95% CI [+0.209, +0.925]
+across seeds: +0.320 +- 0.423 (sample std) | seeds with delta>0: 3/5
+==== care_B4 vs fixed4 ====
+seed 42: care_B4 - fixed4 = -2.643  95% CI [-3.178, -2.093]
+seed 43: care_B4 - fixed4 = -1.918  95% CI [-2.398, -1.456]
+seed 44: care_B4 - fixed4 = -2.389  95% CI [-2.906, -1.862]
+seed 45: care_B4 - fixed4 = -1.085  95% CI [-1.530, -0.637]
+seed 46: care_B4 - fixed4 = -0.311  95% CI [-0.740, +0.109]
+across seeds: -1.669 +- 0.964 (sample std) | seeds with delta>0: 0/5

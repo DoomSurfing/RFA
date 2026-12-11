@@ -1,0 +1,19 @@
+{
+ "total_gib": 69.75,
+ "free_gib_at_start": 69.4571533203125,
+ "loaded_gib": 15.844246864318848,
+ "train_peak_alloc_gib": 54.80721950531006,
+ "train_peak_reserved_gib": 55.9921875,
+ "step_s_worst_case": 0.6735562086105347,
+ "projected_train_h_worst_case": 5.908210543195406,
+ "eval_fixed4_peak_gib": 17.610572338104248,
+ "eval_fixed4_s": 1.285487413406372,
+ "eval_care_peak_gib": 17.710166454315186,
+ "eval_care_s": 0.9188532829284668,
+ "eval_rfa_k8_peak_gib": 17.710227489471436,
+ "eval_rfa_k8_s": 0.9191598892211914,
+ "eval_rfa_k8_bypass_peak_gib": 17.710227489471436,
+ "eval_rfa_k8_bypass_s": 0.8895907402038574,
+ "gen_max_dlogit": 0.25,
+ "failures": []
+}

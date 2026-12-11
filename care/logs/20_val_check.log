@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+holdout examples 2000 | left-truncated 257
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7905.86it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+snap_3000    step 3000 | val_loss 0.1206 | token_acc 95.47 | exact_match(answer+EOS) 86.75
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+snap_6000    step 6000 | val_loss 0.1984 | token_acc 90.51 | exact_match(answer+EOS) 72.05

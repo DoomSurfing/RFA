@@ -1,0 +1,20 @@
+[audit] meta-llama/Llama-3.1-8B | run llama31_moe_fixed4_s42 | bos_ids [128000] pad 128004 eos 128001 | USE_BOS True
+== A. synthetic
+spread   max|dw| 1.192e-07 | rows differing 0/400 | k_random values [4] | rowsum random 1.0000..1.0000
+peaky    max|dw| 1.192e-07 | rows differing 0/400 | k_random values [4] | rowsum random 1.0000..1.0000
+onehot   max|dw| 0 | rows differing 0/400 | k_random values [4] | rowsum random 1.0000..1.0000
+ties     max|dw| 0.25 | rows differing 305/400 | k_random values [4] | rowsum random 1.0000..1.0000
+uniform  max|dw| 0.25 | rows differing 400/400 | k_random values [4] | rowsum random 1.0000..1.0000
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 9034.76it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+
+== B. model, first differing gate call (fixed4 vs random_two_point 4.0)
+first differing call #0 L0.gate_proj | real tokens differing 66/5895 | example (b=0, t=93, id=3645):
+  fixed4 w: {1: 0.2441, 10: 0.2475, 13: 0.2609, 15: 0.2475} k 4
+  random w: {10: 0.2475, 13: 0.2609, 14: 0.2441, 15: 0.2475} k 4
+calls with any difference: 96 / 96
+random gate k histogram over real tokens: [0, 0, 0, 0, 565920, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+== C. shortest row alone vs inside padded batch (fixed4)
+row len 113/322 | expert-support mismatches 1329/10848 | first at (2, 'L0.down_proj', 72)
+hidden diff: median 1.562e-02 p99 1.896e+00 max 1.334e+01 at position 29 | per-position max (first 5): [0.09, 0.06, 0.09, 0.09, 0.06]

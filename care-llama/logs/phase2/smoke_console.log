@@ -1,0 +1,128 @@
+
+=== [0] environment
+GPU NVIDIA H200 MIG 3g.71gb | 69.8 GiB total | torch 2.14.0+cu130
+wandb: WARNING wandb.api and wandb.ensure_configured() are deprecated and will be removed in a future release. To check for credentials without prompting, use wandb.login(prompt=False).
+W&B logged in: True | project hcare-moe-lora
+
+=== [1] calibration (RFA, RFA+bypass, CARE) at B=3 on 16 holdout examples
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+calibration set: 16 examples, 1206 real tokens, 1 batches
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 9135.45it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[llama31_moe_fixed4_s42] rfa_k8         B=3 -> u=0.50005 {'eps': 0.9999, 'ref_k': 8, 'bypass_kappa': 0.0} k_bar=2.955 k0=0.000 [ok] (3 evals)
+[llama31_moe_fixed4_s42] rfa_k8_bypass  B=3 -> u=0.75002 {'eps': 0.4999500000000001, 'ref_k': 8, 'bypass_kappa': 0.25} k_bar=3.185 k0=0.188 [ok] (4 evals)
+[llama31_moe_fixed4_s42] care           B=3 -> u=0.31257 {'theta': 0.31256874999999995} k_bar=3.278 k0=0.000 [ok] (6 evals)
+saved results/smoke/calibrated_knobs.json | total 0.3 min | [mem] peak 16.2 GiB
+  rfa_k8         u=0.5000 k_bar=2.95 k0=0.000 [ok] evals=3
+  rfa_k8_bypass  u=0.7500 k_bar=3.19 k0=0.188 [ok] evals=4
+  care           u=0.3126 k_bar=3.28 k0=0.000 [ok] evals=6
+
+=== [2] gate evals (LL only) on BoolQ + HellaSwag (long sequences: memory check), 16 examples each
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 7309.82it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate rfa_k8_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 38 | acc_ll 75.00 | mean_k 3.06 | sec 1.90
+[hellaswag] n 16 | max_prompt_tok 315 | acc_ll 100.00 | mean_k 3.02 | sec 3.07
+AVERAGE (macro over tasks): {'acc_ll': 87.5}
+[mem] peak allocated 17.5 GiB | pooled mean_k 3.023018413210072 | k=0 fraction 0.0 | 0.3 min total
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 7707.00it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate rfa_k8_bypass_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 38 | acc_ll 75.00 | mean_k 3.28 | sec 2.00
+[hellaswag] n 16 | max_prompt_tok 315 | acc_ll 100.00 | mean_k 2.92 | sec 3.03
+AVERAGE (macro over tasks): {'acc_ll': 87.5}
+[mem] peak allocated 17.5 GiB | pooled mean_k 2.9504704668937274 | k=0 fraction 0.24613413818270283 | 0.3 min total
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 10758.51it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate care_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 38 | acc_ll 81.25 | mean_k 3.48 | sec 1.82
+[hellaswag] n 16 | max_prompt_tok 315 | acc_ll 100.00 | mean_k 3.43 | sec 2.99
+AVERAGE (macro over tasks): {'acc_ll': 90.62}
+[mem] peak allocated 17.5 GiB | pooled mean_k 3.4369538884158457 | k=0 fraction 0.0 | 0.3 min total
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 9885.42it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate random_matched_rfa_k8_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 38 | acc_ll 75.00 | mean_k 2.96 | sec 1.79
+[hellaswag] n 16 | max_prompt_tok 315 | acc_ll 100.00 | mean_k 2.95 | sec 2.94
+AVERAGE (macro over tasks): {'acc_ll': 87.5}
+[mem] peak allocated 17.5 GiB | pooled mean_k 2.954068974780035 | k=0 fraction 0.0 | 0.3 min total
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 11075.00it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate random_two_point_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 38 | acc_ll 62.50 | mean_k 3.00 | sec 1.91
+[hellaswag] n 16 | max_prompt_tok 315 | acc_ll 100.00 | mean_k 3.00 | sec 2.95
+AVERAGE (macro over tasks): {'acc_ll': 81.25}
+[mem] peak allocated 17.5 GiB | pooled mean_k 3.0 | k=0 fraction 0.0 | 0.3 min total
+  rfa_k8                   avg_ll=87.5 mean_k=3.02 k0=0.000
+  rfa_k8_bypass            avg_ll=87.5 mean_k=2.95 k0=0.246
+  care                     avg_ll=90.6 mean_k=3.44 k0=0.000
+  random_matched_rfa_k8    avg_ll=87.5 mean_k=2.95 k0=0.000
+  random_two_point         avg_ll=81.2 mean_k=3.00 k0=0.000
+
+=== [3] UQ passes: fixed4 and rfa_k8 B=3 (ID: boolq+hellaswag, OOD: MMLU-far), 16 examples per set
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 9087.64it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[id_boolq] n=16 acc=68.75 msp=0.904 H=0.740 D=0.562 mean-vs-sum agree 1.000 (2s)
+[id_hellaswag] n=16 acc=100.00 msp=0.990 H=0.725 D=0.549 mean-vs-sum agree 1.000 (3s)
+[ood_val_ood] n=16 acc=56.25 msp=0.864 H=0.722 D=0.548 mean-vs-sum agree 1.000 (2s)
+[mem] peak allocated 17.5 GiB | peak_mem_gib=17.538 minutes=0.322 id_acc=84.375 ece_msp=0.137 ood_val_ood/auroc_1-msp=0.814 ood_val_ood/auroc_choice_entropy=0.779 ood_val_ood/auroc_prompt_len(confound)=0.537 ood_val_ood/auroc_router_H=0.320 ood_val_ood/auroc_disagreement_D=0.297 ood_val_ood/auroc_u(w=0)=0.320 ood_val_ood/auroc_u(w=0.25)=0.318 ood_val_ood/auroc_u(w=0.5)=0.312 ood_val_ood/auroc_u(w=0.75)=0.309 ood_val_ood/auroc_u(w=1)=0.297
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 11435.26it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[id_boolq] n=16 acc=75.00 msp=0.986 H=0.736 D=0.512 mean-vs-sum agree 1.000 (2s)
+[id_hellaswag] n=16 acc=100.00 msp=1.000 H=0.724 D=0.503 mean-vs-sum agree 1.000 (3s)
+[ood_val_ood] n=16 acc=43.75 msp=0.755 H=0.718 D=0.488 mean-vs-sum agree 1.000 (2s)
+[mem] peak allocated 17.5 GiB | peak_mem_gib=17.538 minutes=0.330 budget=3.000 id_acc=87.500 ece_msp=0.118 ood_val_ood/auroc_1-msp=0.936 ood_val_ood/auroc_choice_entropy=0.914 ood_val_ood/auroc_prompt_len(confound)=0.537 ood_val_ood/auroc_router_H=0.301 ood_val_ood/auroc_disagreement_D=0.195 ood_val_ood/auroc_u(w=0)=0.301 ood_val_ood/auroc_u(w=0.25)=0.270 ood_val_ood/auroc_u(w=0.5)=0.246 ood_val_ood/auroc_u(w=0.75)=0.221 ood_val_ood/auroc_u(w=1)=0.195
+  fixed4       ok (H, D in [0,1], finite, pos0-excluded variants present)
+  rfa_k8_B3    ok (H, D in [0,1], finite, pos0-excluded variants present)
+
+=== [4] flip rate (32 holdout examples; eps=0 with k_train reference must reproduce the reference)
+32 holdout examples, 2 batches
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 8237.50it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+
+reference: fixed top-4 | bypass kappa=0.0 | 7s
+
+arm              param   kbar   k0% tokflip% seqflip%         95%CI  harm%  help%    net       KL
+-------------------------------------------------------------------------------------------------
+ref_repeat              4.000   0.0    0.000    0.000  [ 0.00,10.72]  0.000  0.000 +0.000  0.00000
+rfa_k4               0  3.973   0.0    0.000    0.000  [ 0.00,10.72]  0.000  0.000 +0.000  0.00003
+rfa_k4             0.5  2.427   0.0    3.175    6.250  [ 1.73,20.15]  3.125  3.125 +0.000  0.08076
+rfa_k8               0  7.936   0.0    1.587    3.125  [ 0.55,15.74]  0.000  0.000 +0.000  0.06410
+rfa_k8             0.5  4.207   0.0    3.175    6.250  [ 1.73,20.15]  3.125  0.000 -3.125  0.08381
+fixed2                  2.000   0.0    3.175    6.250  [ 1.73,20.15]  3.125  3.125 +0.000  0.15106
+
+NOISE FLOOR (reference re-run): seq_flip 0.000% tok_flip 0.000% -> any arm below this is indistinguishable from nondeterminism
+
+matched-k_bar: seq_flip of fixed-k vs interpolated rfa_k4
+  fixed2   k_bar  2.00  fixed   6.250%   rfa_k4 n/a (outside swept range)
+
+matched-k_bar: seq_flip of fixed-k vs interpolated rfa_k8
+  fixed2   k_bar  2.00  fixed   6.250%   rfa_k8 n/a (outside swept range)
+
+saved results/smoke/flip.csv / .json
+  rfa_k4(eps=0): 0 flips, KL~0, k_bar=3.973  (<4 = router-saturated tokens whose extra experts already had exactly zero weight)
+  noise floor 0, rfa_k4(eps=0) == reference, k_bar(rfa_k8, eps=0) = 7.936
+
+=== [5] timing: RFA gate vs plain fixed-k on FULL BoolQ (same checkpoint) -> projection for the real run
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 10635.42it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate smoke_time | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 73.70 | mean_k 3.06 | sec 29.12
+AVERAGE (macro over tasks): {'acc_ll': 73.7}
+[mem] peak allocated 17.6 GiB | pooled mean_k 3.0553627073476166 | k=0 fraction 0.0 | 0.7 min total
+  BoolQ: RFA 29s vs fixed-k 25s -> x1.17. One full LL eval: fixed ~16.3 min -> RFA ~19.1 min
+  => planned 135 evals + 40 UQ passes: roughly 57 h of GPU time (the script estimated 53 h)
+
+=== [6] stamp
+smoke stamp written for code 1532805c18d6
+
+SMOKE PASSED in 4 min. Outputs in results/smoke/ (isolated). The long run may now be launched.

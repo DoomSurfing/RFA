@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 8644.56it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+
+=== rfa_k8_bypass_B3 | exclude pos0=False | OOD mean k0 0.261 kbar 2.772 D 0.3649 len 134
+arc_challenge  ID k0 0.203 D 0.3962 | AUROC(OOD+): D 0.044 -D 0.956 k0rate 0.930 -kbar 0.944 len 0.734 | length-overlap-only (1161/905): D 0.043 k0 0.922
+arc_easy       ID k0 0.195 D 0.3988 | AUROC(OOD+): D 0.028 -D 0.972 k0rate 0.953 -kbar 0.968 len 0.825 | length-overlap-only (588/907): D 0.027 k0 0.947
+openbookqa     ID k0 0.176 D 0.4041 | AUROC(OOD+): D 0.009 -D 0.991 k0rate 0.994 -kbar 0.991 len 0.943 | length-overlap-only (448/686): D 0.011 k0 0.990
+siqa           ID k0 0.179 D 0.4147 | AUROC(OOD+): D 0.000 -D 1.000 k0rate 0.996 -kbar 1.000 len 0.935 | length-overlap-only (599/534): D 0.000 k0 0.993
+Traceback (most recent call last):
+  File "/workspace/projects/care-llama/audit_A/uq_k0.py", line 51, in <module>
+    f" | length-overlap-only ({len(sI)}/{len(sO)}): D {auroc(sO[:,2], sI[:,2]):.3f} k0 {auroc(sO[:,0], sI[:,0]):.3f}")
+  File "/workspace/projects/care-llama/src_dev/uq_metrics.py", line 22, in auroc
+    assert n1 > 0 and n0 > 0
+AssertionError

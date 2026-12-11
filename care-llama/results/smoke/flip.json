@@ -1,0 +1,126 @@
+{
+ "args": {
+  "run": "llama31_moe_fixed4_s42",
+  "ckpt": "final",
+  "holdout": "data/val_holdout.json",
+  "n": 32,
+  "eps": [
+   0.0,
+   0.5
+  ],
+  "refs": [
+   4,
+   8
+  ],
+  "fixed_k": [
+   2
+  ],
+  "kappa": 0.0,
+  "k_train": 4,
+  "tokens_per_batch": 8192,
+  "max_len": 1024,
+  "out": "results/smoke/flip",
+  "wandb": true,
+  "wandb_project": "hcare-moe-lora",
+  "wandb_group": "llama31-smoke",
+  "wandb_prefix": "smoke/"
+ },
+ "rows": [
+  {
+   "arm": "ref_repeat",
+   "param": "",
+   "kbar": 4.0,
+   "frac_k0": 0.0,
+   "tok_flip": 0.0,
+   "seq_flip": 0.0,
+   "seq_flip_lo": 0.0,
+   "seq_flip_hi": 10.71827150573635,
+   "harm": 0.0,
+   "help": 0.0,
+   "net_acc": 0.0,
+   "kl": 0.0,
+   "n_ex": 32,
+   "n_tok": 63
+  },
+  {
+   "arm": "rfa_k4",
+   "param": "0",
+   "kbar": 3.973360061645508,
+   "frac_k0": 0.0,
+   "tok_flip": 0.0,
+   "seq_flip": 0.0,
+   "seq_flip_lo": 0.0,
+   "seq_flip_hi": 10.71827150573635,
+   "harm": 0.0,
+   "help": 0.0,
+   "net_acc": 0.0,
+   "kl": 3.090196026075568e-05,
+   "n_ex": 32,
+   "n_tok": 63
+  },
+  {
+   "arm": "rfa_k4",
+   "param": "0.5",
+   "kbar": 2.4272422790527344,
+   "frac_k0": 0.0,
+   "tok_flip": 3.1746031746031744,
+   "seq_flip": 6.25,
+   "seq_flip_lo": 1.7310203195157234,
+   "seq_flip_hi": 20.14746724800358,
+   "harm": 3.125,
+   "help": 3.125,
+   "net_acc": 0.0,
+   "kl": 0.080758705466644,
+   "n_ex": 32,
+   "n_tok": 63
+  },
+  {
+   "arm": "rfa_k8",
+   "param": "0",
+   "kbar": 7.936098575592041,
+   "frac_k0": 0.0,
+   "tok_flip": 1.5873015873015872,
+   "seq_flip": 3.125,
+   "seq_flip_lo": 0.5537717362550945,
+   "seq_flip_hi": 15.744607800372734,
+   "harm": 0.0,
+   "help": 0.0,
+   "net_acc": 0.0,
+   "kl": 0.06410496874979713,
+   "n_ex": 32,
+   "n_tok": 63
+  },
+  {
+   "arm": "rfa_k8",
+   "param": "0.5",
+   "kbar": 4.207436561584473,
+   "frac_k0": 0.0,
+   "tok_flip": 3.1746031746031744,
+   "seq_flip": 6.25,
+   "seq_flip_lo": 1.7310203195157234,
+   "seq_flip_hi": 20.14746724800358,
+   "harm": 3.125,
+   "help": 0.0,
+   "net_acc": -3.125,
+   "kl": 0.08380774398364381,
+   "n_ex": 32,
+   "n_tok": 63
+  },
+  {
+   "arm": "fixed2",
+   "param": "",
+   "kbar": 2.0,
+   "frac_k0": 0.0,
+   "tok_flip": 3.1746031746031744,
+   "seq_flip": 6.25,
+   "seq_flip_lo": 1.7310203195157234,
+   "seq_flip_hi": 20.14746724800358,
+   "harm": 3.125,
+   "help": 3.125,
+   "net_acc": 0.0,
+   "kl": 0.15106334514279124,
+   "n_ex": 32,
+   "n_tok": 63
+  }
+ ]
+}

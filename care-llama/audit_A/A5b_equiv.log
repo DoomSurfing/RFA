@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 10552.39it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+gate weights  max|fixed4 - fixed4(rerun)| 0.0 | max|fixed4 - random_two_point(4.0)| 1.0
+hidden states max|fixed4 - rerun| 0.0 | max|fixed4 - random_two_point| 42.875
+hidden states solo-vs-batched row (len 113): max abs diff 1.334e+01 (scale 40.8)

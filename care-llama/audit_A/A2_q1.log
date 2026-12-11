@@ -1,0 +1,52 @@
+===== kappa=0
+-- seed 42: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 7.726 vs 5.200 | net-harm +6.342 vs +3.750 -> FAIL
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 1.623 vs 1.650 | net-harm +0.988 vs +0.750 -> FAIL
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 12.085 vs 5.200 | net-harm +10.680 vs +3.750 -> FAIL
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 3.998 vs 1.650 | net-harm +2.801 vs +0.750 -> FAIL
+-- seed 43: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 24.502 vs 3.450 | net-harm +23.168 vs +2.000 -> FAIL
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 1.366 vs 1.300 | net-harm +0.742 vs +0.350 -> FAIL
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 41.420 vs 3.450 | net-harm +40.020 vs +2.000 -> FAIL
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 24.256 vs 1.300 | net-harm +23.155 vs +0.350 -> FAIL
+-- seed 44: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 5.134 vs 3.250 | net-harm +4.341 vs +2.400 -> FAIL
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 0.794 vs 1.200 | net-harm +0.455 vs +0.650 -> PASS
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 7.362 vs 3.250 | net-harm +6.561 vs +2.400 -> FAIL
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 2.489 vs 1.200 | net-harm +1.715 vs +0.650 -> FAIL
+-- seed 45: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 7.307 vs 2.900 | net-harm +6.200 vs +1.350 -> FAIL
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 0.954 vs 1.150 | net-harm +0.383 vs +0.200 -> FAIL
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 10.557 vs 2.900 | net-harm +8.957 vs +1.350 -> FAIL
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 3.829 vs 1.150 | net-harm +2.779 vs +0.200 -> FAIL
+-- seed 46: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 3.909 vs 2.200 | net-harm +3.166 vs +1.350 -> FAIL
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 0.427 vs 1.700 | net-harm +0.193 vs +0.950 -> PASS
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 10.910 vs 2.200 | net-harm +9.879 vs +1.350 -> FAIL
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 2.381 vs 1.700 | net-harm +1.379 vs +0.950 -> FAIL
+===== kappa=0.25 (k0 tokens count as 0 in k_bar)
+-- seed 42: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 3.358 vs 5.200 | net-harm +2.335 vs +3.750 -> PASS
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 1.222 vs 1.650 | net-harm +0.610 vs +0.750 -> PASS
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 3.371 vs 5.200 | net-harm +1.845 vs +3.750 -> PASS
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 2.285 vs 1.650 | net-harm +1.220 vs +0.750 -> FAIL
+-- seed 43: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 7.937 vs 3.450 | net-harm +6.611 vs +2.000 -> FAIL
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 1.063 vs 1.300 | net-harm +0.575 vs +0.350 -> FAIL
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 9.290 vs 3.450 | net-harm +6.940 vs +2.000 -> FAIL
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 5.014 vs 1.300 | net-harm +2.932 vs +0.350 -> FAIL
+-- seed 44: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 2.629 vs 3.250 | net-harm +2.081 vs +2.400 -> PASS
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 0.714 vs 1.200 | net-harm +0.464 vs +0.650 -> PASS
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 3.095 vs 3.250 | net-harm +1.464 vs +2.400 -> PASS
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 1.724 vs 1.200 | net-harm +0.713 vs +0.650 -> FAIL
+-- seed 45: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 2.840 vs 2.900 | net-harm +1.691 vs +1.350 -> FAIL
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 0.768 vs 1.150 | net-harm +0.282 vs +0.200 -> FAIL
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 4.585 vs 2.900 | net-harm +2.608 vs +1.350 -> FAIL
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 1.773 vs 1.150 | net-harm +0.358 vs +0.200 -> FAIL
+-- seed 46: noise floor seq_flip 0.0
+   rfa_k4 vs fixed2 (k_bar 2.00): harm 1.829 vs 2.200 | net-harm +1.256 vs +1.350 -> PASS
+   rfa_k4 vs fixed3 (k_bar 3.00): harm 0.350 vs 1.700 | net-harm -0.081 vs +0.950 -> PASS
+   rfa_k8 vs fixed2 (k_bar 2.00): harm 5.461 vs 2.200 | net-harm +3.713 vs +1.350 -> FAIL
+   rfa_k8 vs fixed3 (k_bar 3.00): harm 2.498 vs 1.700 | net-harm +1.206 vs +0.950 -> FAIL

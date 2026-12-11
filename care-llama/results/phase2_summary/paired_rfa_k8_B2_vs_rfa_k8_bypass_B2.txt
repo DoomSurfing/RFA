@@ -1,0 +1,6 @@
+seed 42: rfa_k8_B2 - rfa_k8_bypass_B2 = -10.197  95% CI [-10.986, -9.444]
+seed 43: rfa_k8_B2 - rfa_k8_bypass_B2 = -5.904  95% CI [-6.606, -5.159]
+seed 44: rfa_k8_B2 - rfa_k8_bypass_B2 = -6.815  95% CI [-7.550, -6.094]
+seed 45: rfa_k8_B2 - rfa_k8_bypass_B2 = -6.654  95% CI [-7.372, -5.951]
+seed 46: rfa_k8_B2 - rfa_k8_bypass_B2 = -6.034  95% CI [-6.720, -5.327]
+across seeds: -7.121 +- 1.763 (sample std) | seeds with delta>0: 0/5

@@ -1,0 +1,64 @@
+{
+ "run": "llama31_moe_fixed4_s42",
+ "tag": "random_two_point_B3",
+ "gate": "random_two_point",
+ "k": 3.0,
+ "tau": null,
+ "limit": 16,
+ "seed": 42,
+ "tasks": {
+  "boolq": {
+   "n": 16,
+   "max_prompt_tok": 38,
+   "acc_ll": 62.5,
+   "mean_k": 3.0,
+   "k_hist": [
+    0,
+    0,
+    0,
+    113856,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec": 1.9064288139343262
+  },
+  "hellaswag": {
+   "n": 16,
+   "max_prompt_tok": 315,
+   "acc_ll": 100.0,
+   "mean_k": 3.0,
+   "k_hist": [
+    0,
+    0,
+    0,
+    1464576,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sec": 2.9474921226501465
+  }
+ },
+ "avg_ll": 81.25
+}

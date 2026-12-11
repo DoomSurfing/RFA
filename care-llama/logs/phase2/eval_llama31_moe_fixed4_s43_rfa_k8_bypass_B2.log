@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 8116.44it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 3.86e-03 max 1.60e-02 | gate rfa_k8_bypass_B2 | trained seed 43
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 71.44 | mean_k 2.18 | sec 28.81
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 88.74 | mean_k 2.04 | sec 44.54
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 80.60 | mean_k 2.02 | sec 54.29
+[hellaswag] n 10042 | max_prompt_tok 393 | acc_ll 96.02 | mean_k 1.95 | sec 887.19
+[winogrande] n 1267 | max_prompt_tok 77 | acc_ll 87.06 | mean_k 2.17 | sec 17.29
+[arc_easy] n 2376 | max_prompt_tok 222 | acc_ll 91.92 | mean_k 1.92 | sec 75.34
+[arc_challenge] n 1172 | max_prompt_tok 220 | acc_ll 76.96 | mean_k 1.91 | sec 40.77
+[openbookqa] n 500 | max_prompt_tok 135 | acc_ll 85.20 | mean_k 1.96 | sec 14.72
+AVERAGE (macro over tasks): {'acc_ll': 84.74}
+[mem] peak allocated 17.6 GiB | pooled mean_k 1.9563145464499525 | k=0 fraction 0.3790296466571551 | 19.6 min total

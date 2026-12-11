@@ -1,0 +1,5 @@
+meta-llama/Llama-3.1-8B bos [128000] eos 128001 pad 128004
+data/test/ARC-Challenge.json     SFT==encode_prompt: 100/100 | ==add_special=True: 100/100 | ==False: 0/100 | first ids [128000, 14711, 30151]
+data/test/boolq.json             SFT==encode_prompt: 100/100 | ==add_special=True: 100/100 | ==False: 0/100 | first ids [128000, 14711, 30151]
+data/val_ood.json                SFT==encode_prompt: 100/100 | ==add_special=True: 100/100 | ==False: 0/100 | first ids [128000, 14711, 30151]
+data/val_holdout.json            SFT==encode_prompt: 100/100 | ==add_special=True: 100/100 | ==False: 0/100 | first ids [128000, 14711, 30151]

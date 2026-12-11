@@ -1,0 +1,6 @@
+seed 42: rfa_k8_B2 - entropy_B2 = -5.210  95% CI [-5.913, -4.511]
+seed 43: rfa_k8_B2 - entropy_B2 = -3.009  95% CI [-3.661, -2.340]
+seed 44: rfa_k8_B2 - entropy_B2 = -4.393  95% CI [-5.053, -3.713]
+seed 45: rfa_k8_B2 - entropy_B2 = -3.797  95% CI [-4.430, -3.143]
+seed 46: rfa_k8_B2 - entropy_B2 = -3.813  95% CI [-4.472, -3.157]
+across seeds: -4.045 +- 0.817 (sample std) | seeds with delta>0: 0/5

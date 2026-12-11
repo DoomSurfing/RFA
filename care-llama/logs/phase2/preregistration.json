@@ -1,0 +1,32 @@
+{
+ "utc": "2026-10-24T06:09:38Z",
+ "git_commit": "cf44ca3",
+ "git_dirty_files": 0,
+ "seeds_available": [],
+ "seeds_planned": [
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "ood_file": "data/val_ood.json",
+ "ood_sha256": "df321f60cd4bbd745828c509c9b51232073630835178de9a6415b8f0b21e78c8",
+ "holdout_sha256": "2715492bdb3b9f9b2261fd08f5eb2a45e6bde6fd4882b5b8d4ea8175ffdf183c",
+ "weights_manifest_sha256": "6db9af950564a692ace24ed510bb7bc82a353d254c8718a72a2715262c13169b",
+ "model": "meta-llama/Llama-3.1-8B",
+ "model_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+ "code_sha": "1532805c18d6b04d2d083af69603caafc7a3a2f8de6430e4786aa30778ea5cf5",
+ "preregistered": [
+  "primary UQ metric: OOD-AUROC of u(w=0.5) on MMLU-far (OOD positive)",
+  "prompt_len(confound) baseline and 1-MSP always reported",
+  "OOD tests the fine-tuned distribution, not the base model's pretraining distribution (MMLU likely in pretraining)",
+  "Q1: at matched achieved k-bar in [2,3], RFA flip% and harm% strictly below fixed k=2/3, pooled and in >=4/5 seeds",
+  "Q3: accuracy claims only if paired delta>0 in >=4/5 seeds and per-seed 95% CI excludes 0 in >=3 seeds",
+  "achieved and non-zero-weight k-bar always reported; unreachable arms reported, not dropped",
+  "all 5 seeds analysed, none dropped",
+  "H-bar/D-bar reported with and without BOS (position 0)",
+  "Qwen results were seen: not a blind replication"
+ ],
+ "document": "prereg/llama31_preregistration.md"
+}

@@ -1,0 +1,20 @@
+arm                             42      43      44      45      46    mean   k_bar   k0%
+rfa_k8_bypass_B3             85.65   85.69   85.98   85.70   86.26    85.86   2.96  23.5
+fixed_bypass_B3              85.85     nan     nan     nan     nan    85.85   2.94  26.6
+random_skip_profile_B3       74.16     nan     nan     nan     nan    74.16   3.00  25.0
+random_skip_uniform_B3       79.82     nan     nan     nan     nan    79.82   3.00  25.0
+static_skip_B3               84.44     nan     nan     nan     nan    84.44   3.00  25.0
+/workspace/projects/care-llama/phase_b/b1_summary.py:35: RuntimeWarning: Mean of empty slice
+  kk = np.nanmean(ks) if ks else float("nan")
+/workspace/projects/care-llama/phase_b/b1_summary.py:36: RuntimeWarning: Mean of empty slice
+  print(f"{tag:26}" + "".join(f"{v:8.2f}" for v in row) + f"  {np.mean(ok) if ok else float('nan'):7.2f} {kk:6.2f} {100 * np.nanmean(k0s) if k0s else float('nan'):5.1f}")
+fixed3                       84.69   84.79   84.51   84.58   85.01    84.72    nan   nan
+fixed4                       85.74   85.58   85.79   85.55   85.74    85.68   4.00   0.0
+
+paired bootstrap, macro LL accuracy, RFA-bypass B3 minus control (per seed delta [95% CI over test examples]):
+  vs fixed_bypass_B3          s42:-0.20[-0.66,+0.23] | mean -0.20
+  vs random_skip_profile_B3   s42:+11.50[+10.75,+12.26] | mean +11.50
+  vs random_skip_uniform_B3   s42:+5.83[+5.22,+6.47] | mean +5.83
+  vs static_skip_B3           s42:+1.21[+0.72,+1.76] | mean +1.21
+  vs fixed3                   s42:+0.96[+0.48,+1.43]  s43:+0.90[+0.43,+1.43]  s44:+1.47[+0.93,+2.04]  s45:+1.12[+0.65,+1.58]  s46:+1.25[+0.73,+1.70] | mean +1.14
+  vs fixed4                   s42:-0.09[-0.53,+0.35]  s43:+0.11[-0.33,+0.62]  s44:+0.19[-0.29,+0.69]  s45:+0.16[-0.29,+0.61]  s46:+0.52[+0.07,+0.97] | mean +0.18

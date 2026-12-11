@@ -1,0 +1,26 @@
+{
+ "repo": "meta-llama/Llama-3.1-8B",
+ "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+ "files": {
+  "model-00001-of-00004.safetensors": {
+   "size": 4976698672,
+   "sha256": "f8b9704ab09cdeb097aa4a0a24bca96f906eec36bad63ab495bc21475058601b",
+   "hub_match": true
+  },
+  "model-00002-of-00004.safetensors": {
+   "size": 4999802720,
+   "sha256": "c28b25e7541751056ee126627e007f8d4288319733285e9f7b17b9ff6eb313f0",
+   "hub_match": true
+  },
+  "model-00003-of-00004.safetensors": {
+   "size": 4915916176,
+   "sha256": "d8e9504dd4e4a146d484c52a97584ec14dac92237c46b064934af67a85e7d383",
+   "hub_match": true
+  },
+  "model-00004-of-00004.safetensors": {
+   "size": 1168138808,
+   "sha256": "e4486f35c040f683f7d790354f66c169c109eb9fa0954a4a35d7c458a108405d",
+   "hub_match": true
+  }
+ }
+}

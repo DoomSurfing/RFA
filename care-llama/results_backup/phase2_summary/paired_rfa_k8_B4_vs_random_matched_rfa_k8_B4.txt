@@ -1,0 +1,6 @@
+seed 42: rfa_k8_B4 - random_matched_rfa_k8_B4 = +0.349  95% CI [-0.119, +0.814]
+seed 43: rfa_k8_B4 - random_matched_rfa_k8_B4 = +0.095  95% CI [-0.398, +0.570]
+seed 44: rfa_k8_B4 - random_matched_rfa_k8_B4 = +0.752  95% CI [+0.283, +1.214]
+seed 45: rfa_k8_B4 - random_matched_rfa_k8_B4 = +0.938  95% CI [+0.445, +1.395]
+seed 46: rfa_k8_B4 - random_matched_rfa_k8_B4 = +2.196  95% CI [+1.679, +2.710]
+across seeds: +0.866 +- 0.814 (sample std) | seeds with delta>0: 5/5

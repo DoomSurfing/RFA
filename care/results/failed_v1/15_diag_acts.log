@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 9628.69it/s]
+module           max|x|      rms(x)
+L0.gate_proj           10.1     0.225
+L0.down_proj           19.0     0.058
+L1.gate_proj          151.0     2.178
+L1.down_proj           37.5     0.054
+L2.gate_proj          119.5     1.662
+L2.down_proj           34.0     0.069
+L7.gate_proj           33.8     0.498
+L7.down_proj           28.5     0.153
+L14.gate_proj          17.9     0.496
+L14.down_proj          17.8     0.142
+L21.gate_proj          26.0     0.800
+L21.down_proj          58.0     0.361
+L26.gate_proj         110.5     1.251
+L26.down_proj        5920.0     4.792
+L27.gate_proj          98.0     1.501
+L27.down_proj        1056.0     3.899

@@ -1,0 +1,94 @@
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+calibration set: 16 examples, 1190 real tokens, 1 batches
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 9641.36it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[moe_fixed4_s42] rfa_k8         B=3 -> u=0.87501 {'eps': 0.24997500000000006, 'ref_k': 8, 'bypass_kappa': 0.0} k_bar=3.076 k0=0.000 [ok] (5 evals)
+[moe_fixed4_s42] rfa_k8_bypass  B=3 -> u=0.87501 {'eps': 0.24997500000000006, 'ref_k': 8, 'bypass_kappa': 0.25} k_bar=2.770 k0=0.082 [ok] (5 evals)
+[moe_fixed4_s42] care           B=3 -> u=0.62504 {'theta': 0.6250374999999999} k_bar=2.892 k0=0.000 [ok] (5 evals)
+saved results/smoke/calibrated_knobs.json | total 0.3 min | [mem] peak 15.5 GiB
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 9120.80it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 6.22e-03 max 1.59e-02 | gate rfa_k8_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 37 | acc_ll 81.25 | mean_k 2.87 | sec 1.66
+[hellaswag] n 16 | max_prompt_tok 316 | acc_ll 93.75 | mean_k 3.70 | sec 2.73
+AVERAGE (macro over tasks): {'acc_ll': 87.5}
+[mem] peak allocated 17.2 GiB | pooled mean_k 3.6402350445974605 | k=0 fraction 0.0 | 0.3 min total
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10675.73it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 6.22e-03 max 1.59e-02 | gate rfa_k8_bypass_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 37 | acc_ll 81.25 | mean_k 2.57 | sec 1.66
+[hellaswag] n 16 | max_prompt_tok 316 | acc_ll 93.75 | mean_k 3.17 | sec 2.72
+AVERAGE (macro over tasks): {'acc_ll': 87.5}
+[mem] peak allocated 17.2 GiB | pooled mean_k 3.1290144978064443 | k=0 fraction 0.11197449083355124 | 0.3 min total
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10223.46it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 6.22e-03 max 1.59e-02 | gate care_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 37 | acc_ll 81.25 | mean_k 2.67 | sec 1.59
+[hellaswag] n 16 | max_prompt_tok 316 | acc_ll 93.75 | mean_k 3.69 | sec 2.65
+AVERAGE (macro over tasks): {'acc_ll': 87.5}
+[mem] peak allocated 17.2 GiB | pooled mean_k 3.6148203027397656 | k=0 fraction 0.0 | 0.3 min total
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 11065.56it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 6.22e-03 max 1.59e-02 | gate random_matched_rfa_k8_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 37 | acc_ll 75.00 | mean_k 3.08 | sec 1.49
+[hellaswag] n 16 | max_prompt_tok 316 | acc_ll 93.75 | mean_k 3.07 | sec 2.62
+AVERAGE (macro over tasks): {'acc_ll': 84.38}
+[mem] peak allocated 17.2 GiB | pooled mean_k 3.0747341584589907 | k=0 fraction 0.0 | 0.3 min total
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10836.18it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 6.22e-03 max 1.59e-02 | gate random_two_point_B3 | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 16 | max_prompt_tok 37 | acc_ll 81.25 | mean_k 3.00 | sec 1.55
+[hellaswag] n 16 | max_prompt_tok 316 | acc_ll 93.75 | mean_k 3.00 | sec 2.60
+AVERAGE (macro over tasks): {'acc_ll': 87.5}
+[mem] peak allocated 17.2 GiB | pooled mean_k 3.0 | k=0 fraction 0.0 | 0.3 min total
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10815.41it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[id_boolq] n=16 acc=87.50 msp=0.935 H=0.378 D=0.321 mean-vs-sum agree 1.000 (2s)
+[id_hellaswag] n=16 acc=93.75 msp=0.994 H=0.491 D=0.411 mean-vs-sum agree 1.000 (3s)
+[ood_val_ood] n=16 acc=62.50 msp=0.919 H=0.502 D=0.412 mean-vs-sum agree 1.000 (2s)
+[mem] peak allocated 17.2 GiB | peak_mem_gib=17.249 minutes=0.306 id_acc=90.625 ece_msp=0.088 ood_val_ood/auroc_1-msp=0.664 ood_val_ood/auroc_choice_entropy=0.631 ood_val_ood/auroc_prompt_len(confound)=0.536 ood_val_ood/auroc_router_H=0.787 ood_val_ood/auroc_disagreement_D=0.740 ood_val_ood/auroc_u(w=0)=0.787 ood_val_ood/auroc_u(w=0.25)=0.779 ood_val_ood/auroc_u(w=0.5)=0.773 ood_val_ood/auroc_u(w=0.75)=0.754 ood_val_ood/auroc_u(w=1)=0.740
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 13265.19it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[id_boolq] n=16 acc=81.25 msp=0.955 H=0.378 D=0.318 mean-vs-sum agree 1.000 (2s)
+[id_hellaswag] n=16 acc=93.75 msp=0.996 H=0.490 D=0.431 mean-vs-sum agree 1.000 (3s)
+[ood_val_ood] n=16 acc=68.75 msp=0.925 H=0.503 D=0.437 mean-vs-sum agree 1.000 (2s)
+[mem] peak allocated 17.2 GiB | peak_mem_gib=17.249 minutes=0.332 budget=3.000 id_acc=87.500 ece_msp=0.101 ood_val_ood/auroc_1-msp=0.645 ood_val_ood/auroc_choice_entropy=0.605 ood_val_ood/auroc_prompt_len(confound)=0.536 ood_val_ood/auroc_router_H=0.791 ood_val_ood/auroc_disagreement_D=0.760 ood_val_ood/auroc_u(w=0)=0.791 ood_val_ood/auroc_u(w=0.25)=0.787 ood_val_ood/auroc_u(w=0.5)=0.775 ood_val_ood/auroc_u(w=0.75)=0.775 ood_val_ood/auroc_u(w=1)=0.760
+32 holdout examples, 2 batches
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 11151.21it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+
+reference: fixed top-4 | bypass kappa=0.0 | 7s
+
+arm              param   kbar   k0% tokflip% seqflip%         95%CI  harm%  help%    net       KL
+-------------------------------------------------------------------------------------------------
+ref_repeat              4.000   0.0    0.000    0.000  [ 0.00,10.72]  0.000  0.000 +0.000  0.00000
+rfa_k4               0  3.894   0.0    0.000    0.000  [ 0.00,10.72]  0.000  0.000 +0.000  0.00000
+rfa_k4             0.5  1.797   0.0    0.000    0.000  [ 0.00,10.72]  0.000  0.000 +0.000  0.00370
+rfa_k8               0  7.730   0.0    0.000    0.000  [ 0.00,10.72]  0.000  0.000 +0.000  0.00072
+rfa_k8             0.5  2.504   0.0    3.175    6.250  [ 1.73,20.15]  3.125  3.125 +0.000  0.02383
+fixed2                  2.000   0.0    1.587    3.125  [ 0.55,15.74]  0.000  3.125 +3.125  0.03421
+
+NOISE FLOOR (reference re-run): seq_flip 0.000% tok_flip 0.000% -> any arm below this is indistinguishable from nondeterminism
+
+matched-k_bar: seq_flip of fixed-k vs interpolated rfa_k4
+  fixed2   k_bar  2.00  fixed   3.125%   rfa_k4   0.000%
+
+matched-k_bar: seq_flip of fixed-k vs interpolated rfa_k8
+  fixed2   k_bar  2.00  fixed   3.125%   rfa_k8 n/a (outside swept range)
+
+saved results/smoke/flip.csv / .json
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 9042.55it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 6.22e-03 max 1.59e-02 | gate smoke_time | trained seed 42
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+[boolq] n 3270 | max_prompt_tok 44 | acc_ll 74.86 | mean_k 2.85 | sec 28.50
+AVERAGE (macro over tasks): {'acc_ll': 74.86}
+[mem] peak allocated 17.2 GiB | pooled mean_k 2.8500308164874615 | k=0 fraction 0.0 | 0.7 min total

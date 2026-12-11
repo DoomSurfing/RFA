@@ -1,0 +1,6 @@
+seed 42: rfa_k8_B2 - care_B2 = +0.466  95% CI [-0.358, +1.237]
+seed 43: rfa_k8_B2 - care_B2 = -1.136  95% CI [-1.787, -0.478]
+seed 44: rfa_k8_B2 - care_B2 = +1.220  95% CI [+0.520, +1.939]
+seed 45: rfa_k8_B2 - care_B2 = -1.789  95% CI [-2.495, -1.070]
+seed 46: rfa_k8_B2 - care_B2 = -0.959  95% CI [-1.634, -0.245]
+across seeds: -0.440 +- 1.240 (sample std) | seeds with delta>0: 2/5

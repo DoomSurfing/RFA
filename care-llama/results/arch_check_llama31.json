@@ -1,0 +1,8 @@
+{
+ "base_params": 8030261248,
+ "trainable": 238026752,
+ "injection_points": 96,
+ "dense_rank8": 14155776,
+ "matched_dense_rank": 134.5185185185185,
+ "failures": []
+}

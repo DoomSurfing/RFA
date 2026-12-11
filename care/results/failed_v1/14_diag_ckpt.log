@@ -1,0 +1,18 @@
+checkpoint step: 9000 | tensors: 252
+NON-FINITE tensors: 0 []
+
+proj      param   mean_rms   max_rms(layer)      max_abs
+down_proj A          0.0144     0.0161 (L 3)       0.217
+down_proj B          0.0134     0.0155 (L 1)       0.136
+down_proj router     0.0178     0.0194 (L 2)       0.149
+gate_proj A          0.0167     0.0181 (L 9)       0.109
+gate_proj B          0.0133     0.0145 (L 0)       0.169
+gate_proj router     0.0178     0.0194 (L 9)       0.178
+up_proj   A          0.0165     0.0182 (L 0)       0.112
+up_proj   B          0.0129     0.0144 (L 0)       0.217
+up_proj   router     0.0174     0.0187 (L 6)       0.092
+
+router mean row-norm by proj (init ~ 0.6 for d=3584, ~1.4 for d=18944):
+  gate_proj: mean 1.06  max 1.16 (L9)
+  up_proj: mean 1.03  max 1.12 (L6)
+  down_proj: mean 2.45  max 2.65 (L2)

@@ -1,0 +1,169 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 7772.97it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+example tokens: ['<|begin_of_text|>', '###', 'ĠInstruction', ':Ċ', 'Please', 'Ġanswer'] | pos0 ids: [128000] | bos 128000 pad 128004
+injection points: 96
+--- fixed4 B=None 
+ALL    all: k=4.00/k0=0.0%
+scope  pos0: k=4.00/k0=0.0%  rest: k=4.00/k0=0.0%
+proj   down_proj: k=4.00/k0=0.0%  gate_proj: k=4.00/k0=0.0%  up_proj: k=4.00/k0=0.0%
+band   L00-07: k=4.00/k0=0.0%  L08-15: k=4.00/k0=0.0%  L16-23: k=4.00/k0=0.0%  L24-31: k=4.00/k0=0.0%
+per-(layer,proj) k(rest): min 4.00@(0, 'down_proj')  max 4.00@(31, 'up_proj')  n<1.5: 0/96  n with k0>50%: 0
+--- nucleus B=2 {'tau': 0.2188, 'k_min': 1, 'k_max': 8, 'gamma': 0, 'delta': 0.55, 'eps': 0.0, 'record': 0}
+ALL    all: k=1.99/k0=0.0%
+scope  pos0: k=1.90/k0=0.0%  rest: k=1.99/k0=0.0%
+proj   down_proj: k=2.55/k0=0.0%  gate_proj: k=1.79/k0=0.0%  up_proj: k=1.63/k0=0.0%
+band   L00-07: k=2.64/k0=0.0%  L08-15: k=1.91/k0=0.0%  L16-23: k=1.79/k0=0.0%  L24-31: k=1.61/k0=0.0%
+per-(layer,proj) k(rest): min 1.00@(30, 'up_proj')  max 3.95@(1, 'down_proj')  n<1.5: 28/96  n with k0>50%: 0
+--- care B=2 {'tau': 0.1876, 'k_min': 1, 'k_max': 8, 'gamma': 2, 'delta': 0.55, 'eps': 0.0, 'record': 0}
+ALL    all: k=2.01/k0=0.0%
+scope  pos0: k=1.96/k0=0.0%  rest: k=2.01/k0=0.0%
+proj   down_proj: k=2.69/k0=0.0%  gate_proj: k=1.75/k0=0.0%  up_proj: k=1.58/k0=0.0%
+band   L00-07: k=2.66/k0=0.0%  L08-15: k=1.89/k0=0.0%  L16-23: k=1.86/k0=0.0%  L24-31: k=1.62/k0=0.0%
+per-(layer,proj) k(rest): min 1.00@(28, 'up_proj')  max 3.98@(1, 'down_proj')  n<1.5: 32/96  n with k0>50%: 0
+--- contrib B=2 {'tau': 0.2891, 'k_min': 1, 'k_max': 8, 'gamma': 2, 'delta': 0.55, 'probe': 2, 'eps': 0.0, 'use_probe': 1}
+ALL    all: k=2.02/k0=0.0%
+scope  pos0: k=1.68/k0=0.0%  rest: k=2.02/k0=0.0%
+proj   down_proj: k=2.29/k0=0.0%  gate_proj: k=1.89/k0=0.0%  up_proj: k=1.88/k0=0.0%
+band   L00-07: k=2.91/k0=0.0%  L08-15: k=2.18/k0=0.0%  L16-23: k=1.62/k0=0.0%  L24-31: k=1.37/k0=0.0%
+per-(layer,proj) k(rest): min 1.00@(29, 'up_proj')  max 3.53@(1, 'up_proj')  n<1.5: 31/96  n with k0>50%: 0
+--- rfa_k8 B=2 {'eps': 1.9373, 'ref_k': 8, 'k_min': 1, 'k_max': 8, 'eps_b': 0.0}
+ALL    all: k=2.00/k0=0.0%
+scope  pos0: k=1.75/k0=0.0%  rest: k=2.00/k0=0.0%
+proj   down_proj: k=2.31/k0=0.0%  gate_proj: k=1.90/k0=0.0%  up_proj: k=1.79/k0=0.0%
+band   L00-07: k=2.47/k0=0.0%  L08-15: k=2.05/k0=0.0%  L16-23: k=1.88/k0=0.0%  L24-31: k=1.60/k0=0.0%
+per-(layer,proj) k(rest): min 1.00@(29, 'up_proj')  max 2.97@(1, 'down_proj')  n<1.5: 20/96  n with k0>50%: 0
+--- rfa_k4 B=2 {'eps': 0.9218, 'ref_k': 4, 'k_min': 1, 'k_max': 8, 'eps_b': 0.0}
+ALL    all: k=2.00/k0=0.0%
+scope  pos0: k=1.68/k0=0.0%  rest: k=2.00/k0=0.0%
+proj   down_proj: k=2.20/k0=0.0%  gate_proj: k=1.95/k0=0.0%  up_proj: k=1.86/k0=0.0%
+band   L00-07: k=2.42/k0=0.0%  L08-15: k=2.12/k0=0.0%  L16-23: k=1.89/k0=0.0%  L24-31: k=1.58/k0=0.0%
+per-(layer,proj) k(rest): min 1.01@(29, 'up_proj')  max 2.85@(1, 'down_proj')  n<1.5: 15/96  n with k0>50%: 0
+--- rfa_k8_bypass B=2 {'eps': 0.6406, 'ref_k': 8, 'k_min': 1, 'k_max': 8, 'eps_b': 0.1601}
+ALL    all: k=1.97/k0=36.4%
+scope  pos0: k=2.16/k0=21.9%  rest: k=1.97/k0=36.5%
+proj   down_proj: k=2.80/k0=27.5%  gate_proj: k=1.32/k0=48.6%  up_proj: k=1.77/k0=33.5%
+band   L00-07: k=1.83/k0=61.5%  L08-15: k=2.22/k0=42.4%  L16-23: k=2.30/k0=20.1%  L24-31: k=1.51/k0=22.0%
+per-(layer,proj) k(rest): min 0.45@(9, 'gate_proj')  max 4.09@(14, 'down_proj')  n<1.5: 38/96  n with k0>50%: 36
+--- entropy B=2 {'theta': 0.2548, 'k_min': 1, 'k_max': 8}
+ALL    all: k=1.99/k0=0.0%
+scope  pos0: k=2.04/k0=0.0%  rest: k=1.99/k0=0.0%
+proj   down_proj: k=2.35/k0=0.0%  gate_proj: k=1.84/k0=0.0%  up_proj: k=1.77/k0=0.0%
+band   L00-07: k=2.49/k0=0.0%  L08-15: k=2.10/k0=0.0%  L16-23: k=1.80/k0=0.0%  L24-31: k=1.55/k0=0.0%
+per-(layer,proj) k(rest): min 1.01@(30, 'up_proj')  max 3.00@(2, 'down_proj')  n<1.5: 18/96  n with k0>50%: 0
+--- nucleus B=3 {'tau': 0.3516, 'k_min': 1, 'k_max': 8, 'gamma': 0, 'delta': 0.55, 'eps': 0.0, 'record': 0}
+ALL    all: k=3.00/k0=0.0%
+scope  pos0: k=2.84/k0=0.0%  rest: k=3.00/k0=0.0%
+proj   down_proj: k=3.94/k0=0.0%  gate_proj: k=2.66/k0=0.0%  up_proj: k=2.39/k0=0.0%
+band   L00-07: k=4.24/k0=0.0%  L08-15: k=3.04/k0=0.0%  L16-23: k=2.58/k0=0.0%  L24-31: k=2.12/k0=0.0%
+per-(layer,proj) k(rest): min 1.00@(30, 'up_proj')  max 5.97@(1, 'down_proj')  n<1.5: 14/96  n with k0>50%: 0
+--- care B=3 {'tau': 0.2833, 'k_min': 1, 'k_max': 8, 'gamma': 2, 'delta': 0.55, 'eps': 0.0, 'record': 0}
+ALL    all: k=3.00/k0=0.0%
+scope  pos0: k=2.74/k0=0.0%  rest: k=3.01/k0=0.0%
+proj   down_proj: k=4.05/k0=0.0%  gate_proj: k=2.62/k0=0.0%  up_proj: k=2.35/k0=0.0%
+band   L00-07: k=4.32/k0=0.0%  L08-15: k=2.93/k0=0.0%  L16-23: k=2.60/k0=0.0%  L24-31: k=2.17/k0=0.0%
+per-(layer,proj) k(rest): min 1.00@(30, 'up_proj')  max 6.79@(1, 'down_proj')  n<1.5: 18/96  n with k0>50%: 0
+--- contrib B=3 {'tau': 0.4141, 'k_min': 1, 'k_max': 8, 'gamma': 2, 'delta': 0.55, 'probe': 2, 'eps': 0.0, 'use_probe': 1}
+ALL    all: k=3.02/k0=0.0%
+scope  pos0: k=2.32/k0=0.0%  rest: k=3.03/k0=0.0%
+proj   down_proj: k=3.50/k0=0.0%  gate_proj: k=2.83/k0=0.0%  up_proj: k=2.75/k0=0.0%
+band   L00-07: k=4.53/k0=0.0%  L08-15: k=3.34/k0=0.0%  L16-23: k=2.41/k0=0.0%  L24-31: k=1.82/k0=0.0%
+per-(layer,proj) k(rest): min 1.01@(29, 'up_proj')  max 5.32@(1, 'up_proj')  n<1.5: 16/96  n with k0>50%: 0
+--- rfa_k8 B=3 {'eps': 0.9843, 'ref_k': 8, 'k_min': 1, 'k_max': 8, 'eps_b': 0.0}
+ALL    all: k=3.00/k0=0.0%
+scope  pos0: k=2.50/k0=0.0%  rest: k=3.00/k0=0.0%
+proj   down_proj: k=3.43/k0=0.0%  gate_proj: k=2.88/k0=0.0%  up_proj: k=2.70/k0=0.0%
+band   L00-07: k=3.92/k0=0.0%  L08-15: k=3.28/k0=0.0%  L16-23: k=2.73/k0=0.0%  L24-31: k=2.10/k0=0.0%
+per-(layer,proj) k(rest): min 1.01@(29, 'up_proj')  max 4.38@(1, 'down_proj')  n<1.5: 10/96  n with k0>50%: 0
+--- rfa_k4 B=3 {'eps': 0.2968, 'ref_k': 4, 'k_min': 1, 'k_max': 8, 'eps_b': 0.0}
+ALL    all: k=2.98/k0=0.0%
+scope  pos0: k=2.62/k0=0.0%  rest: k=2.98/k0=0.0%
+proj   down_proj: k=3.23/k0=0.0%  gate_proj: k=2.93/k0=0.0%  up_proj: k=2.79/k0=0.0%
+band   L00-07: k=3.76/k0=0.0%  L08-15: k=3.39/k0=0.0%  L16-23: k=2.72/k0=0.0%  L24-31: k=2.07/k0=0.0%
+per-(layer,proj) k(rest): min 1.05@(29, 'up_proj')  max 3.98@(1, 'down_proj')  n<1.5: 9/96  n with k0>50%: 0
+--- rfa_k8_bypass B=3 {'eps': 0.5039, 'ref_k': 8, 'k_min': 1, 'k_max': 8, 'eps_b': 0.126}
+ALL    all: k=2.97/k0=22.5%
+scope  pos0: k=3.00/k0=13.5%  rest: k=2.96/k0=22.6%
+proj   down_proj: k=4.07/k0=12.1%  gate_proj: k=2.06/k0=37.0%  up_proj: k=2.76/k0=18.7%
+band   L00-07: k=3.43/k0=37.4%  L08-15: k=3.40/k0=25.8%  L16-23: k=3.11/k0=10.9%  L24-31: k=1.92/k0=16.4%
+per-(layer,proj) k(rest): min 0.80@(31, 'gate_proj')  max 5.36@(9, 'down_proj')  n<1.5: 17/96  n with k0>50%: 14
+--- entropy B=3 {'theta': 0.4071, 'k_min': 1, 'k_max': 8}
+ALL    all: k=2.99/k0=0.0%
+scope  pos0: k=2.88/k0=0.0%  rest: k=3.00/k0=0.0%
+proj   down_proj: k=3.38/k0=0.0%  gate_proj: k=2.89/k0=0.0%  up_proj: k=2.72/k0=0.0%
+band   L00-07: k=3.88/k0=0.0%  L08-15: k=3.40/k0=0.0%  L16-23: k=2.66/k0=0.0%  L24-31: k=2.04/k0=0.0%
+per-(layer,proj) k(rest): min 1.04@(30, 'up_proj')  max 4.00@(4, 'down_proj')  n<1.5: 7/96  n with k0>50%: 0
+
+[nucleus B=2] tau=0.219 gamma=0 delta=0.55 | router top1 mass p10/p50/p90 [0.079 0.17  0.998] | k_nu==1 share 0.415
+  k_nu hist 1..8 [0.415 0.263 0.241 0.082 0.    0.    0.    0.   ] | k mean 1.989
+  extension fires overall 0.0 | by k_nu {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0}
+  k_nu=2: mean D 0.467 | D_orthogonal-null 0.486 | share D>=delta 0.059
+  k_nu=3: mean D 0.647 | D_orthogonal-null 0.663 | share D>=delta 0.970
+  k_nu=4: mean D 0.733 | D_orthogonal-null 0.750 | share D>=delta 0.982
+  corr(D, D_null) on k_nu>=2: 0.893 | pos0 fire 0.0
+
+[care B=2] tau=0.188 gamma=2 delta=0.55 | router top1 mass p10/p50/p90 [0.079 0.169 0.998] | k_nu==1 share 0.461
+  k_nu hist 1..8 [0.461 0.309 0.23  0.    0.    0.    0.    0.   ] | k mean 2.007
+  extension fires overall 0.238 | by k_nu {1: 0.0, 2: 0.052, 3: 0.964}
+  k_nu=2: mean D 0.475 | D_orthogonal-null 0.491 | share D>=delta 0.052
+  k_nu=3: mean D 0.648 | D_orthogonal-null 0.665 | share D>=delta 0.964
+  corr(D, D_null) on k_nu>=2: 0.854 | pos0 fire 0.281
+
+[nucleus B=3] tau=0.352 gamma=0 delta=0.55 | router top1 mass p10/p50/p90 [0.078 0.17  0.998] | k_nu==1 share 0.319
+  k_nu hist 1..8 [0.319 0.103 0.159 0.175 0.173 0.072 0.    0.   ] | k mean 2.996
+  extension fires overall 0.0 | by k_nu {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0}
+  k_nu=2: mean D 0.422 | D_orthogonal-null 0.457 | share D>=delta 0.083
+  k_nu=3: mean D 0.619 | D_orthogonal-null 0.645 | share D>=delta 0.863
+  k_nu=4: mean D 0.723 | D_orthogonal-null 0.740 | share D>=delta 0.987
+  k_nu=5: mean D 0.778 | D_orthogonal-null 0.797 | share D>=delta 0.997
+  corr(D, D_null) on k_nu>=2: 0.915 | pos0 fire 0.0
+
+[care B=3] tau=0.283 gamma=2 delta=0.55 | router top1 mass p10/p50/p90 [0.079 0.17  0.998] | k_nu==1 share 0.354
+  k_nu hist 1..8 [0.354 0.165 0.209 0.203 0.068 0.    0.    0.   ] | k mean 3.003
+  extension fires overall 0.476 | by k_nu {1: 0.0, 2: 0.075, 3: 0.931, 4: 0.992, 5: 0.983}
+  k_nu=2: mean D 0.448 | D_orthogonal-null 0.475 | share D>=delta 0.075
+  k_nu=3: mean D 0.636 | D_orthogonal-null 0.655 | share D>=delta 0.931
+  k_nu=4: mean D 0.731 | D_orthogonal-null 0.747 | share D>=delta 0.992
+  k_nu=5: mean D 0.780 | D_orthogonal-null 0.800 | share D>=delta 0.983
+  corr(D, D_null) on k_nu>=2: 0.907 | pos0 fire 0.365
+
+[nucleus B=4] tau=0.465 gamma=0 delta=0.55 | router top1 mass p10/p50/p90 [0.078 0.169 0.998] | k_nu==1 share 0.274
+  k_nu hist 1..8 [0.274 0.063 0.075 0.118 0.132 0.147 0.151 0.039] | k mean 4.015
+  extension fires overall 0.0 | by k_nu {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0, 7: 0.0, 8: 0.0}
+  k_nu=2: mean D 0.398 | D_orthogonal-null 0.434 | share D>=delta 0.110
+  k_nu=3: mean D 0.574 | D_orthogonal-null 0.611 | share D>=delta 0.670
+  k_nu=4: mean D 0.689 | D_orthogonal-null 0.722 | share D>=delta 0.932
+  k_nu=5: mean D 0.764 | D_orthogonal-null 0.785 | share D>=delta 0.992
+  corr(D, D_null) on k_nu>=2: 0.913 | pos0 fire 0.0
+
+[care B=4] tau=0.371 gamma=2 delta=0.55 | router top1 mass p10/p50/p90 [0.079 0.171 0.998] | k_nu==1 share 0.309
+  k_nu hist 1..8 [0.309 0.096 0.142 0.158 0.172 0.124 0.    0.   ] | k mean 3.981
+  extension fires overall 0.577 | by k_nu {1: 0.0, 2: 0.088, 3: 0.834, 4: 0.986, 5: 0.996, 6: 0.995}
+  k_nu=2: mean D 0.416 | D_orthogonal-null 0.451 | share D>=delta 0.088
+  k_nu=3: mean D 0.612 | D_orthogonal-null 0.641 | share D>=delta 0.834
+  k_nu=4: mean D 0.718 | D_orthogonal-null 0.737 | share D>=delta 0.986
+  k_nu=5: mean D 0.776 | D_orthogonal-null 0.795 | share D>=delta 0.996
+  corr(D, D_null) on k_nu>=2: 0.916 | pos0 fire 0.396
+
+[contrib B=2] Gram-norm vs explicit ||e|| rel err (L10.gate_proj): 1.02e-06
+  top1-by-contribution != top1-by-router: 0.447 | router prob of contribution-chosen expert p10/p50/p90 [0.064 0.134 0.998] | share p<0.1: 0.365
+  norm ratio ||e_chosen||/||e_top1p|| median 1.00 p90 5.08 | k mean 2.02 | pos0: disagree 0.208 k 1.68
+arm              param   kbar   k0% tokflip% seqflip%         95%CI  harm%  help%    net       KL
+-------------------------------------------------------------------------------------------------
+ref_repeat              4.000   0.0    0.000    0.000  [ 0.00, 1.88]  0.000  0.000 +0.000  0.00000
+fixed1                  1.000   0.0   12.500   24.500  [19.06,30.90] 20.000  3.500-16.500  0.35282
+fixed2                  2.000   0.0    3.061    6.000  [ 3.47,10.19]  3.000  3.000 +0.000  0.07617
+contrib_k1              1.000   0.0   88.010   96.000  [92.31,97.96] 88.500  0.000-88.500 16.23200
+contrib_B2              2.018   0.0   10.969   21.500  [16.37,27.70] 18.000  2.500-15.500  0.66177
+nucleus_B2              1.989   0.0    7.398   14.500  [10.29,20.05] 12.000  2.000-10.000  0.16466
+care_B2                 2.007   0.0    8.929   17.500  [12.86,23.36] 14.000  2.500-11.500  0.21589
+
+[bypass B=3] eps=0.5039 eps_b=0.1260 (kappa*eps=0.1260) ref_k=8
+  L5.gate_proj: hook ||Wx|| rel err 0.00e+00
+Traceback (most recent call last):
+  File "/workspace/projects/care-llama/audit_A/gate_diag.py", line 108, in <module>
+    print(f"     ratio scale*||D_ref||/||Wx|| quantiles(10/50/90) rest {np.percentile(R[m&~p0].cpu(),[10,50,90]).round(4)} pos0 {np.percentile(R[p0&m].cpu(),[10,50,90]).round(4)} | k0 == (ratio<=eps_b): {bool(((kk==0)==(R<=gb.eps_b))[m].all())} | k0 rest {float((kk==0)[m&~p0].float().mean()):.3f} pos0 {float((kk==0)[p0&m].float().mean()):.3f}")
+  File "/root/miniconda3/envs/care/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py", line 4251, in percentile
+    a = np.asanyarray(a)
+  File "/root/miniconda3/envs/care/lib/python3.10/site-packages/torch/_tensor.py", line 1255, in __array__
+    return self.numpy()
+RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.

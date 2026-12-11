@@ -1,0 +1,373 @@
+2026-10-10 07:43:22	PHASE2_START seeds=[42 43 44 45 46] tiers=[1 2 3] dry=0
+2026-10-10 07:43:22	CALIB_START moe_fixed4_s42 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-10-10 07:54:16	CALIB_DONE moe_fixed4_s42
+2026-10-10 07:54:16	EVAL_START moe_fixed4_s42 rfa_k8_B2 attempt 1
+2026-10-10 08:13:10	EVAL_DONE moe_fixed4_s42 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.22}
+2026-10-10 08:13:10	EVAL_START moe_fixed4_s42 rfa_k4_B2 attempt 1
+2026-10-10 08:31:50	EVAL_DONE moe_fixed4_s42 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.7}
+2026-10-10 08:31:50	EVAL_START moe_fixed4_s42 rfa_k8_bypass_B2 attempt 1
+2026-10-10 08:56:59	EVAL_DONE moe_fixed4_s42 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 87.43}
+2026-10-10 08:56:59	EVAL_START moe_fixed4_s42 care_B2 attempt 1
+2026-10-10 09:15:31	EVAL_DONE moe_fixed4_s42 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.2}
+2026-10-10 09:15:31	EVAL_START moe_fixed4_s42 nucleus_B2 attempt 1
+2026-10-10 09:34:05	EVAL_DONE moe_fixed4_s42 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.63}
+2026-10-10 09:34:05	EVAL_START moe_fixed4_s42 entropy_B2 attempt 1
+2026-10-10 09:51:41	EVAL_DONE moe_fixed4_s42 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 87.15}
+2026-10-10 09:51:41	EVAL_START moe_fixed4_s42 random_matched_rfa_k8_B2 attempt 1
+2026-10-10 10:09:25	EVAL_DONE moe_fixed4_s42 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.3}
+2026-10-10 10:09:25	EVAL_START moe_fixed4_s42 rfa_k8_B3 attempt 1
+2026-10-10 10:28:11	EVAL_DONE moe_fixed4_s42 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.31}
+2026-10-10 10:28:11	EVAL_START moe_fixed4_s42 rfa_k4_B3 attempt 1
+2026-10-10 10:46:53	EVAL_DONE moe_fixed4_s42 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.61}
+2026-10-10 10:46:53	EVAL_START moe_fixed4_s42 rfa_k8_bypass_B3 attempt 1
+2026-10-10 11:05:51	EVAL_DONE moe_fixed4_s42 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.49}
+2026-10-10 11:05:51	EVAL_START moe_fixed4_s42 care_B3 attempt 1
+2026-10-10 11:24:32	EVAL_DONE moe_fixed4_s42 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.01}
+2026-10-10 11:24:32	EVAL_START moe_fixed4_s42 nucleus_B3 attempt 1
+2026-10-10 11:43:07	EVAL_DONE moe_fixed4_s42 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.3}
+2026-10-10 11:43:07	EVAL_START moe_fixed4_s42 entropy_B3 attempt 1
+2026-10-10 12:00:39	EVAL_DONE moe_fixed4_s42 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.57}
+2026-10-10 12:00:39	EVAL_START moe_fixed4_s42 random_matched_rfa_k8_B3 attempt 1
+2026-10-10 12:18:29	EVAL_DONE moe_fixed4_s42 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.19}
+2026-10-10 12:18:29	FLIP_START moe_fixed4_s42 kappa=0
+2026-10-10 12:26:53	FLIP_DONE moe_fixed4_s42 kappa=0
+2026-10-10 12:26:53	FLIP_START moe_fixed4_s42 kappa=0.25
+2026-10-10 12:35:18	FLIP_DONE moe_fixed4_s42 kappa=0.25
+2026-10-10 12:35:18	CALIB_START moe_fixed4_s43 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-10-10 12:46:52	CALIB_DONE moe_fixed4_s43
+2026-10-10 12:46:53	EVAL_START moe_fixed4_s43 rfa_k8_B2 attempt 1
+2026-10-10 13:05:54	EVAL_DONE moe_fixed4_s43 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.21}
+2026-10-10 13:05:54	EVAL_START moe_fixed4_s43 rfa_k4_B2 attempt 1
+2026-10-10 13:24:47	EVAL_DONE moe_fixed4_s43 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.54}
+2026-10-10 13:24:47	EVAL_START moe_fixed4_s43 rfa_k8_bypass_B2 attempt 1
+2026-10-10 13:43:50	EVAL_DONE moe_fixed4_s43 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.21}
+2026-10-10 13:43:50	EVAL_START moe_fixed4_s43 care_B2 attempt 1
+2026-10-10 14:02:33	EVAL_DONE moe_fixed4_s43 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.0}
+2026-10-10 14:02:33	EVAL_START moe_fixed4_s43 nucleus_B2 attempt 1
+2026-10-10 14:21:20	EVAL_DONE moe_fixed4_s43 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.56}
+2026-10-10 14:21:20	EVAL_START moe_fixed4_s43 entropy_B2 attempt 1
+2026-10-10 14:39:08	EVAL_DONE moe_fixed4_s43 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.96}
+2026-10-10 14:39:08	EVAL_START moe_fixed4_s43 random_matched_rfa_k8_B2 attempt 1
+2026-10-10 14:57:04	EVAL_DONE moe_fixed4_s43 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.95}
+2026-10-10 14:57:04	EVAL_START moe_fixed4_s43 rfa_k8_B3 attempt 1
+2026-10-10 15:16:00	EVAL_DONE moe_fixed4_s43 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.31}
+2026-10-10 15:16:00	EVAL_START moe_fixed4_s43 rfa_k4_B3 attempt 1
+2026-10-10 15:34:49	EVAL_DONE moe_fixed4_s43 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.41}
+2026-10-10 15:34:49	EVAL_START moe_fixed4_s43 rfa_k8_bypass_B3 attempt 1
+2026-10-10 15:53:48	EVAL_DONE moe_fixed4_s43 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.37}
+2026-10-10 15:53:48	EVAL_START moe_fixed4_s43 care_B3 attempt 1
+2026-10-10 16:12:30	EVAL_DONE moe_fixed4_s43 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.2}
+2026-10-10 16:12:30	EVAL_START moe_fixed4_s43 nucleus_B3 attempt 1
+2026-10-10 16:31:13	EVAL_DONE moe_fixed4_s43 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.16}
+2026-10-10 16:31:13	EVAL_START moe_fixed4_s43 entropy_B3 attempt 1
+2026-10-10 16:49:01	EVAL_DONE moe_fixed4_s43 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.52}
+2026-10-10 16:49:02	EVAL_START moe_fixed4_s43 random_matched_rfa_k8_B3 attempt 1
+2026-10-10 17:06:59	EVAL_DONE moe_fixed4_s43 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.62}
+2026-10-10 17:06:59	CALIB_START moe_fixed4_s44 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-10-10 17:17:58	CALIB_DONE moe_fixed4_s44
+2026-10-10 17:17:58	EVAL_START moe_fixed4_s44 rfa_k8_B2 attempt 1
+2026-10-10 17:36:54	EVAL_DONE moe_fixed4_s44 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.78}
+2026-10-10 17:36:54	EVAL_START moe_fixed4_s44 rfa_k4_B2 attempt 1
+2026-10-10 17:55:45	EVAL_DONE moe_fixed4_s44 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.94}
+2026-10-10 17:55:45	EVAL_START moe_fixed4_s44 rfa_k8_bypass_B2 attempt 1
+2026-10-10 18:14:42	EVAL_DONE moe_fixed4_s44 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.87}
+2026-10-10 18:14:42	EVAL_START moe_fixed4_s44 care_B2 attempt 1
+2026-10-10 18:33:33	EVAL_DONE moe_fixed4_s44 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.5}
+2026-10-10 18:33:33	EVAL_START moe_fixed4_s44 nucleus_B2 attempt 1
+2026-10-10 18:52:17	EVAL_DONE moe_fixed4_s44 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.71}
+2026-10-10 18:52:17	EVAL_START moe_fixed4_s44 entropy_B2 attempt 1
+2026-10-10 19:10:06	EVAL_DONE moe_fixed4_s44 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.29}
+2026-10-10 19:10:06	EVAL_START moe_fixed4_s44 random_matched_rfa_k8_B2 attempt 1
+2026-10-10 19:28:05	EVAL_DONE moe_fixed4_s44 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.09}
+2026-10-10 19:28:05	EVAL_START moe_fixed4_s44 rfa_k8_B3 attempt 1
+2026-10-10 19:47:02	EVAL_DONE moe_fixed4_s44 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.39}
+2026-10-10 19:47:02	EVAL_START moe_fixed4_s44 rfa_k4_B3 attempt 1
+2026-10-10 20:05:52	EVAL_DONE moe_fixed4_s44 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.53}
+2026-10-10 20:05:52	EVAL_START moe_fixed4_s44 rfa_k8_bypass_B3 attempt 1
+2026-10-10 20:24:50	EVAL_DONE moe_fixed4_s44 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.78}
+2026-10-10 20:24:50	EVAL_START moe_fixed4_s44 care_B3 attempt 1
+2026-10-10 20:43:44	EVAL_DONE moe_fixed4_s44 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.42}
+2026-10-10 20:43:44	EVAL_START moe_fixed4_s44 nucleus_B3 attempt 1
+2026-10-10 21:02:31	EVAL_DONE moe_fixed4_s44 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.58}
+2026-10-10 21:02:31	EVAL_START moe_fixed4_s44 entropy_B3 attempt 1
+2026-10-10 21:20:22	EVAL_DONE moe_fixed4_s44 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.58}
+2026-10-10 21:20:23	EVAL_START moe_fixed4_s44 random_matched_rfa_k8_B3 attempt 1
+2026-10-10 21:38:27	EVAL_DONE moe_fixed4_s44 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.39}
+2026-10-10 21:38:27	CALIB_START moe_fixed4_s45 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-10-10 21:48:48	CALIB_DONE moe_fixed4_s45
+2026-10-10 21:48:48	EVAL_START moe_fixed4_s45 rfa_k8_B2 attempt 1
+2026-10-10 22:07:50	EVAL_DONE moe_fixed4_s45 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.47}
+2026-10-10 22:07:50	EVAL_START moe_fixed4_s45 rfa_k4_B2 attempt 1
+2026-10-10 22:26:44	EVAL_DONE moe_fixed4_s45 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.39}
+2026-10-10 22:26:44	EVAL_START moe_fixed4_s45 rfa_k8_bypass_B2 attempt 1
+2026-10-10 22:45:39	EVAL_DONE moe_fixed4_s45 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 87.39}
+2026-10-10 22:45:39	EVAL_START moe_fixed4_s45 care_B2 attempt 1
+2026-10-10 23:04:20	EVAL_DONE moe_fixed4_s45 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.53}
+2026-10-10 23:04:20	EVAL_START moe_fixed4_s45 nucleus_B2 attempt 1
+2026-10-10 23:23:01	EVAL_DONE moe_fixed4_s45 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.76}
+2026-10-10 23:23:01	EVAL_START moe_fixed4_s45 entropy_B2 attempt 1
+2026-10-10 23:40:47	EVAL_DONE moe_fixed4_s45 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.62}
+2026-10-10 23:40:47	EVAL_START moe_fixed4_s45 random_matched_rfa_k8_B2 attempt 1
+2026-10-10 23:58:46	EVAL_DONE moe_fixed4_s45 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.09}
+2026-10-10 23:58:46	EVAL_START moe_fixed4_s45 rfa_k8_B3 attempt 1
+2026-10-11 00:17:49	EVAL_DONE moe_fixed4_s45 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.62}
+2026-10-11 00:17:49	EVAL_START moe_fixed4_s45 rfa_k4_B3 attempt 1
+2026-10-11 00:36:46	EVAL_DONE moe_fixed4_s45 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.16}
+2026-10-11 00:36:46	EVAL_START moe_fixed4_s45 rfa_k8_bypass_B3 attempt 1
+2026-10-11 00:55:47	EVAL_DONE moe_fixed4_s45 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.09}
+2026-10-11 00:55:47	EVAL_START moe_fixed4_s45 care_B3 attempt 1
+2026-10-11 01:14:32	EVAL_DONE moe_fixed4_s45 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.42}
+2026-10-11 01:14:32	EVAL_START moe_fixed4_s45 nucleus_B3 attempt 1
+2026-10-11 01:33:19	EVAL_DONE moe_fixed4_s45 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.74}
+2026-10-11 01:33:19	EVAL_START moe_fixed4_s45 entropy_B3 attempt 1
+2026-10-11 01:51:06	EVAL_DONE moe_fixed4_s45 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.32}
+2026-10-11 01:51:06	EVAL_START moe_fixed4_s45 random_matched_rfa_k8_B3 attempt 1
+2026-10-11 02:09:08	EVAL_DONE moe_fixed4_s45 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 83.16}
+2026-10-11 02:09:08	CALIB_START moe_fixed4_s46 gates=[rfa_k8 rfa_k4 rfa_k8_bypass care nucleus entropy contrib] budgets=[2 3 4]
+2026-10-11 02:19:06	CALIB_DONE moe_fixed4_s46
+2026-10-11 02:19:06	EVAL_START moe_fixed4_s46 rfa_k8_B2 attempt 1
+2026-10-11 02:38:01	EVAL_DONE moe_fixed4_s46 rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.82}
+2026-10-11 02:38:01	EVAL_START moe_fixed4_s46 rfa_k4_B2 attempt 1
+2026-10-11 02:56:49	EVAL_DONE moe_fixed4_s46 rfa_k4_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.22}
+2026-10-11 02:56:49	EVAL_START moe_fixed4_s46 rfa_k8_bypass_B2 attempt 1
+2026-10-11 03:15:45	EVAL_DONE moe_fixed4_s46 rfa_k8_bypass_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.85}
+2026-10-11 03:15:45	EVAL_START moe_fixed4_s46 care_B2 attempt 1
+2026-10-11 03:34:38	EVAL_DONE moe_fixed4_s46 care_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.57}
+2026-10-11 03:34:38	EVAL_START moe_fixed4_s46 nucleus_B2 attempt 1
+2026-10-11 03:53:29	EVAL_DONE moe_fixed4_s46 nucleus_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.85}
+2026-10-11 03:53:29	EVAL_START moe_fixed4_s46 entropy_B2 attempt 1
+2026-10-11 04:11:23	EVAL_DONE moe_fixed4_s46 entropy_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.37}
+2026-10-11 04:11:23	EVAL_START moe_fixed4_s46 random_matched_rfa_k8_B2 attempt 1
+2026-10-11 04:29:29	EVAL_DONE moe_fixed4_s46 random_matched_rfa_k8_B2 | AVERAGE (macro over tasks): {'acc_ll': 72.97}
+2026-10-11 04:29:29	EVAL_START moe_fixed4_s46 rfa_k8_B3 attempt 1
+2026-10-11 04:48:36	EVAL_DONE moe_fixed4_s46 rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.67}
+2026-10-11 04:48:36	EVAL_START moe_fixed4_s46 rfa_k4_B3 attempt 1
+2026-10-11 05:07:37	EVAL_DONE moe_fixed4_s46 rfa_k4_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.07}
+2026-10-11 05:07:37	EVAL_START moe_fixed4_s46 rfa_k8_bypass_B3 attempt 1
+2026-10-11 05:26:47	EVAL_DONE moe_fixed4_s46 rfa_k8_bypass_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.86}
+2026-10-11 05:26:47	EVAL_START moe_fixed4_s46 care_B3 attempt 1
+2026-10-11 05:45:45	EVAL_DONE moe_fixed4_s46 care_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.7}
+2026-10-11 05:45:45	EVAL_START moe_fixed4_s46 nucleus_B3 attempt 1
+2026-10-11 06:04:37	EVAL_DONE moe_fixed4_s46 nucleus_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.89}
+2026-10-11 06:04:37	EVAL_START moe_fixed4_s46 entropy_B3 attempt 1
+2026-10-11 06:22:33	EVAL_DONE moe_fixed4_s46 entropy_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.99}
+2026-10-11 06:22:33	EVAL_START moe_fixed4_s46 random_matched_rfa_k8_B3 attempt 1
+2026-10-11 06:40:38	EVAL_DONE moe_fixed4_s46 random_matched_rfa_k8_B3 | AVERAGE (macro over tasks): {'acc_ll': 79.04}
+2026-10-11 06:40:38	FINALIZE (CPU tables)
+2026-10-11 06:41:11	TIER_DONE 1
+2026-10-11 06:41:11	UQ_START moe_fixed4_s42 fixed4 attempt 1
+2026-10-11 07:00:29	UQ_DONE moe_fixed4_s42 fixed4
+2026-10-11 07:00:29	UQ_START moe_fixed4_s42 care_B4 attempt 1
+2026-10-11 07:20:58	UQ_DONE moe_fixed4_s42 care_B4
+2026-10-11 07:20:58	UQ_START moe_fixed4_s42 rfa_k8_B4 attempt 1
+2026-10-11 07:41:31	UQ_DONE moe_fixed4_s42 rfa_k8_B4
+2026-10-11 07:41:31	UQ_START moe_fixed4_s42 fixed3 attempt 1
+2026-10-11 08:00:55	UQ_DONE moe_fixed4_s42 fixed3
+2026-10-11 08:00:55	UQ_START moe_fixed4_s42 rfa_k8_B3 attempt 1
+2026-10-11 08:21:30	UQ_DONE moe_fixed4_s42 rfa_k8_B3
+2026-10-11 08:21:30	UQ_START moe_fixed4_s42 fixed2 attempt 1
+2026-10-11 08:41:02	UQ_DONE moe_fixed4_s42 fixed2
+2026-10-11 08:41:02	UQ_START moe_fixed4_s42 rfa_k8_B2 attempt 1
+2026-10-11 09:01:53	UQ_DONE moe_fixed4_s42 rfa_k8_B2
+2026-10-11 09:01:53	UQ_START moe_fixed4_s42 rfa_k8_bypass_B3 attempt 1
+2026-10-11 09:22:45	UQ_DONE moe_fixed4_s42 rfa_k8_bypass_B3
+2026-10-11 09:22:45	UQ_START moe_fixed4_s43 fixed4 attempt 1
+2026-10-11 09:42:24	UQ_DONE moe_fixed4_s43 fixed4
+2026-10-11 09:42:24	UQ_START moe_fixed4_s43 care_B4 attempt 1
+2026-10-11 10:02:47	UQ_DONE moe_fixed4_s43 care_B4
+2026-10-11 10:02:47	UQ_START moe_fixed4_s43 rfa_k8_B4 attempt 1
+2026-10-11 10:23:20	UQ_DONE moe_fixed4_s43 rfa_k8_B4
+2026-10-11 10:23:20	UQ_START moe_fixed4_s43 fixed3 attempt 1
+2026-10-11 10:42:38	UQ_DONE moe_fixed4_s43 fixed3
+2026-10-11 10:42:38	UQ_START moe_fixed4_s43 rfa_k8_B3 attempt 1
+2026-10-11 11:03:11	UQ_DONE moe_fixed4_s43 rfa_k8_B3
+2026-10-11 11:03:11	UQ_START moe_fixed4_s43 fixed2 attempt 1
+2026-10-11 11:22:42	UQ_DONE moe_fixed4_s43 fixed2
+2026-10-11 11:22:43	UQ_START moe_fixed4_s43 rfa_k8_B2 attempt 1
+2026-10-11 11:43:28	UQ_DONE moe_fixed4_s43 rfa_k8_B2
+2026-10-11 11:43:28	UQ_START moe_fixed4_s43 rfa_k8_bypass_B3 attempt 1
+2026-10-11 12:04:09	UQ_DONE moe_fixed4_s43 rfa_k8_bypass_B3
+2026-10-11 12:04:09	UQ_START moe_fixed4_s44 fixed4 attempt 1
+2026-10-11 12:23:16	UQ_DONE moe_fixed4_s44 fixed4
+2026-10-11 12:23:16	UQ_START moe_fixed4_s44 care_B4 attempt 1
+2026-10-11 12:43:23	UQ_DONE moe_fixed4_s44 care_B4
+2026-10-11 12:43:23	UQ_START moe_fixed4_s44 rfa_k8_B4 attempt 1
+2026-10-11 13:03:42	UQ_DONE moe_fixed4_s44 rfa_k8_B4
+2026-10-11 13:03:42	UQ_START moe_fixed4_s44 fixed3 attempt 1
+2026-10-11 13:22:46	UQ_DONE moe_fixed4_s44 fixed3
+2026-10-11 13:22:46	UQ_START moe_fixed4_s44 rfa_k8_B3 attempt 1
+2026-10-11 13:43:05	UQ_DONE moe_fixed4_s44 rfa_k8_B3
+2026-10-11 13:43:05	UQ_START moe_fixed4_s44 fixed2 attempt 1
+2026-10-11 14:02:09	UQ_DONE moe_fixed4_s44 fixed2
+2026-10-11 14:02:09	UQ_START moe_fixed4_s44 rfa_k8_B2 attempt 1
+2026-10-11 14:22:26	UQ_DONE moe_fixed4_s44 rfa_k8_B2
+2026-10-11 14:22:26	UQ_START moe_fixed4_s44 rfa_k8_bypass_B3 attempt 1
+2026-10-11 14:42:43	UQ_DONE moe_fixed4_s44 rfa_k8_bypass_B3
+2026-10-11 14:42:43	UQ_START moe_fixed4_s45 fixed4 attempt 1
+2026-10-11 15:01:49	UQ_DONE moe_fixed4_s45 fixed4
+2026-10-11 15:01:49	UQ_START moe_fixed4_s45 care_B4 attempt 1
+2026-10-11 15:21:52	UQ_DONE moe_fixed4_s45 care_B4
+2026-10-11 15:21:52	UQ_START moe_fixed4_s45 rfa_k8_B4 attempt 1
+2026-10-11 15:42:08	UQ_DONE moe_fixed4_s45 rfa_k8_B4
+2026-10-11 15:42:08	UQ_START moe_fixed4_s45 fixed3 attempt 1
+2026-10-11 16:01:08	UQ_DONE moe_fixed4_s45 fixed3
+2026-10-11 16:01:08	UQ_START moe_fixed4_s45 rfa_k8_B3 attempt 1
+2026-10-11 16:21:25	UQ_DONE moe_fixed4_s45 rfa_k8_B3
+2026-10-11 16:21:25	UQ_START moe_fixed4_s45 fixed2 attempt 1
+2026-10-11 16:40:28	UQ_DONE moe_fixed4_s45 fixed2
+2026-10-11 16:40:28	UQ_START moe_fixed4_s45 rfa_k8_B2 attempt 1
+2026-10-11 17:00:44	UQ_DONE moe_fixed4_s45 rfa_k8_B2
+2026-10-11 17:00:44	UQ_START moe_fixed4_s45 rfa_k8_bypass_B3 attempt 1
+2026-10-11 17:21:02	UQ_DONE moe_fixed4_s45 rfa_k8_bypass_B3
+2026-10-11 17:21:02	UQ_START moe_fixed4_s46 fixed4 attempt 1
+2026-10-11 17:40:06	UQ_DONE moe_fixed4_s46 fixed4
+2026-10-11 17:40:06	UQ_START moe_fixed4_s46 care_B4 attempt 1
+2026-10-11 18:00:09	UQ_DONE moe_fixed4_s46 care_B4
+2026-10-11 18:00:09	UQ_START moe_fixed4_s46 rfa_k8_B4 attempt 1
+2026-10-11 18:20:25	UQ_DONE moe_fixed4_s46 rfa_k8_B4
+2026-10-11 18:20:25	UQ_START moe_fixed4_s46 fixed3 attempt 1
+2026-10-11 18:39:27	UQ_DONE moe_fixed4_s46 fixed3
+2026-10-11 18:39:27	UQ_START moe_fixed4_s46 rfa_k8_B3 attempt 1
+2026-10-11 18:59:43	UQ_DONE moe_fixed4_s46 rfa_k8_B3
+2026-10-11 18:59:43	UQ_START moe_fixed4_s46 fixed2 attempt 1
+2026-10-11 19:18:45	UQ_DONE moe_fixed4_s46 fixed2
+2026-10-11 19:18:45	UQ_START moe_fixed4_s46 rfa_k8_B2 attempt 1
+2026-10-11 19:39:07	UQ_DONE moe_fixed4_s46 rfa_k8_B2
+2026-10-11 19:39:07	UQ_START moe_fixed4_s46 rfa_k8_bypass_B3 attempt 1
+2026-10-11 19:59:25	UQ_DONE moe_fixed4_s46 rfa_k8_bypass_B3
+2026-10-11 19:59:25	FINALIZE (CPU tables)
+2026-10-11 20:02:54	TIER_DONE 2
+2026-10-11 20:02:54	CALIB_SKIP moe_fixed4_s42
+2026-10-11 20:02:54	EVAL_START moe_fixed4_s42 rfa_k8_B4 attempt 1
+2026-10-11 20:21:45	EVAL_DONE moe_fixed4_s42 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.79}
+2026-10-11 20:21:45	EVAL_NOKNOB moe_fixed4_s42 rfa_k4_B4 (calibration missing/unreachable)
+2026-10-11 20:21:46	EVAL_START moe_fixed4_s42 rfa_k8_bypass_B4 attempt 1
+2026-10-11 20:40:37	EVAL_DONE moe_fixed4_s42 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.83}
+2026-10-11 20:40:37	EVAL_START moe_fixed4_s42 care_B4 attempt 1
+2026-10-11 20:59:12	EVAL_DONE moe_fixed4_s42 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.65}
+2026-10-11 20:59:12	EVAL_START moe_fixed4_s42 nucleus_B4 attempt 1
+2026-10-11 21:17:49	EVAL_DONE moe_fixed4_s42 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.69}
+2026-10-11 21:17:49	EVAL_START moe_fixed4_s42 entropy_B4 attempt 1
+2026-10-11 21:35:30	EVAL_DONE moe_fixed4_s42 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.8}
+2026-10-11 21:35:30	EVAL_START moe_fixed4_s42 random_matched_rfa_k8_B4 attempt 1
+2026-10-11 21:53:22	EVAL_DONE moe_fixed4_s42 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.72}
+2026-10-11 21:53:22	EVAL_START moe_fixed4_s42 contrib_B2 attempt 1
+2026-10-11 22:12:37	EVAL_DONE moe_fixed4_s42 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 82.46}
+2026-10-11 22:12:37	EVAL_START moe_fixed4_s42 random_two_point_B2 attempt 1
+2026-10-11 22:30:30	EVAL_DONE moe_fixed4_s42 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.32}
+2026-10-11 22:30:30	EVAL_START moe_fixed4_s42 contrib_B3 attempt 1
+2026-10-11 22:49:44	EVAL_DONE moe_fixed4_s42 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.22}
+2026-10-11 22:49:44	EVAL_START moe_fixed4_s42 random_two_point_B3 attempt 1
+2026-10-11 23:07:38	EVAL_DONE moe_fixed4_s42 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.28}
+2026-10-11 23:07:38	EVAL_START moe_fixed4_s42 contrib_B4 attempt 1
+2026-10-11 23:26:48	EVAL_DONE moe_fixed4_s42 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.3}
+2026-10-11 23:26:48	EVAL_START moe_fixed4_s42 random_two_point_B4 attempt 1
+2026-10-11 23:44:41	EVAL_DONE moe_fixed4_s42 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.49}
+2026-10-11 23:44:41	CALIB_SKIP moe_fixed4_s43
+2026-10-11 23:44:41	EVAL_START moe_fixed4_s43 rfa_k8_B4 attempt 1
+2026-10-12 00:03:36	EVAL_DONE moe_fixed4_s43 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.77}
+2026-10-12 00:03:36	EVAL_NOKNOB moe_fixed4_s43 rfa_k4_B4 (calibration missing/unreachable)
+2026-10-12 00:03:36	EVAL_START moe_fixed4_s43 rfa_k8_bypass_B4 attempt 1
+2026-10-12 00:22:31	EVAL_DONE moe_fixed4_s43 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.79}
+2026-10-12 00:22:31	EVAL_START moe_fixed4_s43 care_B4 attempt 1
+2026-10-12 00:41:10	EVAL_DONE moe_fixed4_s43 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.6}
+2026-10-12 00:41:10	EVAL_START moe_fixed4_s43 nucleus_B4 attempt 1
+2026-10-12 00:59:50	EVAL_DONE moe_fixed4_s43 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.67}
+2026-10-12 00:59:50	EVAL_START moe_fixed4_s43 entropy_B4 attempt 1
+2026-10-12 01:17:35	EVAL_DONE moe_fixed4_s43 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.78}
+2026-10-12 01:17:35	EVAL_START moe_fixed4_s43 random_matched_rfa_k8_B4 attempt 1
+2026-10-12 01:35:25	EVAL_DONE moe_fixed4_s43 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.04}
+2026-10-12 01:35:25	EVAL_START moe_fixed4_s43 contrib_B2 attempt 1
+2026-10-12 01:54:33	EVAL_DONE moe_fixed4_s43 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.31}
+2026-10-12 01:54:33	EVAL_START moe_fixed4_s43 random_two_point_B2 attempt 1
+2026-10-12 02:12:22	EVAL_DONE moe_fixed4_s43 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.05}
+2026-10-12 02:12:22	EVAL_START moe_fixed4_s43 contrib_B3 attempt 1
+2026-10-12 02:31:32	EVAL_DONE moe_fixed4_s43 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.43}
+2026-10-12 02:31:32	EVAL_START moe_fixed4_s43 random_two_point_B3 attempt 1
+2026-10-12 02:49:39	EVAL_DONE moe_fixed4_s43 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 87.13}
+2026-10-12 02:49:39	EVAL_START moe_fixed4_s43 contrib_B4 attempt 1
+2026-10-12 03:09:03	EVAL_DONE moe_fixed4_s43 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.37}
+2026-10-12 03:09:03	EVAL_START moe_fixed4_s43 random_two_point_B4 attempt 1
+2026-10-12 03:26:55	EVAL_DONE moe_fixed4_s43 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.39}
+2026-10-12 03:26:55	CALIB_SKIP moe_fixed4_s44
+2026-10-12 03:26:55	EVAL_START moe_fixed4_s44 rfa_k8_B4 attempt 1
+2026-10-12 03:45:43	EVAL_DONE moe_fixed4_s44 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.89}
+2026-10-12 03:45:43	EVAL_NOKNOB moe_fixed4_s44 rfa_k4_B4 (calibration missing/unreachable)
+2026-10-12 03:45:43	EVAL_START moe_fixed4_s44 rfa_k8_bypass_B4 attempt 1
+2026-10-12 04:04:34	EVAL_DONE moe_fixed4_s44 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.93}
+2026-10-12 04:04:34	EVAL_START moe_fixed4_s44 care_B4 attempt 1
+2026-10-12 04:23:10	EVAL_DONE moe_fixed4_s44 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.96}
+2026-10-12 04:23:10	EVAL_START moe_fixed4_s44 nucleus_B4 attempt 1
+2026-10-12 04:41:46	EVAL_DONE moe_fixed4_s44 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.05}
+2026-10-12 04:41:46	EVAL_START moe_fixed4_s44 entropy_B4 attempt 1
+2026-10-12 04:59:23	EVAL_DONE moe_fixed4_s44 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.88}
+2026-10-12 04:59:23	EVAL_START moe_fixed4_s44 random_matched_rfa_k8_B4 attempt 1
+2026-10-12 05:17:09	EVAL_DONE moe_fixed4_s44 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 84.86}
+2026-10-12 05:17:09	EVAL_START moe_fixed4_s44 contrib_B2 attempt 1
+2026-10-12 05:36:15	EVAL_DONE moe_fixed4_s44 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 83.13}
+2026-10-12 05:36:15	EVAL_START moe_fixed4_s44 random_two_point_B2 attempt 1
+2026-10-12 05:54:16	EVAL_DONE moe_fixed4_s44 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.71}
+2026-10-12 05:54:16	EVAL_START moe_fixed4_s44 contrib_B3 attempt 1
+2026-10-12 06:13:58	EVAL_DONE moe_fixed4_s44 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.77}
+2026-10-12 06:13:58	EVAL_START moe_fixed4_s44 random_two_point_B3 attempt 1
+2026-10-12 06:32:19	EVAL_DONE moe_fixed4_s44 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 85.26}
+2026-10-12 06:32:19	EVAL_START moe_fixed4_s44 contrib_B4 attempt 1
+2026-10-12 06:51:59	EVAL_DONE moe_fixed4_s44 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.79}
+2026-10-12 06:51:59	EVAL_START moe_fixed4_s44 random_two_point_B4 attempt 1
+2026-10-12 07:09:56	EVAL_DONE moe_fixed4_s44 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 85.49}
+2026-10-12 07:09:56	CALIB_SKIP moe_fixed4_s45
+2026-10-12 07:09:56	EVAL_START moe_fixed4_s45 rfa_k8_B4 attempt 1
+2026-10-12 07:28:46	EVAL_DONE moe_fixed4_s45 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.58}
+2026-10-12 07:28:46	EVAL_NOKNOB moe_fixed4_s45 rfa_k4_B4 (calibration missing/unreachable)
+2026-10-12 07:28:46	EVAL_START moe_fixed4_s45 rfa_k8_bypass_B4 attempt 1
+2026-10-12 07:47:36	EVAL_DONE moe_fixed4_s45 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.56}
+2026-10-12 07:47:36	EVAL_START moe_fixed4_s45 care_B4 attempt 1
+2026-10-12 08:06:11	EVAL_DONE moe_fixed4_s45 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.16}
+2026-10-12 08:06:11	EVAL_START moe_fixed4_s45 nucleus_B4 attempt 1
+2026-10-12 08:24:46	EVAL_DONE moe_fixed4_s45 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.59}
+2026-10-12 08:24:46	EVAL_START moe_fixed4_s45 entropy_B4 attempt 1
+2026-10-12 08:42:32	EVAL_DONE moe_fixed4_s45 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.51}
+2026-10-12 08:42:32	EVAL_START moe_fixed4_s45 random_matched_rfa_k8_B4 attempt 1
+2026-10-12 09:00:20	EVAL_DONE moe_fixed4_s45 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 83.68}
+2026-10-12 09:00:20	EVAL_START moe_fixed4_s45 contrib_B2 attempt 1
+2026-10-12 09:19:37	EVAL_DONE moe_fixed4_s45 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 83.82}
+2026-10-12 09:19:37	EVAL_START moe_fixed4_s45 random_two_point_B2 attempt 1
+2026-10-12 09:37:32	EVAL_DONE moe_fixed4_s45 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 86.01}
+2026-10-12 09:37:32	EVAL_START moe_fixed4_s45 contrib_B3 attempt 1
+2026-10-12 09:56:59	EVAL_DONE moe_fixed4_s45 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 84.89}
+2026-10-12 09:56:59	EVAL_START moe_fixed4_s45 random_two_point_B3 attempt 1
+2026-10-12 10:15:17	EVAL_DONE moe_fixed4_s45 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.85}
+2026-10-12 10:15:17	EVAL_START moe_fixed4_s45 contrib_B4 attempt 1
+2026-10-12 10:34:38	EVAL_DONE moe_fixed4_s45 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.85}
+2026-10-12 10:34:38	EVAL_START moe_fixed4_s45 random_two_point_B4 attempt 1
+2026-10-12 10:52:41	EVAL_DONE moe_fixed4_s45 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.24}
+2026-10-12 10:52:41	CALIB_SKIP moe_fixed4_s46
+2026-10-12 10:52:41	EVAL_START moe_fixed4_s46 rfa_k8_B4 attempt 1
+2026-10-12 11:11:49	EVAL_DONE moe_fixed4_s46 rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.38}
+2026-10-12 11:11:49	EVAL_NOKNOB moe_fixed4_s46 rfa_k4_B4 (calibration missing/unreachable)
+2026-10-12 11:11:49	EVAL_START moe_fixed4_s46 rfa_k8_bypass_B4 attempt 1
+2026-10-12 11:30:53	EVAL_DONE moe_fixed4_s46 rfa_k8_bypass_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.32}
+2026-10-12 11:30:53	EVAL_START moe_fixed4_s46 care_B4 attempt 1
+2026-10-12 11:49:36	EVAL_DONE moe_fixed4_s46 care_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.13}
+2026-10-12 11:49:36	EVAL_START moe_fixed4_s46 nucleus_B4 attempt 1
+2026-10-12 12:08:21	EVAL_DONE moe_fixed4_s46 nucleus_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.36}
+2026-10-12 12:08:21	EVAL_START moe_fixed4_s46 entropy_B4 attempt 1
+2026-10-12 12:26:09	EVAL_DONE moe_fixed4_s46 entropy_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.37}
+2026-10-12 12:26:09	EVAL_START moe_fixed4_s46 random_matched_rfa_k8_B4 attempt 1
+2026-10-12 12:44:08	EVAL_DONE moe_fixed4_s46 random_matched_rfa_k8_B4 | AVERAGE (macro over tasks): {'acc_ll': 82.03}
+2026-10-12 12:44:08	EVAL_START moe_fixed4_s46 contrib_B2 attempt 1
+2026-10-12 13:03:24	EVAL_DONE moe_fixed4_s46 contrib_B2 | AVERAGE (macro over tasks): {'acc_ll': 84.12}
+2026-10-12 13:03:24	EVAL_START moe_fixed4_s46 random_two_point_B2 attempt 1
+2026-10-12 13:21:22	EVAL_DONE moe_fixed4_s46 random_two_point_B2 | AVERAGE (macro over tasks): {'acc_ll': 85.82}
+2026-10-12 13:21:22	EVAL_START moe_fixed4_s46 contrib_B3 attempt 1
+2026-10-12 13:40:40	EVAL_DONE moe_fixed4_s46 contrib_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.03}
+2026-10-12 13:40:40	EVAL_START moe_fixed4_s46 random_two_point_B3 attempt 1
+2026-10-12 13:58:41	EVAL_DONE moe_fixed4_s46 random_two_point_B3 | AVERAGE (macro over tasks): {'acc_ll': 86.6}
+2026-10-12 13:58:41	EVAL_START moe_fixed4_s46 contrib_B4 attempt 1
+2026-10-12 14:17:57	EVAL_DONE moe_fixed4_s46 contrib_B4 | AVERAGE (macro over tasks): {'acc_ll': 86.85}
+2026-10-12 14:17:57	EVAL_START moe_fixed4_s46 random_two_point_B4 attempt 1
+2026-10-12 14:35:55	EVAL_DONE moe_fixed4_s46 random_two_point_B4 | AVERAGE (macro over tasks): {'acc_ll': 87.19}
+2026-10-12 14:35:55	FINALIZE (CPU tables)
+2026-10-12 14:39:41	TIER_DONE 3
+2026-10-12 14:39:41	FINALIZE (CPU tables)
+2026-10-12 14:43:27	PHASE2_DONE

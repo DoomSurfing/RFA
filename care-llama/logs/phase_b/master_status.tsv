@@ -1,0 +1,15 @@
+2026-12-10 07:49:14	=== MASTER PHASE B START (seeds 42 43 44 45 46) ===
+2026-12-10 07:49:14	START B1 llama31_moe_fixed4_s42 fixed_bypass_B3
+2026-12-10 11:19:00	DONE  B1 llama31_moe_fixed4_s42 fixed_bypass_B3 (209m) | AVERAGE (macro over tasks): {'acc_ll': 85.85}
+2026-12-10 11:19:00	START B1 llama31_moe_fixed4_s42 static_skip_B3
+2026-12-10 14:05:50	DONE  B1 llama31_moe_fixed4_s42 static_skip_B3 (166m) | AVERAGE (macro over tasks): {'acc_ll': 84.44}
+2026-12-10 14:05:50	START B1 llama31_moe_fixed4_s42 random_skip_profile_B3
+2026-12-10 17:36:45	DONE  B1 llama31_moe_fixed4_s42 random_skip_profile_B3 (210m) | AVERAGE (macro over tasks): {'acc_ll': 74.16}
+2026-12-10 17:36:45	START B1 llama31_moe_fixed4_s42 random_skip_uniform_B3
+2026-12-10 21:12:00	DONE  B1 llama31_moe_fixed4_s42 random_skip_uniform_B3 (215m) | AVERAGE (macro over tasks): {'acc_ll': 79.82}
+2026-12-10 21:12:25	PREP  llama31_moe_fixed4_s43 B=3
+2026-12-10 21:28:31	START B1 llama31_moe_fixed4_s43 fixed_bypass_B3
+2026-12-11 01:02:49	DONE  B1 llama31_moe_fixed4_s43 fixed_bypass_B3 (214m) | AVERAGE (macro over tasks): {'acc_ll': 85.51}
+2026-12-11 01:02:49	START B1 llama31_moe_fixed4_s43 static_skip_B3
+2026-12-11 04:30:07	DONE  B1 llama31_moe_fixed4_s43 static_skip_B3 (207m) | AVERAGE (macro over tasks): {'acc_ll': 84.59}
+2026-12-11 04:30:07	START B1 llama31_moe_fixed4_s43 random_skip_profile_B3

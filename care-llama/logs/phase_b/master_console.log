@@ -1,0 +1,125 @@
+[preflight] model=meta-llama/Llama-3.1-8B | hash=1532805c18d6 (ok)
+[preflight] wb_log.khist_stats([]) -> (None, None)
+wrote phase_b/b_eval.py (1 line changed)
+2026-12-10 07:49:14	=== MASTER PHASE B START (seeds 42 43 44 45 46) ===
+2026-12-10 07:49:14	START B1 llama31_moe_fixed4_s42 fixed_bypass_B3
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 34/291 [00:00<00:01, 175.23it/s]Loading weights:  82%|████████▏ | 240/291 [00:00<00:00, 974.41it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 981.36it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate fixed_bypass_B3 | trained seed 42
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 76.09 | mean_k 3.10 | sec 357.59
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 89.61 | mean_k 2.98 | sec 584.10
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 81.63 | mean_k 3.15 | sec 650.90
+[hellaswag] n 10042 | max_prompt_tok 393 | acc_ll 95.84 | mean_k 2.90 | sec 9317.90
+[winogrande] n 1267 | max_prompt_tok 77 | acc_ll 86.27 | mean_k 3.15 | sec 193.70
+[arc_easy] n 2376 | max_prompt_tok 222 | acc_ll 91.71 | mean_k 3.08 | sec 730.91
+[arc_challenge] n 1172 | max_prompt_tok 220 | acc_ll 79.86 | mean_k 3.04 | sec 398.09
+[openbookqa] n 500 | max_prompt_tok 135 | acc_ll 85.80 | mean_k 3.17 | sec 155.39
+AVERAGE (macro over tasks): {'acc_ll': 85.85}
+[mem] peak allocated 17.6 GiB | pooled mean_k 2.937183228644975 | k=0 fraction 0.26570419283875624 | 208.6 min total
+2026-12-10 11:19:00	DONE  B1 llama31_moe_fixed4_s42 fixed_bypass_B3 (209m) | AVERAGE (macro over tasks): {'acc_ll': 85.85}
+2026-12-10 11:19:00	START B1 llama31_moe_fixed4_s42 static_skip_B3
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 157/291 [00:00<00:00, 1569.27it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 957.42it/s] 
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate static_skip_B3 | trained seed 42
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 69.69 | mean_k 3.00 | sec 336.90
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 89.72 | mean_k 3.00 | sec 561.80
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 80.81 | mean_k 3.00 | sec 658.60
+[hellaswag] n 10042 | max_prompt_tok 393 | acc_ll 95.40 | mean_k 3.00 | sec 7409.59
+[winogrande] n 1267 | max_prompt_tok 77 | acc_ll 86.11 | mean_k 3.00 | sec 109.92
+[arc_easy] n 2376 | max_prompt_tok 222 | acc_ll 91.08 | mean_k 3.00 | sec 433.98
+[arc_challenge] n 1172 | max_prompt_tok 220 | acc_ll 79.52 | mean_k 3.00 | sec 230.68
+[openbookqa] n 500 | max_prompt_tok 135 | acc_ll 83.20 | mean_k 3.00 | sec 85.22
+AVERAGE (macro over tasks): {'acc_ll': 84.44}
+[mem] peak allocated 17.6 GiB | pooled mean_k 3.0 | k=0 fraction 0.25 | 165.9 min total
+2026-12-10 14:05:50	DONE  B1 llama31_moe_fixed4_s42 static_skip_B3 (166m) | AVERAGE (macro over tasks): {'acc_ll': 84.44}
+2026-12-10 14:05:50	START B1 llama31_moe_fixed4_s42 random_skip_profile_B3
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 9945.10it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate random_skip_profile_B3 | trained seed 42
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 73.21 | mean_k 3.00 | sec 255.29
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 81.18 | mean_k 3.00 | sec 562.21
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 70.37 | mean_k 3.00 | sec 665.80
+[hellaswag] n 10042 | max_prompt_tok 393 | acc_ll 75.14 | mean_k 3.00 | sec 9603.61
+[winogrande] n 1267 | max_prompt_tok 77 | acc_ll 84.61 | mean_k 3.00 | sec 198.49
+[arc_easy] n 2376 | max_prompt_tok 222 | acc_ll 74.75 | mean_k 3.00 | sec 747.20
+[arc_challenge] n 1172 | max_prompt_tok 220 | acc_ll 62.20 | mean_k 3.00 | sec 395.90
+[openbookqa] n 500 | max_prompt_tok 135 | acc_ll 71.80 | mean_k 3.00 | sec 151.21
+AVERAGE (macro over tasks): {'acc_ll': 74.16}
+[mem] peak allocated 17.6 GiB | pooled mean_k 2.9999436618523907 | k=0 fraction 0.25001408453690227 | 210.4 min total
+2026-12-10 17:36:45	DONE  B1 llama31_moe_fixed4_s42 random_skip_profile_B3 (210m) | AVERAGE (macro over tasks): {'acc_ll': 74.16}
+2026-12-10 17:36:45	START B1 llama31_moe_fixed4_s42 random_skip_uniform_B3
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   3%|▎         | 9/291 [00:00<00:03, 88.17it/s]Loading weights:   6%|▌         | 18/291 [00:00<00:03, 87.54it/s]Loading weights:  15%|█▌        | 44/291 [00:00<00:01, 164.91it/s]Loading weights:  21%|██        | 61/291 [00:00<00:01, 121.31it/s]Loading weights:  99%|█████████▉| 288/291 [00:00<00:00, 741.62it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 483.21it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 5.36e-03 max 1.60e-02 | gate random_skip_uniform_B3 | trained seed 42
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 72.60 | mean_k 3.00 | sec 329.80
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 83.57 | mean_k 3.00 | sec 554.09
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 76.31 | mean_k 3.00 | sec 664.80
+[hellaswag] n 10042 | max_prompt_tok 393 | acc_ll 79.48 | mean_k 3.00 | sec 9702.80
+[winogrande] n 1267 | max_prompt_tok 77 | acc_ll 84.69 | mean_k 3.00 | sec 195.99
+[arc_easy] n 2376 | max_prompt_tok 222 | acc_ll 86.57 | mean_k 3.00 | sec 749.30
+[arc_challenge] n 1172 | max_prompt_tok 220 | acc_ll 75.17 | mean_k 3.00 | sec 374.00
+[openbookqa] n 500 | max_prompt_tok 135 | acc_ll 80.20 | mean_k 3.00 | sec 153.70
+AVERAGE (macro over tasks): {'acc_ll': 79.82}
+[mem] peak allocated 17.6 GiB | pooled mean_k 2.9999205830607703 | k=0 fraction 0.25001985423480744 | 214.2 min total
+2026-12-10 21:12:00	DONE  B1 llama31_moe_fixed4_s42 random_skip_uniform_B3 (215m) | AVERAGE (macro over tasks): {'acc_ll': 79.82}
+arm                             42      43      44      45      46    mean   k_bar   k0%
+rfa_k8_bypass_B3             85.65   85.69   85.98   85.70   86.26    85.86   2.96  23.5
+fixed_bypass_B3              85.85     nan     nan     nan     nan    85.85   2.94  26.6
+random_skip_profile_B3       74.16     nan     nan     nan     nan    74.16   3.00  25.0
+random_skip_uniform_B3       79.82     nan     nan     nan     nan    79.82   3.00  25.0
+static_skip_B3               84.44     nan     nan     nan     nan    84.44   3.00  25.0
+/workspace/projects/care-llama/phase_b/b1_summary.py:35: RuntimeWarning: Mean of empty slice
+  kk = np.nanmean(ks) if ks else float("nan")
+/workspace/projects/care-llama/phase_b/b1_summary.py:36: RuntimeWarning: Mean of empty slice
+  print(f"{tag:26}" + "".join(f"{v:8.2f}" for v in row) + f"  {np.mean(ok) if ok else float('nan'):7.2f} {kk:6.2f} {100 * np.nanmean(k0s) if k0s else float('nan'):5.1f}")
+fixed3                       84.69   84.79   84.51   84.58   85.01    84.72    nan   nan
+fixed4                       85.74   85.58   85.79   85.55   85.74    85.68   4.00   0.0
+
+paired bootstrap, macro LL accuracy, RFA-bypass B3 minus control (per seed delta [95% CI over test examples]):
+  vs fixed_bypass_B3          s42:-0.20[-0.66,+0.23] | mean -0.20
+  vs random_skip_profile_B3   s42:+11.50[+10.75,+12.26] | mean +11.50
+  vs random_skip_uniform_B3   s42:+5.83[+5.22,+6.47] | mean +5.83
+  vs static_skip_B3           s42:+1.21[+0.72,+1.76] | mean +1.21
+  vs fixed3                   s42:+0.96[+0.48,+1.43]  s43:+0.90[+0.43,+1.43]  s44:+1.47[+0.93,+2.04]  s45:+1.12[+0.65,+1.58]  s46:+1.25[+0.73,+1.70] | mean +1.14
+  vs fixed4                   s42:-0.09[-0.53,+0.35]  s43:+0.11[-0.33,+0.62]  s44:+0.19[-0.29,+0.69]  s45:+0.16[-0.29,+0.61]  s46:+0.52[+0.07,+0.97] | mean +0.18
+2026-12-10 21:12:25	PREP  llama31_moe_fixed4_s43 B=3
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:  65%|██████▍   | 189/291 [00:00<00:00, 1839.53it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 967.11it/s] 
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[llama31_moe_fixed4_s43] modules 96 | mean k0 0.232 | modules with k0>50%: 22
+[llama31_moe_fixed4_s43] fixed_bypass B=3: eps_b=0.1933 k_bar=2.991 k0=0.252 [ok]
+2026-12-10 21:28:31	START B1 llama31_moe_fixed4_s43 fixed_bypass_B3
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 113/291 [00:00<00:00, 573.62it/s]Loading weights:  84%|████████▍ | 244/291 [00:00<00:00, 883.12it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 972.49it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 3.86e-03 max 1.60e-02 | gate fixed_bypass_B3 | trained seed 43
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 68.90 | mean_k 3.22 | sec 339.61
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 89.50 | mean_k 3.00 | sec 600.19
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 81.78 | mean_k 3.14 | sec 684.41
+[hellaswag] n 10042 | max_prompt_tok 393 | acc_ll 96.25 | mean_k 2.87 | sec 9559.70
+[winogrande] n 1267 | max_prompt_tok 77 | acc_ll 89.27 | mean_k 3.22 | sec 196.89
+[arc_easy] n 2376 | max_prompt_tok 222 | acc_ll 93.69 | mean_k 3.04 | sec 748.92
+[arc_challenge] n 1172 | max_prompt_tok 220 | acc_ll 79.52 | mean_k 3.00 | sec 378.29
+[openbookqa] n 500 | max_prompt_tok 135 | acc_ll 85.20 | mean_k 3.12 | sec 156.10
+AVERAGE (macro over tasks): {'acc_ll': 85.51}
+[mem] peak allocated 17.6 GiB | pooled mean_k 2.918306626817476 | k=0 fraction 0.27042334329563095 | 213.1 min total
+2026-12-11 01:02:49	DONE  B1 llama31_moe_fixed4_s43 fixed_bypass_B3 (214m) | AVERAGE (macro over tasks): {'acc_ll': 85.51}
+2026-12-11 01:02:49	START B1 llama31_moe_fixed4_s43 static_skip_B3
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 137/291 [00:00<00:00, 1369.92it/s]Loading weights:  94%|█████████▍| 274/291 [00:00<00:00, 1362.31it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 1440.79it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 3.86e-03 max 1.60e-02 | gate static_skip_B3 | trained seed 43
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 67.13 | mean_k 3.00 | sec 335.38
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 88.63 | mean_k 3.00 | sec 539.92
+[social_iqa] n 1954 | max_prompt_tok 120 | acc_ll 80.30 | mean_k 3.00 | sec 658.40
+[hellaswag] n 10042 | max_prompt_tok 393 | acc_ll 95.60 | mean_k 3.00 | sec 9264.09
+[winogrande] n 1267 | max_prompt_tok 77 | acc_ll 86.58 | mean_k 3.00 | sec 189.51
+[arc_easy] n 2376 | max_prompt_tok 222 | acc_ll 92.68 | mean_k 3.00 | sec 719.90
+[arc_challenge] n 1172 | max_prompt_tok 220 | acc_ll 79.78 | mean_k 3.00 | sec 378.00
+[openbookqa] n 500 | max_prompt_tok 135 | acc_ll 86.00 | mean_k 3.00 | sec 153.80
+AVERAGE (macro over tasks): {'acc_ll': 84.59}
+[mem] peak allocated 17.6 GiB | pooled mean_k 3.0 | k=0 fraction 0.25 | 206.2 min total
+2026-12-11 04:30:07	DONE  B1 llama31_moe_fixed4_s43 static_skip_B3 (207m) | AVERAGE (macro over tasks): {'acc_ll': 84.59}
+2026-12-11 04:30:07	START B1 llama31_moe_fixed4_s43 random_skip_profile_B3
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 3/291 [00:00<00:19, 15.10it/s]Loading weights:  91%|█████████▏| 266/291 [00:00<00:00, 1108.76it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 969.76it/s] 
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[ckpt] mean|B| over modules: min 3.86e-03 max 1.60e-02 | gate random_skip_profile_B3 | trained seed 43
+[boolq] n 3270 | max_prompt_tok 45 | acc_ll 69.17 | mean_k 3.00 | sec 339.90
+[piqa] n 1838 | max_prompt_tok 504 | acc_ll 86.94 | mean_k 3.00 | sec 557.30

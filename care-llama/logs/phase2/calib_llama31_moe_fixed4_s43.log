@@ -1,0 +1,26 @@
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+calibration set: 600 examples, 66987 real tokens, 10 batches
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 10266.49it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+[llama31_moe_fixed4_s43] rfa_k8         B=2 -> u=0.12509 {'eps': 1.749825, 'ref_k': 8, 'bypass_kappa': 0.0} k_bar=2.009 k0=0.000 [ok] (5 evals)
+[llama31_moe_fixed4_s43] rfa_k8         B=3 -> u=0.50005 {'eps': 0.9999, 'ref_k': 8, 'bypass_kappa': 0.0} k_bar=3.001 k0=0.000 [ok] (3 evals)
+[llama31_moe_fixed4_s43] rfa_k8         B=4 -> u=0.69144 {'eps': 0.6171257812500002, 'ref_k': 8, 'bypass_kappa': 0.0} k_bar=4.008 k0=0.000 [ok] (10 evals)
+[llama31_moe_fixed4_s43] rfa_k4         B=2 -> u=0.56254 {'eps': 0.8749125000000002, 'ref_k': 4, 'bypass_kappa': 0.0} k_bar=2.018 k0=0.000 [ok] (6 evals)
+[llama31_moe_fixed4_s43] rfa_k4         B=3 -> u=0.83986 {'eps': 0.32028046875000005, 'ref_k': 4, 'bypass_kappa': 0.0} k_bar=3.007 k0=0.000 [ok] (10 evals)
+[llama31_moe_fixed4_s43] rfa_k4         B=4 -> u=1.00000 {'eps': 0.0, 'ref_k': 4, 'bypass_kappa': 0.0} k_bar=3.990 k0=0.000 [ok] (2 evals)
+[llama31_moe_fixed4_s43] rfa_k8_bypass  B=2 -> u=0.62504 {'eps': 0.7499250000000002, 'ref_k': 8, 'bypass_kappa': 0.25} k_bar=1.991 k0=0.361 [ok] (5 evals)
+[llama31_moe_fixed4_s43] rfa_k8_bypass  B=3 -> u=0.71878 {'eps': 0.5624437500000001, 'ref_k': 8, 'bypass_kappa': 0.25} k_bar=2.992 k0=0.232 [ok] (7 evals)
+[llama31_moe_fixed4_s43] rfa_k8_bypass  B=4 -> u=0.78127 {'eps': 0.4374562500000001, 'ref_k': 8, 'bypass_kappa': 0.25} k_bar=4.014 k0=0.119 [ok] (7 evals)
+[llama31_moe_fixed4_s43] care           B=2 -> u=0.19930 {'theta': 0.199298828125} k_bar=1.987 k0=0.000 [ok] (10 evals)
+[llama31_moe_fixed4_s43] care           B=3 -> u=0.28523 {'theta': 0.28522773437499993} k_bar=2.986 k0=0.000 [ok] (10 evals)
+[llama31_moe_fixed4_s43] care           B=4 -> u=0.36530 {'theta': 0.3652978515625} k_bar=4.008 k0=0.000 [ok] (11 evals)
+[llama31_moe_fixed4_s43] nucleus        B=2 -> u=0.22664 {'theta': 0.22663984375} k_bar=1.980 k0=0.000 [ok] (9 evals)
+[llama31_moe_fixed4_s43] nucleus        B=3 -> u=0.34382 {'theta': 0.34381562499999996} k_bar=3.008 k0=0.000 [ok] (7 evals)
+[llama31_moe_fixed4_s43] nucleus        B=4 -> u=0.44146 {'theta': 0.44146210937499997} k_bar=4.012 k0=0.000 [ok] (10 evals)
+[llama31_moe_fixed4_s43] entropy        B=2 -> u=0.25484 {'theta': 0.25484277343749995} k_bar=2.008 k0=0.000 [ok] (12 evals)
+[llama31_moe_fixed4_s43] entropy        B=3 -> u=0.39153 {'theta': 0.39152734375} k_bar=3.004 k0=0.000 [ok] (10 evals)
+[llama31_moe_fixed4_s43] entropy        B=4 -> u=0.53212 {'theta': 0.5321171874999999} k_bar=3.986 k0=0.000 [ok] (9 evals)
+[llama31_moe_fixed4_s43] contrib        B=2 -> u=0.28913 {'theta': 0.2891335937499999} k_bar=2.014 k0=0.000 [ok] (9 evals)
+[llama31_moe_fixed4_s43] contrib        B=3 -> u=0.41022 {'theta': 0.41021523437499996} k_bar=3.017 k0=0.000 [ok] (10 evals)
+[llama31_moe_fixed4_s43] contrib        B=4 -> u=0.50396 {'theta': 0.503955859375} k_bar=3.998 k0=0.000 [ok] (10 evals)
+saved results/calibrated_knobs.json | total 10.9 min | [mem] peak 17.0 GiB

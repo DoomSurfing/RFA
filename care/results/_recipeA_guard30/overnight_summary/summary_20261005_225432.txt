@@ -1,0 +1,31 @@
+generated 20261005_225432 | seeds with any result: [42, 44]
+
+== fixed4 / LL scoring / seeds [42, 44] (mean +- sample std) ==
+boolq           71.64 +- 2.44   [73.36, 69.91]
+piqa            88.22 +- 0.81   [88.79, 87.65]
+social_iqa      79.61 +- 1.12   [80.4, 78.81]
+hellaswag       94.37 +- 0.13   [94.46, 94.27]
+winogrande      86.46 +- 0.95   [87.13, 85.79]
+arc_easy        94.34 +- 0.86   [94.95, 93.73]
+arc_challenge   86.31 +- 1.03   [87.03, 85.58]
+openbookqa      89.80 +- 0.85   [89.2, 90.4]
+AVERAGE         86.34 +- 0.81   [86.92, 85.77]
+
+== fixed4 / GEN scoring / seeds [42, 44] (mean +- sample std) ==
+boolq           70.83 +- 4.07   [73.7, 67.95]
+piqa            87.98 +- 0.92   [88.63, 87.32]
+social_iqa      79.40 +- 1.34   [80.35, 78.45]
+hellaswag       94.39 +- 0.18   [94.51, 94.26]
+winogrande      86.42 +- 0.89   [87.06, 85.79]
+arc_easy        94.32 +- 0.77   [94.87, 93.77]
+arc_challenge   86.31 +- 1.03   [87.03, 85.58]
+openbookqa      89.70 +- 0.42   [89.4, 90.0]
+AVERAGE         86.17 +- 1.10   [86.94, 85.39]
+
+== fixed-k frontier, LL average ==
+fixed1   n=1   80.19 +-  nan   by seed {42: 80.19}
+fixed2   n=1   85.43 +-  nan   by seed {42: 85.43}
+fixed3   n=1   86.43 +-  nan   by seed {42: 86.43}
+fixed4   n=2   86.34 +- 0.81   by seed {42: 86.92, 44: 85.77}
+fixed6   n=1   87.23 +-  nan   by seed {42: 87.23}
+fixed8   n=1   87.36 +-  nan   by seed {42: 87.36}

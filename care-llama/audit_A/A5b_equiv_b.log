@@ -1,0 +1,7 @@
+[audit] meta-llama/Llama-3.1-8B | run llama31_moe_fixed4_s42 | bos_ids [128000] pad 128004 eos 128001 | USE_BOS True
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 10140.34it/s]
+[ckpt] loaded 288 tensors | unexpected=0 | missing (frozen base only)=291
+gate weights: max|fixed4 - fixed4(rerun)| = 0.0 | max|fixed4 - random_two_point(4.0)| = 1.0
+hidden states: max|fixed4 - rerun| = 0.0 | max|fixed4 - random_two_point| = 42.875
+solo-vs-batched row (len 113): max abs hidden diff 1.334e+01 (hidden scale 40.8)
+cross-process vs audit_A/h_a.pt: max abs hidden diff 0.000e+00

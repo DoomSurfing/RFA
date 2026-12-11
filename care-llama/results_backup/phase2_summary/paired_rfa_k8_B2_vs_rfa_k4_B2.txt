@@ -1,0 +1,6 @@
+seed 42: rfa_k8_B2 - rfa_k4_B2 = -2.946  95% CI [-3.560, -2.292]
+seed 43: rfa_k8_B2 - rfa_k4_B2 = -0.969  95% CI [-1.584, -0.369]
+seed 44: rfa_k8_B2 - rfa_k4_B2 = -2.860  95% CI [-3.471, -2.272]
+seed 45: rfa_k8_B2 - rfa_k4_B2 = -2.722  95% CI [-3.353, -2.083]
+seed 46: rfa_k8_B2 - rfa_k4_B2 = -2.904  95% CI [-3.460, -2.321]
+across seeds: -2.480 +- 0.849 (sample std) | seeds with delta>0: 0/5

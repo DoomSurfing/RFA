@@ -1,0 +1,92 @@
+{
+ "boolq": {
+  "n": 3270,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 35.7,
+  "p95": 39.0,
+  "max": 45,
+  "max_answer_tok": 1,
+  "full_gt256": 0
+ },
+ "piqa": {
+  "n": 1838,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 85.3,
+  "p95": 175.14999999999986,
+  "max": 504,
+  "max_answer_tok": 2,
+  "full_gt256": 22
+ },
+ "social_iqa": {
+  "n": 1954,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 73.1,
+  "p95": 87.0,
+  "max": 120,
+  "max_answer_tok": 2,
+  "full_gt256": 0
+ },
+ "hellaswag": {
+  "n": 10042,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 225.5,
+  "p95": 307.0,
+  "max": 393,
+  "max_answer_tok": 2,
+  "full_gt256": 5136
+ },
+ "winogrande": {
+  "n": 1267,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 61.8,
+  "p95": 70.0,
+  "max": 77,
+  "max_answer_tok": 2,
+  "full_gt256": 0
+ },
+ "arc_easy": {
+  "n": 2376,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 84.3,
+  "p95": 124.0,
+  "max": 222,
+  "max_answer_tok": 2,
+  "full_gt256": 0
+ },
+ "arc_challenge": {
+  "n": 1172,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 94.0,
+  "p95": 137.45000000000005,
+  "max": 220,
+  "max_answer_tok": 2,
+  "full_gt256": 0
+ },
+ "openbookqa": {
+  "n": 500,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 69.8,
+  "p95": 90.04999999999995,
+  "max": 135,
+  "max_answer_tok": 2,
+  "full_gt256": 0
+ },
+ "train": {
+  "n": 170420,
+  "parse_fail": 0,
+  "gold_not_in_choices": 0,
+  "avg": 102.1,
+  "p95": 282.0,
+  "max": 1088,
+  "max_answer_tok": 2,
+  "full_gt256": 19051
+ }
+}
