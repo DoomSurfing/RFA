@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 16565.34it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 6.10e-03 max 1.60e-02 | gate fixed4 | trained seed 43
+[boolq] n 3270 | max_prompt_tok 44 | acc_ll 73.98 | mean_k 4.00 | acc_gen 73.85 | gen_unparsed 0 | agree_ll_gen 98.96 | sec 51.47
+[piqa] n 1838 | max_prompt_tok 503 | acc_ll 88.30 | mean_k 4.00 | acc_gen 88.30 | gen_unparsed 1 | agree_ll_gen 99.35 | sec 126.57
+[social_iqa] n 1954 | max_prompt_tok 119 | acc_ll 81.37 | mean_k 4.00 | acc_gen 81.27 | gen_unparsed 0 | agree_ll_gen 99.33 | sec 78.17
+[hellaswag] n 10042 | max_prompt_tok 405 | acc_ll 94.90 | mean_k 4.00 | acc_gen 94.98 | gen_unparsed 1 | agree_ll_gen 99.80 | sec 1092.04
+[winogrande] n 1267 | max_prompt_tok 76 | acc_ll 88.32 | mean_k 4.00 | acc_gen 88.24 | gen_unparsed 0 | agree_ll_gen 99.76 | sec 27.98
+[arc_easy] n 2376 | max_prompt_tok 221 | acc_ll 95.08 | mean_k 4.00 | acc_gen 94.99 | gen_unparsed 0 | agree_ll_gen 99.62 | sec 84.25
+[arc_challenge] n 1172 | max_prompt_tok 223 | acc_ll 86.26 | mean_k 4.00 | acc_gen 86.43 | gen_unparsed 0 | agree_ll_gen 99.66 | sec 40.59
+[openbookqa] n 500 | max_prompt_tok 134 | acc_ll 91.20 | mean_k 4.00 | acc_gen 91.60 | gen_unparsed 0 | agree_ll_gen 99.60 | sec 16.31
+AVERAGE (macro over tasks): {'acc_ll': 87.43, 'acc_gen': 87.46}

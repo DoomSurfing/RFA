@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 9706.78it/s]
+[ckpt] loaded 252 tensors | unexpected=0 | missing (frozen base only)=339
+[ckpt] mean|B| over modules: min 6.22e-03 max 1.59e-02 | gate fixed1 | trained seed 42
+[boolq] n 3270 | max_prompt_tok 44 | acc_ll 71.16 | sec 24.65
+[piqa] n 1838 | max_prompt_tok 503 | acc_ll 83.68 | sec 38.58
+[social_iqa] n 1954 | max_prompt_tok 119 | acc_ll 77.23 | sec 44.14
+[hellaswag] n 10042 | max_prompt_tok 405 | acc_ll 90.12 | sec 710.62
+[winogrande] n 1267 | max_prompt_tok 76 | acc_ll 82.64 | sec 15.16
+[arc_easy] n 2376 | max_prompt_tok 221 | acc_ll 90.57 | sec 59.20
+[arc_challenge] n 1172 | max_prompt_tok 223 | acc_ll 78.41 | sec 29.54
+[openbookqa] n 500 | max_prompt_tok 134 | acc_ll 84.20 | sec 11.66
+AVERAGE (macro over tasks): {'acc_ll': 82.25}

@@ -1,0 +1,73 @@
+2026-10-07 06:40:41	RECIPEB_START train=[44 43 46 45 42] all=[42 43 44 45 46] ks=[1 2 3 6 8] | guard OFF, watchdog OFF, beta2 0.95, warmup 3%, clip 1.0
+2026-10-07 06:40:41	TRAIN_START moe_fixed4_s44 attempt 1 (recipe B)
+2026-10-07 12:15:29	TRAIN_DONE moe_fixed4_s44 | last val: {"step": 31000, "val_loss": 0.09404925794099793, "val_exact": 92.2}
+2026-10-07 12:15:29	EVAL_START moe_fixed4_s44 fixed4 attempt 1
+2026-10-07 12:41:10	EVAL_DONE moe_fixed4_s44 fixed4 | AVERAGE (macro over tasks): {'acc_ll': 85.56, 'acc_gen': 85.54}
+2026-10-07 12:41:10	GATE s44: final val_loss 0.094 exact 92.2 -> PASS
+2026-10-07 12:41:31	TRAIN_START moe_fixed4_s43 attempt 1 (recipe B)
+2026-10-07 18:16:13	TRAIN_DONE moe_fixed4_s43 | last val: {"step": 31000, "val_loss": 0.11287036860384748, "val_exact": 92.2}
+2026-10-07 18:16:13	EVAL_START moe_fixed4_s43 fixed4 attempt 1
+2026-10-07 18:41:44	EVAL_DONE moe_fixed4_s43 fixed4 | AVERAGE (macro over tasks): {'acc_ll': 87.43, 'acc_gen': 87.46}
+2026-10-07 18:42:03	TRAIN_START moe_fixed4_s46 attempt 1 (recipe B)
+2026-10-08 00:14:11	TRAIN_DONE moe_fixed4_s46 | last val: {"step": 31000, "val_loss": 0.11063707600481829, "val_exact": 92.1}
+2026-10-08 00:14:11	EVAL_START moe_fixed4_s46 fixed4 attempt 1
+2026-10-08 00:39:47	EVAL_DONE moe_fixed4_s46 fixed4 | AVERAGE (macro over tasks): {'acc_ll': 87.11, 'acc_gen': 87.16}
+2026-10-08 00:40:06	TRAIN_START moe_fixed4_s45 attempt 1 (recipe B)
+2026-10-08 06:17:57	TRAIN_DONE moe_fixed4_s45 | last val: {"step": 31000, "val_loss": 0.15130054703616264, "val_exact": 91.8}
+2026-10-08 06:17:57	EVAL_START moe_fixed4_s45 fixed4 attempt 1
+2026-10-08 06:44:16	EVAL_DONE moe_fixed4_s45 fixed4 | AVERAGE (macro over tasks): {'acc_ll': 87.22, 'acc_gen': 87.4}
+2026-10-08 06:44:37	TRAIN_START moe_fixed4_s42 attempt 1 (recipe B)
+2026-10-08 12:22:27	TRAIN_DONE moe_fixed4_s42 | last val: {"step": 31000, "val_loss": 0.10642013854074954, "val_exact": 92.4}
+2026-10-08 12:22:27	EVAL_START moe_fixed4_s42 fixed4 attempt 1
+2026-10-08 12:48:37	EVAL_DONE moe_fixed4_s42 fixed4 | AVERAGE (macro over tasks): {'acc_ll': 87.55, 'acc_gen': 87.55}
+2026-10-08 12:48:57	EVAL_START moe_fixed4_s42 fixed1 attempt 1
+2026-10-08 13:04:45	EVAL_DONE moe_fixed4_s42 fixed1 | AVERAGE (macro over tasks): {'acc_ll': 82.25}
+2026-10-08 13:04:45	EVAL_START moe_fixed4_s42 fixed2 attempt 1
+2026-10-08 13:20:31	EVAL_DONE moe_fixed4_s42 fixed2 | AVERAGE (macro over tasks): {'acc_ll': 86.43}
+2026-10-08 13:20:31	EVAL_START moe_fixed4_s42 fixed3 attempt 1
+2026-10-08 13:36:18	EVAL_DONE moe_fixed4_s42 fixed3 | AVERAGE (macro over tasks): {'acc_ll': 87.31}
+2026-10-08 13:36:18	EVAL_START moe_fixed4_s42 fixed6 attempt 1
+2026-10-08 13:52:04	EVAL_DONE moe_fixed4_s42 fixed6 | AVERAGE (macro over tasks): {'acc_ll': 87.93}
+2026-10-08 13:52:04	EVAL_START moe_fixed4_s42 fixed8 attempt 1
+2026-10-08 14:07:51	EVAL_DONE moe_fixed4_s42 fixed8 | AVERAGE (macro over tasks): {'acc_ll': 88.05}
+2026-10-08 14:07:55	EVAL_START moe_fixed4_s43 fixed1 attempt 1
+2026-10-08 14:23:41	EVAL_DONE moe_fixed4_s43 fixed1 | AVERAGE (macro over tasks): {'acc_ll': 82.22}
+2026-10-08 14:23:41	EVAL_START moe_fixed4_s43 fixed2 attempt 1
+2026-10-08 14:39:29	EVAL_DONE moe_fixed4_s43 fixed2 | AVERAGE (macro over tasks): {'acc_ll': 86.05}
+2026-10-08 14:39:29	EVAL_START moe_fixed4_s43 fixed3 attempt 1
+2026-10-08 14:55:16	EVAL_DONE moe_fixed4_s43 fixed3 | AVERAGE (macro over tasks): {'acc_ll': 86.98}
+2026-10-08 14:55:16	EVAL_START moe_fixed4_s43 fixed6 attempt 1
+2026-10-08 15:11:06	EVAL_DONE moe_fixed4_s43 fixed6 | AVERAGE (macro over tasks): {'acc_ll': 87.76}
+2026-10-08 15:11:06	EVAL_START moe_fixed4_s43 fixed8 attempt 1
+2026-10-08 15:26:54	EVAL_DONE moe_fixed4_s43 fixed8 | AVERAGE (macro over tasks): {'acc_ll': 87.82}
+2026-10-08 15:26:59	EVAL_START moe_fixed4_s44 fixed1 attempt 1
+2026-10-08 15:42:45	EVAL_DONE moe_fixed4_s44 fixed1 | AVERAGE (macro over tasks): {'acc_ll': 81.04}
+2026-10-08 15:42:45	EVAL_START moe_fixed4_s44 fixed2 attempt 1
+2026-10-08 15:58:33	EVAL_DONE moe_fixed4_s44 fixed2 | AVERAGE (macro over tasks): {'acc_ll': 84.66}
+2026-10-08 15:58:33	EVAL_START moe_fixed4_s44 fixed3 attempt 1
+2026-10-08 16:14:24	EVAL_DONE moe_fixed4_s44 fixed3 | AVERAGE (macro over tasks): {'acc_ll': 85.26}
+2026-10-08 16:14:24	EVAL_START moe_fixed4_s44 fixed6 attempt 1
+2026-10-08 16:30:14	EVAL_DONE moe_fixed4_s44 fixed6 | AVERAGE (macro over tasks): {'acc_ll': 85.9}
+2026-10-08 16:30:14	EVAL_START moe_fixed4_s44 fixed8 attempt 1
+2026-10-08 16:46:04	EVAL_DONE moe_fixed4_s44 fixed8 | AVERAGE (macro over tasks): {'acc_ll': 86.04}
+2026-10-08 16:46:07	EVAL_START moe_fixed4_s45 fixed1 attempt 1
+2026-10-08 17:01:57	EVAL_DONE moe_fixed4_s45 fixed1 | AVERAGE (macro over tasks): {'acc_ll': 80.58}
+2026-10-08 17:01:57	EVAL_START moe_fixed4_s45 fixed2 attempt 1
+2026-10-08 17:17:47	EVAL_DONE moe_fixed4_s45 fixed2 | AVERAGE (macro over tasks): {'acc_ll': 86.09}
+2026-10-08 17:17:47	EVAL_START moe_fixed4_s45 fixed3 attempt 1
+2026-10-08 17:33:37	EVAL_DONE moe_fixed4_s45 fixed3 | AVERAGE (macro over tasks): {'acc_ll': 86.81}
+2026-10-08 17:33:37	EVAL_START moe_fixed4_s45 fixed6 attempt 1
+2026-10-08 17:49:26	EVAL_DONE moe_fixed4_s45 fixed6 | AVERAGE (macro over tasks): {'acc_ll': 87.32}
+2026-10-08 17:49:26	EVAL_START moe_fixed4_s45 fixed8 attempt 1
+2026-10-08 18:05:18	EVAL_DONE moe_fixed4_s45 fixed8 | AVERAGE (macro over tasks): {'acc_ll': 86.95}
+2026-10-08 18:05:21	EVAL_START moe_fixed4_s46 fixed1 attempt 1
+2026-10-08 18:21:10	EVAL_DONE moe_fixed4_s46 fixed1 | AVERAGE (macro over tasks): {'acc_ll': 81.38}
+2026-10-08 18:21:10	EVAL_START moe_fixed4_s46 fixed2 attempt 1
+2026-10-08 18:36:59	EVAL_DONE moe_fixed4_s46 fixed2 | AVERAGE (macro over tasks): {'acc_ll': 86.03}
+2026-10-08 18:36:59	EVAL_START moe_fixed4_s46 fixed3 attempt 1
+2026-10-08 18:52:48	EVAL_DONE moe_fixed4_s46 fixed3 | AVERAGE (macro over tasks): {'acc_ll': 86.76}
+2026-10-08 18:52:48	EVAL_START moe_fixed4_s46 fixed6 attempt 1
+2026-10-08 19:08:34	EVAL_DONE moe_fixed4_s46 fixed6 | AVERAGE (macro over tasks): {'acc_ll': 87.4}
+2026-10-08 19:08:34	EVAL_START moe_fixed4_s46 fixed8 attempt 1
+2026-10-08 19:24:17	EVAL_DONE moe_fixed4_s46 fixed8 | AVERAGE (macro over tasks): {'acc_ll': 87.66}
+2026-10-08 19:24:24	RECIPEB_DONE
